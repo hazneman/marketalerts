@@ -1,988 +1,1182 @@
 {
- "bar_date": "2026-12-02",
+ "bar_date": "2026-12-03",
  "benchmark": {
   "chg": {
-   "1m": -1.55,
-   "1w": 3.01,
-   "1y": 8.85,
-   "3m": -3.23,
-   "6m": -1.83
+   "1m": -2.01,
+   "1w": 3.14,
+   "1y": 8.46,
+   "3m": -4.4,
+   "6m": -2.37
   },
   "symbol": "SPY"
  },
- "generated_at": "2026-12-02T17:42:39Z",
+ "generated_at": "2026-12-03T21:41:04Z",
  "schema_version": 1,
  "sectors": [
   {
    "above_sma200": true,
    "chg": {
-    "1m": -0.6,
-    "1w": -0.67,
-    "1y": 18.16,
-    "3m": 6.09,
-    "6m": 24.36
-   },
-   "comment": "Outperforming the market short and medium term \u2014 money flowing in",
-   "name": "Health Care",
-   "price": 183.49,
-   "rank": 1,
-   "rs": {
-    "1m": 0.95,
-    "3m": 9.32,
-    "6m": 26.19
-   },
-   "rs_score": 7.67,
-   "state": "leading",
-   "symbol": "XLV",
-   "top": [
-    {
-     "cap": 1253975682531,
-     "chg_1d_pct": 2.13,
-     "fundamentals": {
-      "consensus": "buy",
-      "div_yield_pct": 0.5,
-      "forward_pe": 27.5,
-      "margin_pct": 31.9,
-      "rating": "strong",
-      "rev_growth_pct": 38.6,
-      "score": 2,
-      "target_upside_pct": 5.4
-     },
-     "name": "Eli Lilly and Company",
-     "price": 1406.21,
-     "ticker": "LLY"
-    },
-    {
-     "cap": 644893426530,
-     "chg_1d_pct": 0.79,
-     "fundamentals": {
-      "consensus": "buy",
-      "div_yield_pct": 2.02,
-      "forward_pe": 23.2,
-      "margin_pct": 16.2,
-      "rating": "neutral",
-      "rev_growth_pct": 5.9,
-      "score": 0,
-      "target_upside_pct": 4.5
-     },
-     "name": "Johnson & Johnson",
-     "price": 267.9,
-     "ticker": "JNJ"
-    },
-    {
-     "cap": 503200263349,
-     "chg_1d_pct": -0.01,
-     "fundamentals": {
-      "consensus": "buy",
-      "div_yield_pct": 2.43,
-      "forward_pe": 17.6,
-      "margin_pct": 15.7,
-      "rating": "strong",
-      "rev_growth_pct": 10.3,
-      "score": 2,
-      "target_upside_pct": 11.3
-     },
-     "name": "AbbVie Inc.",
-     "price": 284.81,
-     "ticker": "ABBV"
-    },
-    {
-     "cap": 355234845609,
-     "chg_1d_pct": 1.93,
-     "fundamentals": {
-      "consensus": "buy",
-      "div_yield_pct": 2.49,
-      "forward_pe": 16.0,
-      "margin_pct": 3.6,
-      "rating": "neutral",
-      "rev_growth_pct": 4.7,
-      "score": 0,
-      "target_upside_pct": 12.3
-     },
-     "name": "Merck & Company, Inc.",
-     "price": 143.83,
-     "ticker": "MRK"
-    },
-    {
-     "cap": 322890742842,
-     "chg_1d_pct": 1.41,
-     "fundamentals": {
-      "consensus": "buy",
-      "div_yield_pct": 2.65,
-      "forward_pe": 15.2,
-      "margin_pct": 3.5,
-      "rating": "strong",
-      "rev_growth_pct": -0.4,
-      "score": 4,
-      "target_upside_pct": 33.2
-     },
-     "name": "UnitedHealth Group Incorporated",
-     "price": 355.55,
-     "ticker": "UNH"
-    },
-    {
-     "cap": 260722273003,
-     "chg_1d_pct": 3.53,
-     "fundamentals": {
-      "consensus": "hold",
-      "div_yield_pct": 2.16,
-      "forward_pe": 19.2,
-      "margin_pct": 24.1,
-      "rating": "neutral",
-      "rev_growth_pct": 8.5,
-      "score": 0,
-      "target_upside_pct": -8.8
-     },
-     "name": "Amgen Inc.",
-     "price": 483.08,
-     "ticker": "AMGN"
-    },
-    {
-     "cap": 260198201149,
-     "chg_1d_pct": 3.43,
-     "fundamentals": {
-      "consensus": "strong_buy",
-      "div_yield_pct": 0.28,
-      "forward_pe": 25.2,
-      "margin_pct": 14.9,
-      "rating": "neutral",
-      "rev_growth_pct": 9.1,
-      "score": 1,
-      "target_upside_pct": 7.8
-     },
-     "name": "Thermo Fisher Scientific Inc",
-     "price": 700.17,
-     "ticker": "TMO"
-    },
-    {
-     "cap": 216629111615,
-     "chg_1d_pct": 0.07,
-     "fundamentals": {
-      "consensus": "buy",
-      "div_yield_pct": 1.88,
-      "forward_pe": 17.2,
-      "margin_pct": -12.5,
-      "rating": "neutral",
-      "rev_growth_pct": 6.8,
-      "score": 1,
-      "target_upside_pct": 0.8
-     },
-     "name": "Gilead Sciences, Inc.",
-     "price": 174.48,
-     "ticker": "GILD"
-    },
-    {
-     "cap": 186234662425,
-     "chg_1d_pct": 1.97,
-     "fundamentals": {
-      "consensus": "buy",
-      "div_yield_pct": 2.4,
-      "forward_pe": 18.0,
-      "margin_pct": 9.7,
-      "rating": "neutral",
-      "rev_growth_pct": 14.5,
-      "score": 0,
-      "target_upside_pct": 11.6
-     },
-     "name": "Abbott Laboratories",
-     "price": 106.92,
-     "ticker": "ABT"
-    },
-    {
-     "cap": 162833119908,
-     "chg_1d_pct": 1.06,
-     "fundamentals": {
-      "consensus": "buy",
-      "div_yield_pct": 6.08,
-      "forward_pe": 9.7,
-      "margin_pct": 6.3,
-      "rating": "neutral",
-      "rev_growth_pct": -0.4,
-      "score": 1,
-      "target_upside_pct": 5.9
-     },
-     "name": "Pfizer, Inc.",
-     "price": 28.57,
-     "ticker": "PFE"
-    }
-   ],
-   "vs_sma200_pct": 13.41
-  },
-  {
-   "above_sma200": true,
-   "chg": {
-    "1m": 1.07,
-    "1w": -0.09,
-    "1y": 15.78,
-    "3m": 7.33,
-    "6m": 11.73
+    "1m": 3.09,
+    "1w": -0.65,
+    "1y": 16.41,
+    "3m": 7.55,
+    "6m": 11.77
    },
    "comment": "Outperforming the market short and medium term \u2014 money flowing in",
    "name": "Consumer Staples",
-   "price": 91.8,
-   "rank": 2,
+   "price": 91.7,
+   "rank": 1,
    "rs": {
-    "1m": 2.62,
-    "3m": 10.56,
-    "6m": 13.56
+    "1m": 5.1,
+    "3m": 11.95,
+    "6m": 14.14
    },
-   "rs_score": 7.04,
+   "rs_score": 8.85,
    "state": "leading",
    "symbol": "XLP",
    "top": [
     {
-     "cap": 1020305328462,
-     "chg_1d_pct": 0.68,
+     "cap": 1003036296696,
+     "chg_1d_pct": -0.47,
      "fundamentals": {
       "consensus": "buy",
       "div_yield_pct": 0.78,
-      "forward_pe": 39.7,
+      "forward_pe": 39.0,
       "margin_pct": 2.8,
       "rating": "neutral",
       "rev_growth_pct": 5.2,
       "score": 0,
-      "target_upside_pct": 6.7
+      "target_upside_pct": 8.5
      },
      "name": "Walmart Inc.",
-     "price": 128.21,
+     "price": 126.04,
      "ticker": "WMT"
     },
     {
-     "cap": 483232243990,
-     "chg_1d_pct": 1.17,
+     "cap": 485724594869,
+     "chg_1d_pct": 0.46,
      "fundamentals": {
-      "div_yield_pct": 0.55,
-      "forward_pe": 43.5,
+      "div_yield_pct": 0.54,
+      "forward_pe": 43.7,
       "margin_pct": 3.0,
       "rating": "neutral",
       "rev_growth_pct": 11.1,
       "score": 0,
-      "target_upside_pct": -0.2
+      "target_upside_pct": 0.0
      },
      "name": "Costco Wholesale Corporation",
-     "price": 1089.64,
+     "price": 1095.26,
      "ticker": "COST"
     },
     {
-     "cap": 410844046094,
-     "chg_1d_pct": 1.6,
+     "cap": 408090457347,
+     "chg_1d_pct": 0.29,
      "fundamentals": {
       "consensus": "buy",
-      "div_yield_pct": 2.26,
-      "forward_pe": 27.0,
+      "div_yield_pct": 2.24,
+      "forward_pe": 26.8,
       "margin_pct": 28.7,
       "rating": "neutral",
       "rev_growth_pct": 7.4,
       "score": 1,
-      "target_upside_pct": 4.5
+      "target_upside_pct": 5.3
      },
      "name": "Coca-Cola Company (The)",
-     "price": 95.49,
+     "price": 94.85,
      "ticker": "KO"
     },
     {
-     "cap": 405199508161,
-     "chg_1d_pct": 1.16,
+     "cap": 407854110996,
+     "chg_1d_pct": 0.48,
      "fundamentals": {
       "consensus": "buy",
-      "div_yield_pct": 2.53,
-      "forward_pe": 23.4,
+      "div_yield_pct": 2.5,
+      "forward_pe": 23.6,
       "margin_pct": 18.2,
       "rating": "neutral",
       "rev_growth_pct": 4.0,
       "score": 1,
-      "target_upside_pct": 1.9
+      "target_upside_pct": 1.2
      },
      "name": "Procter & Gamble Company (The)",
-     "price": 174.01,
+     "price": 175.15,
      "ticker": "PG"
     },
     {
-     "cap": 289689332706,
-     "chg_1d_pct": 3.41,
+     "cap": 293086990990,
+     "chg_1d_pct": 1.35,
      "fundamentals": {
       "consensus": "buy",
-      "div_yield_pct": 3.56,
-      "forward_pe": 20.6,
+      "div_yield_pct": 3.45,
+      "forward_pe": 20.8,
       "margin_pct": 24.8,
       "rating": "neutral",
       "rev_growth_pct": 5.5,
       "score": 0,
-      "target_upside_pct": 14.3
+      "target_upside_pct": 13.1
      },
      "name": "Philip Morris International Inc",
-     "price": 185.87,
+     "price": 188.05,
      "ticker": "PM"
     },
     {
-     "cap": 195324340000,
-     "chg_1d_pct": 1.21,
+     "cap": 190570660000,
+     "chg_1d_pct": -1.32,
      "fundamentals": {
       "consensus": "hold",
       "div_yield_pct": 4.19,
-      "forward_pe": 16.6,
+      "forward_pe": 16.2,
       "margin_pct": 11.1,
       "rating": "strong",
       "rev_growth_pct": 5.6,
       "score": 2,
-      "target_upside_pct": -1.2
+      "target_upside_pct": 1.3
      },
      "name": "Pepsico, Inc.",
-     "price": 142.99,
+     "price": 139.51,
      "ticker": "PEP"
     },
     {
-     "cap": 129199484851,
-     "chg_1d_pct": 2.29,
+     "cap": 128798710955,
+     "chg_1d_pct": -0.27,
      "fundamentals": {
       "consensus": "hold",
-      "div_yield_pct": 5.87,
+      "div_yield_pct": 5.74,
       "forward_pe": 13.0,
       "margin_pct": 39.3,
       "rating": "strong",
       "rev_growth_pct": 3.6,
       "score": 2,
-      "target_upside_pct": -4.9
+      "target_upside_pct": -4.6
      },
      "name": "Altria Group, Inc.",
-     "price": 77.37,
+     "price": 77.13,
      "ticker": "MO"
     },
     {
-     "cap": 86363956256,
-     "chg_1d_pct": 1.16,
+     "cap": 85311363448,
+     "chg_1d_pct": -0.75,
      "fundamentals": {
       "consensus": "buy",
-      "div_yield_pct": 3.13,
-      "forward_pe": 20.0,
+      "div_yield_pct": 3.11,
+      "forward_pe": 19.8,
       "margin_pct": 10.2,
       "rating": "strong",
       "rev_growth_pct": 2.3,
       "score": 2,
-      "target_upside_pct": 5.0
+      "target_upside_pct": 6.3
      },
      "name": "Mondelez International, Inc.",
-     "price": 67.28,
+     "price": 66.46,
      "ticker": "MDLZ"
     },
     {
-     "cap": 78594594028,
-     "chg_1d_pct": 1.13,
+     "cap": 79914926156,
+     "chg_1d_pct": -0.18,
      "fundamentals": {
       "consensus": "buy",
-      "div_yield_pct": 2.18,
+      "div_yield_pct": 2.63,
+      "forward_pe": 18.0,
+      "margin_pct": 4.5,
+      "rating": "neutral",
+      "rev_growth_pct": 7.1,
+      "score": 1,
+      "target_upside_pct": -1.9
+     },
+     "name": "Target Corporation",
+     "price": 175.95,
+     "ticker": "TGT"
+    },
+    {
+     "cap": 78786639462,
+     "chg_1d_pct": -0.12,
+     "fundamentals": {
+      "consensus": "buy",
+      "div_yield_pct": 2.15,
       "forward_pe": 24.0,
       "margin_pct": 9.6,
       "rating": "strong",
       "rev_growth_pct": 4.6,
       "score": 2,
-      "target_upside_pct": 3.7
+      "target_upside_pct": 3.5
      },
      "name": "Colgate-Palmolive Company",
-     "price": 98.22,
+     "price": 98.46,
      "ticker": "CL"
-    },
-    {
-     "cap": 78466056509,
-     "chg_1d_pct": 0.86,
-     "fundamentals": {
-      "consensus": "buy",
-      "div_yield_pct": 2.71,
-      "forward_pe": 17.7,
-      "margin_pct": 4.5,
-      "rating": "neutral",
-      "rev_growth_pct": 7.1,
-      "score": 1,
-      "target_upside_pct": -0.3
-     },
-     "name": "Target Corporation",
-     "price": 172.76,
-     "ticker": "TGT"
     }
    ],
-   "vs_sma200_pct": 7.82
-  },
-  {
-   "above_sma200": false,
-   "chg": {
-    "1m": 10.36,
-    "1w": 5.94,
-    "1y": -3.66,
-    "3m": -1.57,
-    "6m": -1.28
-   },
-   "comment": "Outperforming the market short and medium term \u2014 money flowing in",
-   "name": "Communication Services",
-   "price": 110.65,
-   "rank": 3,
-   "rs": {
-    "1m": 11.91,
-    "3m": 1.66,
-    "6m": 0.55
-   },
-   "rs_score": 6.62,
-   "state": "leading",
-   "symbol": "XLC",
-   "top": [
-    {
-     "cap": 1722596939944,
-     "chg_1d_pct": -2.13,
-     "fundamentals": {
-      "consensus": "strong_buy",
-      "div_yield_pct": 0.29,
-      "forward_pe": 19.2,
-      "margin_pct": 50.0,
-      "rating": "neutral",
-      "rev_growth_pct": 24.7,
-      "score": 0,
-      "target_upside_pct": 34.2
-     },
-     "name": "Alphabet Inc.",
-     "price": 293.6,
-     "ticker": "GOOGL"
-    },
-    {
-     "cap": 1596929972590,
-     "chg_1d_pct": -2.1,
-     "fundamentals": {
-      "consensus": "strong_buy",
-      "div_yield_pct": 0.3,
-      "forward_pe": 19.0,
-      "margin_pct": 50.0,
-      "rating": "neutral",
-      "rev_growth_pct": 24.7,
-      "score": 0,
-      "target_upside_pct": 33.9
-     },
-     "name": "Alphabet Inc.",
-     "price": 290.37,
-     "ticker": "GOOG"
-    },
-    {
-     "cap": 1420929337259,
-     "chg_1d_pct": -0.14,
-     "fundamentals": {
-      "consensus": "strong_buy",
-      "div_yield_pct": 0.32,
-      "forward_pe": 18.2,
-      "margin_pct": 31.1,
-      "rating": "strong",
-      "rev_growth_pct": 26.1,
-      "score": 3,
-      "target_upside_pct": 30.5
-     },
-     "name": "Meta Platforms, Inc.",
-     "price": 647.04,
-     "ticker": "META"
-    },
-    {
-     "cap": 253574287356,
-     "chg_1d_pct": -1.31,
-     "fundamentals": {
-      "consensus": "buy",
-      "div_yield_pct": 0.0,
-      "forward_pe": 16.0,
-      "margin_pct": 29.7,
-      "rating": "strong",
-      "rev_growth_pct": 11.8,
-      "score": 4,
-      "target_upside_pct": 40.4
-     },
-     "name": "Netflix, Inc.",
-     "price": 60.22,
-     "ticker": "NFLX"
-    },
-    {
-     "cap": 226875217545,
-     "chg_1d_pct": -0.25,
-     "fundamentals": {
-      "consensus": "buy",
-      "div_yield_pct": 1.53,
-      "forward_pe": 15.3,
-      "margin_pct": 9.7,
-      "rating": "strong",
-      "rev_growth_pct": 15.5,
-      "score": 2,
-      "target_upside_pct": 0.6
-     },
-     "name": "Walt Disney Company (The)",
-     "price": 130.65,
-     "ticker": "DIS"
-    },
-    {
-     "cap": 198213781457,
-     "chg_1d_pct": 1.44,
-     "fundamentals": {
-      "consensus": "buy",
-      "div_yield_pct": 6.05,
-      "forward_pe": 8.9,
-      "margin_pct": 11.8,
-      "rating": "strong",
-      "rev_growth_pct": 1.5,
-      "score": 2,
-      "target_upside_pct": 5.5
-     },
-     "name": "Verizon Communications Inc.",
-     "price": 47.47,
-     "ticker": "VZ"
-    },
-    {
-     "cap": 186485516833,
-     "chg_1d_pct": 1.18,
-     "fundamentals": {
-      "consensus": "buy",
-      "div_yield_pct": 2.75,
-      "forward_pe": 12.1,
-      "margin_pct": 12.0,
-      "rating": "strong",
-      "rev_growth_pct": 7.4,
-      "score": 5,
-      "target_upside_pct": 30.3
-     },
-     "name": "T-Mobile US, Inc.",
-     "price": 172.32,
-     "ticker": "TMUS"
-    },
-    {
-     "cap": 160437143700,
-     "chg_1d_pct": 1.43,
-     "fundamentals": {
-      "consensus": "buy",
-      "div_yield_pct": 4.87,
-      "forward_pe": 8.9,
-      "margin_pct": 10.2,
-      "rating": "strong",
-      "rev_growth_pct": 5.3,
-      "score": 2,
-      "target_upside_pct": 18.7
-     },
-     "name": "AT&T Inc.",
-     "price": 23.09,
-     "ticker": "T"
-    },
-    {
-     "cap": 129737374200,
-     "chg_1d_pct": -0.81,
-     "fundamentals": {
-      "consensus": "buy",
-      "div_yield_pct": 0.0,
-      "forward_pe": 20.2,
-      "margin_pct": 65.9,
-      "rating": "strong",
-      "rev_growth_pct": 55.5,
-      "score": 2,
-      "target_upside_pct": 9.0
-     },
-     "name": "Applovin Corporation",
-     "price": 424.35,
-     "ticker": "APP"
-    },
-    {
-     "cap": 90744113115,
-     "chg_1d_pct": 0.45,
-     "fundamentals": {
-      "consensus": "hold",
-      "div_yield_pct": 5.21,
-      "forward_pe": 7.2,
-      "margin_pct": 9.2,
-      "rating": "strong",
-      "rev_growth_pct": -6.1,
-      "score": 2,
-      "target_upside_pct": 9.9
-     },
-     "name": "Comcast Corporation",
-     "price": 25.47,
-     "ticker": "CMCSA"
-    }
-   ],
-   "vs_sma200_pct": -0.96
+   "vs_sma200_pct": 7.68
   },
   {
    "above_sma200": true,
    "chg": {
-    "1m": 2.8,
-    "1w": 3.19,
-    "1y": 2.68,
-    "3m": 5.76,
-    "6m": 4.06
+    "1m": -0.82,
+    "1w": -0.63,
+    "1y": 18.24,
+    "3m": 5.34,
+    "6m": 20.02
+   },
+   "comment": "Outperforming the market short and medium term \u2014 money flowing in",
+   "name": "Health Care",
+   "price": 182.52,
+   "rank": 2,
+   "rs": {
+    "1m": 1.19,
+    "3m": 9.74,
+    "6m": 22.39
+   },
+   "rs_score": 7.36,
+   "state": "leading",
+   "symbol": "XLV",
+   "top": [
+    {
+     "cap": 1240367708675,
+     "chg_1d_pct": -1.39,
+     "fundamentals": {
+      "consensus": "buy",
+      "div_yield_pct": 0.49,
+      "forward_pe": 27.2,
+      "margin_pct": 31.9,
+      "rating": "strong",
+      "rev_growth_pct": 38.6,
+      "score": 2,
+      "target_upside_pct": 6.6
+     },
+     "name": "Eli Lilly and Company",
+     "price": 1390.95,
+     "ticker": "LLY"
+    },
+    {
+     "cap": 636420022792,
+     "chg_1d_pct": -1.18,
+     "fundamentals": {
+      "consensus": "buy",
+      "div_yield_pct": 2.0,
+      "forward_pe": 22.9,
+      "margin_pct": 16.2,
+      "rating": "neutral",
+      "rev_growth_pct": 5.9,
+      "score": 0,
+      "target_upside_pct": 5.9
+     },
+     "name": "Johnson & Johnson",
+     "price": 264.38,
+     "ticker": "JNJ"
+    },
+    {
+     "cap": 504596029677,
+     "chg_1d_pct": -0.21,
+     "fundamentals": {
+      "consensus": "buy",
+      "div_yield_pct": 2.42,
+      "forward_pe": 17.6,
+      "margin_pct": 15.7,
+      "rating": "strong",
+      "rev_growth_pct": 10.3,
+      "score": 2,
+      "target_upside_pct": 11.0
+     },
+     "name": "AbbVie Inc.",
+     "price": 285.6,
+     "ticker": "ABBV"
+    },
+    {
+     "cap": 352567435241,
+     "chg_1d_pct": 0.02,
+     "fundamentals": {
+      "consensus": "buy",
+      "div_yield_pct": 2.47,
+      "forward_pe": 15.9,
+      "margin_pct": 3.6,
+      "rating": "neutral",
+      "rev_growth_pct": 4.7,
+      "score": 0,
+      "target_upside_pct": 13.2
+     },
+     "name": "Merck & Company, Inc.",
+     "price": 142.75,
+     "ticker": "MRK"
+    },
+    {
+     "cap": 329629174319,
+     "chg_1d_pct": 1.04,
+     "fundamentals": {
+      "consensus": "buy",
+      "div_yield_pct": 2.58,
+      "forward_pe": 15.5,
+      "margin_pct": 3.5,
+      "rating": "strong",
+      "rev_growth_pct": -0.4,
+      "score": 4,
+      "target_upside_pct": 30.5
+     },
+     "name": "UnitedHealth Group Incorporated",
+     "price": 362.97,
+     "ticker": "UNH"
+    },
+    {
+     "cap": 258094823657,
+     "chg_1d_pct": -1.14,
+     "fundamentals": {
+      "consensus": "strong_buy",
+      "div_yield_pct": 0.27,
+      "forward_pe": 25.0,
+      "margin_pct": 14.9,
+      "rating": "neutral",
+      "rev_growth_pct": 9.1,
+      "score": 1,
+      "target_upside_pct": 8.7
+     },
+     "name": "Thermo Fisher Scientific Inc",
+     "price": 694.51,
+     "ticker": "TMO"
+    },
+    {
+     "cap": 257721495000,
+     "chg_1d_pct": -1.01,
+     "fundamentals": {
+      "consensus": "hold",
+      "div_yield_pct": 2.09,
+      "forward_pe": 19.0,
+      "margin_pct": 24.1,
+      "rating": "neutral",
+      "rev_growth_pct": 8.5,
+      "score": 0,
+      "target_upside_pct": -7.1
+     },
+     "name": "Amgen Inc.",
+     "price": 477.52,
+     "ticker": "AMGN"
+    },
+    {
+     "cap": 213301704353,
+     "chg_1d_pct": -1.38,
+     "fundamentals": {
+      "consensus": "buy",
+      "div_yield_pct": 1.88,
+      "forward_pe": 16.9,
+      "margin_pct": -12.5,
+      "rating": "neutral",
+      "rev_growth_pct": 6.8,
+      "score": 1,
+      "target_upside_pct": 2.4
+     },
+     "name": "Gilead Sciences, Inc.",
+     "price": 171.8,
+     "ticker": "GILD"
+    },
+    {
+     "cap": 177856541154,
+     "chg_1d_pct": -3.74,
+     "fundamentals": {
+      "consensus": "buy",
+      "div_yield_pct": 2.38,
+      "forward_pe": 17.2,
+      "margin_pct": 9.7,
+      "rating": "neutral",
+      "rev_growth_pct": 14.5,
+      "score": 1,
+      "target_upside_pct": 16.8
+     },
+     "name": "Abbott Laboratories",
+     "price": 102.11,
+     "ticker": "ABT"
+    },
+    {
+     "cap": 161640655794,
+     "chg_1d_pct": -0.13,
+     "fundamentals": {
+      "consensus": "strong_buy",
+      "div_yield_pct": 0.7,
+      "forward_pe": 24.5,
+      "margin_pct": 16.9,
+      "rating": "strong",
+      "rev_growth_pct": 8.3,
+      "score": 2,
+      "target_upside_pct": 13.8
+     },
+     "name": "Danaher Corporation",
+     "price": 228.38,
+     "ticker": "DHR"
+    }
+   ],
+   "vs_sma200_pct": 12.73
+  },
+  {
+   "above_sma200": true,
+   "chg": {
+    "1m": 2.93,
+    "1w": 2.79,
+    "1y": 2.16,
+    "3m": 3.7,
+    "6m": 2.99
    },
    "comment": "Outperforming the market short and medium term \u2014 money flowing in",
    "name": "Consumer Discretionary",
-   "price": 121.47,
-   "rank": 4,
+   "price": 120.77,
+   "rank": 3,
    "rs": {
-    "1m": 4.35,
-    "3m": 8.99,
-    "6m": 5.89
+    "1m": 4.94,
+    "3m": 8.1,
+    "6m": 5.36
    },
-   "rs_score": 6.21,
+   "rs_score": 6.11,
    "state": "leading",
    "symbol": "XLY",
    "top": [
     {
-     "cap": 2821374662874,
-     "chg_1d_pct": -0.08,
+     "cap": 2783724779848,
+     "chg_1d_pct": -1.41,
      "fundamentals": {
       "consensus": "strong_buy",
       "div_yield_pct": 0.0,
-      "forward_pe": 24.0,
+      "forward_pe": 23.7,
       "margin_pct": 16.9,
       "rating": "neutral",
       "rev_growth_pct": 12.1,
       "score": 0,
-      "target_upside_pct": 24.4
+      "target_upside_pct": 26.1
      },
      "name": "Amazon.com, Inc.",
-     "price": 262.28,
+     "price": 258.78,
      "ticker": "AMZN"
     },
     {
-     "cap": 1590699288323,
-     "chg_1d_pct": -0.22,
+     "cap": 1595281271445,
+     "chg_1d_pct": 0.04,
      "fundamentals": {
       "consensus": "buy",
       "div_yield_pct": 0.0,
-      "forward_pe": 196.0,
+      "forward_pe": 196.7,
       "margin_pct": 3.1,
       "rating": "neutral",
       "rev_growth_pct": -0.2,
       "score": -1,
-      "target_upside_pct": -0.3
+      "target_upside_pct": -0.7
      },
      "name": "Tesla, Inc.",
-     "price": 423.54,
+     "price": 424.76,
      "ticker": "TSLA"
     },
     {
-     "cap": 355940741973,
-     "chg_1d_pct": 0.48,
+     "cap": 353846796941,
+     "chg_1d_pct": -0.41,
      "fundamentals": {
       "consensus": "buy",
       "div_yield_pct": 2.62,
-      "forward_pe": 22.8,
+      "forward_pe": 22.6,
       "margin_pct": 8.4,
       "rating": "neutral",
       "rev_growth_pct": 4.9,
       "score": 1,
-      "target_upside_pct": 5.1
+      "target_upside_pct": 5.8
      },
      "name": "Home Depot, Inc. (The)",
-     "price": 356.97,
+     "price": 354.87,
      "ticker": "HD"
     },
     {
-     "cap": 196810122943,
-     "chg_1d_pct": 1.91,
+     "cap": 199652146379,
+     "chg_1d_pct": 0.86,
      "fundamentals": {
       "consensus": "buy",
-      "div_yield_pct": 2.84,
-      "forward_pe": 20.3,
+      "div_yield_pct": 2.77,
+      "forward_pe": 20.6,
       "margin_pct": 32.4,
       "rating": "strong",
       "rev_growth_pct": 1.1,
       "score": 2,
-      "target_upside_pct": 7.9
+      "target_upside_pct": 6.0
      },
      "name": "McDonald's Corporation",
-     "price": 277.0,
+     "price": 281.0,
      "ticker": "MCD"
     },
     {
-     "cap": 150471792589,
-     "chg_1d_pct": -0.08,
+     "cap": 151930002458,
+     "chg_1d_pct": 0.67,
      "fundamentals": {
       "consensus": "buy",
       "div_yield_pct": 1.41,
-      "forward_pe": 23.9,
+      "forward_pe": 24.1,
       "margin_pct": 9.8,
       "rating": "strong",
       "rev_growth_pct": 5.5,
       "score": 2,
-      "target_upside_pct": 21.4
+      "target_upside_pct": 20.3
      },
      "name": "TJX Companies, Inc. (The)",
-     "price": 136.21,
+     "price": 137.53,
      "ticker": "TJX"
     },
     {
-     "cap": 132900900000,
-     "chg_1d_pct": 0.08,
+     "cap": 133562880000,
+     "chg_1d_pct": 0.68,
      "fundamentals": {
       "consensus": "buy",
       "div_yield_pct": 2.11,
-      "forward_pe": 18.6,
+      "forward_pe": 18.7,
       "margin_pct": 7.3,
       "rating": "strong",
       "rev_growth_pct": 9.3,
       "score": 2,
-      "target_upside_pct": 5.4
+      "target_upside_pct": 5.0
      },
      "name": "Lowe's Companies, Inc.",
-     "price": 236.9,
+     "price": 238.08,
      "ticker": "LOW"
     },
     {
-     "cap": 126871403999,
-     "chg_1d_pct": 1.69,
+     "cap": 124683180000,
+     "chg_1d_pct": -0.55,
      "fundamentals": {
       "consensus": "buy",
-      "div_yield_pct": 2.3,
-      "forward_pe": 29.9,
+      "div_yield_pct": 2.29,
+      "forward_pe": 29.4,
       "margin_pct": 6.7,
       "rating": "neutral",
       "rev_growth_pct": -4.5,
       "score": 1,
-      "target_upside_pct": 0.2
+      "target_upside_pct": 2.0
      },
      "name": "Starbucks Corporation",
-     "price": 111.32,
+     "price": 109.4,
      "ticker": "SBUX"
     },
     {
-     "cap": 124632594212,
-     "chg_1d_pct": -1.29,
+     "cap": 121458420102,
+     "chg_1d_pct": -1.78,
      "fundamentals": {
       "consensus": "buy",
       "div_yield_pct": 0.0,
-      "forward_pe": 6.9,
+      "forward_pe": 6.8,
       "margin_pct": 20.5,
       "rating": "strong",
       "rev_growth_pct": 0.1,
       "score": 4,
-      "target_upside_pct": 30.3
+      "target_upside_pct": 33.6
      },
      "name": "PDD Holdings Inc.",
-     "price": 87.56,
+     "price": 85.33,
      "ticker": "PDD"
     },
     {
-     "cap": 117448324544,
-     "chg_1d_pct": 0.52,
+     "cap": 114620018253,
+     "chg_1d_pct": -2.3,
      "fundamentals": {
       "consensus": "buy",
       "div_yield_pct": 1.11,
-      "forward_pe": 12.4,
+      "forward_pe": 12.1,
       "margin_pct": 25.5,
       "rating": "strong",
       "rev_growth_pct": -1.3,
       "score": 4,
-      "target_upside_pct": 41.9
+      "target_upside_pct": 45.4
      },
      "name": "Booking Holdings Inc. Common St",
-     "price": 151.57,
+     "price": 147.92,
      "ticker": "BKNG"
     },
     {
-     "cap": 112096670523,
-     "chg_1d_pct": -0.59,
+     "cap": 111817160583,
+     "chg_1d_pct": -0.73,
      "fundamentals": {
       "consensus": "buy",
       "div_yield_pct": 0.68,
-      "forward_pe": 31.6,
+      "forward_pe": 31.4,
       "margin_pct": 35.0,
       "rating": "neutral",
       "rev_growth_pct": 11.3,
       "score": 1,
-      "target_upside_pct": -0.1
+      "target_upside_pct": 0.2
      },
      "name": "Marriott International",
-     "price": 425.11,
+     "price": 424.05,
      "ticker": "MAR"
     }
    ],
-   "vs_sma200_pct": 5.24
+   "vs_sma200_pct": 4.62
   },
   {
    "above_sma200": true,
    "chg": {
-    "1m": 2.18,
-    "1w": 2.81,
-    "1y": 0.82,
-    "3m": 4.57,
-    "6m": 2.08
+    "1m": 2.83,
+    "1w": 2.38,
+    "1y": 1.62,
+    "3m": 3.76,
+    "6m": 1.62
    },
    "comment": "Outperforming the market short and medium term \u2014 money flowing in",
    "name": "Utilities",
-   "price": 44.62,
-   "rank": 5,
+   "price": 44.65,
+   "rank": 4,
    "rs": {
-    "1m": 3.73,
-    "3m": 7.8,
-    "6m": 3.91
+    "1m": 4.84,
+    "3m": 8.16,
+    "6m": 3.99
    },
-   "rs_score": 5.18,
+   "rs_score": 5.87,
    "state": "leading",
    "symbol": "XLU",
    "top": [
     {
-     "cap": 183074438325,
-     "chg_1d_pct": 2.39,
+     "cap": 182365332503,
+     "chg_1d_pct": -0.03,
      "fundamentals": {
       "consensus": "buy",
-      "div_yield_pct": 2.91,
-      "forward_pe": 20.1,
+      "div_yield_pct": 2.85,
+      "forward_pe": 20.0,
       "margin_pct": 40.4,
       "rating": "neutral",
       "rev_growth_pct": 1.6,
       "score": 1,
-      "target_upside_pct": 7.4
+      "target_upside_pct": 7.9
      },
      "name": "NextEra Energy, Inc.",
-     "price": 87.78,
+     "price": 87.44,
      "ticker": "NEE"
     },
     {
-     "cap": 107769984968,
-     "chg_1d_pct": 1.62,
+     "cap": 108390000572,
+     "chg_1d_pct": 0.27,
      "fundamentals": {
       "consensus": "hold",
-      "div_yield_pct": 3.23,
-      "forward_pe": 19.4,
+      "div_yield_pct": 3.17,
+      "forward_pe": 19.5,
       "margin_pct": 16.0,
       "rating": "neutral",
       "rev_growth_pct": 13.0,
       "score": 0,
-      "target_upside_pct": 1.9
+      "target_upside_pct": 1.3
      },
      "name": "Southern Company (The)",
-     "price": 95.6,
+     "price": 96.15,
      "ticker": "SO"
     },
     {
-     "cap": 102540290422,
-     "chg_1d_pct": 0.84,
+     "cap": 102399963102,
+     "chg_1d_pct": 0.03,
      "fundamentals": {
       "consensus": "buy",
-      "div_yield_pct": 3.33,
-      "forward_pe": 18.4,
+      "div_yield_pct": 3.31,
+      "forward_pe": 18.3,
       "margin_pct": 16.2,
       "rating": "neutral",
       "rev_growth_pct": 6.6,
       "score": 1,
-      "target_upside_pct": 2.3
+      "target_upside_pct": 2.5
      },
      "name": "Duke Energy Corporation (Holdin",
-     "price": 131.53,
+     "price": 131.35,
      "ticker": "DUK"
     },
     {
-     "cap": 93625006817,
-     "chg_1d_pct": 3.45,
+     "cap": 94096381479,
+     "chg_1d_pct": 0.9,
      "fundamentals": {
       "consensus": "buy",
-      "div_yield_pct": 0.67,
-      "forward_pe": 19.5,
+      "div_yield_pct": 0.65,
+      "forward_pe": 19.7,
       "margin_pct": 12.8,
       "rating": "strong",
       "rev_growth_pct": 45.4,
       "score": 2,
-      "target_upside_pct": 29.0
+      "target_upside_pct": 28.2
      },
      "name": "Constellation Energy Corporatio",
-     "price": 262.18,
+     "price": 263.5,
      "ticker": "CEG"
     },
     {
-     "cap": 70586745801,
-     "chg_1d_pct": 1.37,
+     "cap": 70896885669,
+     "chg_1d_pct": 0.01,
      "fundamentals": {
       "consensus": "buy",
-      "div_yield_pct": 3.03,
-      "forward_pe": 18.8,
+      "div_yield_pct": 2.98,
+      "forward_pe": 18.9,
       "margin_pct": 14.2,
       "rating": "neutral",
       "rev_growth_pct": 13.7,
       "score": 1,
-      "target_upside_pct": 9.4
+      "target_upside_pct": 9.0
      },
      "name": "American Electric Power Company",
-     "price": 129.73,
+     "price": 130.3,
      "ticker": "AEP"
     },
     {
-     "cap": 61592259254,
-     "chg_1d_pct": 1.98,
+     "cap": 61416356757,
+     "chg_1d_pct": -0.16,
      "fundamentals": {
       "consensus": "hold",
-      "div_yield_pct": 3.89,
+      "div_yield_pct": 3.82,
       "forward_pe": 18.3,
       "margin_pct": 14.0,
       "rating": "neutral",
       "rev_growth_pct": 24.1,
       "score": 0,
-      "target_upside_pct": 0.5
+      "target_upside_pct": 0.8
      },
      "name": "Dominion Energy, Inc.",
-     "price": 70.03,
+     "price": 69.83,
      "ticker": "D"
     },
     {
-     "cap": 53283690255,
-     "chg_1d_pct": 2.3,
+     "cap": 53479802475,
+     "chg_1d_pct": 1.55,
      "fundamentals": {
       "consensus": "buy",
-      "div_yield_pct": 3.3,
+      "div_yield_pct": 3.26,
       "forward_pe": 14.8,
       "margin_pct": 22.5,
       "rating": "strong",
       "rev_growth_pct": 1.3,
       "score": 3,
-      "target_upside_pct": 18.8
+      "target_upside_pct": 18.3
      },
      "name": "DBA Sempra",
-     "price": 81.51,
+     "price": 81.81,
      "ticker": "SRE"
     },
     {
-     "cap": 51498100083,
-     "chg_1d_pct": 1.23,
-     "fundamentals": {
-      "consensus": "buy",
-      "div_yield_pct": 2.49,
-      "forward_pe": 21.6,
-      "margin_pct": 14.6,
-      "rating": "neutral",
-      "rev_growth_pct": 14.5,
-      "score": 1,
-      "target_upside_pct": 9.8
-     },
-     "name": "Entergy Corporation",
-     "price": 110.37,
-     "ticker": "ETR"
-    },
-    {
-     "cap": 51289987049,
-     "chg_1d_pct": 1.28,
+     "cap": 51446054439,
+     "chg_1d_pct": 0.48,
      "fundamentals": {
       "consensus": "strong_buy",
-      "div_yield_pct": 2.92,
+      "div_yield_pct": 2.89,
       "forward_pe": 18.0,
       "margin_pct": 17.9,
       "rating": "neutral",
       "rev_growth_pct": 6.6,
       "score": 1,
-      "target_upside_pct": 10.6
+      "target_upside_pct": 10.3
      },
      "name": "Xcel Energy Inc.",
-     "price": 82.16,
+     "price": 82.41,
      "ticker": "XEL"
     },
     {
-     "cap": 47343840730,
-     "chg_1d_pct": 1.09,
+     "cap": 51386117261,
+     "chg_1d_pct": 0.42,
+     "fundamentals": {
+      "consensus": "buy",
+      "div_yield_pct": 2.48,
+      "forward_pe": 21.5,
+      "margin_pct": 14.6,
+      "rating": "neutral",
+      "rev_growth_pct": 14.5,
+      "score": 1,
+      "target_upside_pct": 10.0
+     },
+     "name": "Entergy Corporation",
+     "price": 110.13,
+     "ticker": "ETR"
+    },
+    {
+     "cap": 47333608648,
+     "chg_1d_pct": 0.3,
      "fundamentals": {
       "consensus": "hold",
-      "div_yield_pct": 3.67,
+      "div_yield_pct": 3.64,
       "forward_pe": 15.3,
       "margin_pct": 10.2,
       "rating": "weak",
       "rev_growth_pct": 9.2,
       "score": -2,
-      "target_upside_pct": 3.8
+      "target_upside_pct": 3.9
      },
      "name": "Exelon Corporation",
-     "price": 46.27,
+     "price": 46.26,
      "ticker": "EXC"
+    }
+   ],
+   "vs_sma200_pct": 0.81
+  },
+  {
+   "above_sma200": false,
+   "chg": {
+    "1m": 7.09,
+    "1w": 3.08,
+    "1y": -5.73,
+    "3m": -4.19,
+    "6m": -3.96
+   },
+   "comment": "Outperforming the market short and medium term \u2014 money flowing in",
+   "name": "Communication Services",
+   "price": 108.63,
+   "rank": 5,
+   "rs": {
+    "1m": 9.1,
+    "3m": 0.21,
+    "6m": -1.59
+   },
+   "rs_score": 4.38,
+   "state": "leading",
+   "symbol": "XLC",
+   "top": [
+    {
+     "cap": 1711508015500,
+     "chg_1d_pct": 0.03,
+     "fundamentals": {
+      "consensus": "strong_buy",
+      "div_yield_pct": 0.3,
+      "forward_pe": 19.1,
+      "margin_pct": 50.0,
+      "rating": "neutral",
+      "rev_growth_pct": 24.7,
+      "score": 0,
+      "target_upside_pct": 35.2
+     },
+     "name": "Alphabet Inc.",
+     "price": 291.71,
+     "ticker": "GOOGL"
+    },
+    {
+     "cap": 1582465923866,
+     "chg_1d_pct": -0.26,
+     "fundamentals": {
+      "consensus": "strong_buy",
+      "div_yield_pct": 0.31,
+      "forward_pe": 18.8,
+      "margin_pct": 50.0,
+      "rating": "neutral",
+      "rev_growth_pct": 24.7,
+      "score": 0,
+      "target_upside_pct": 35.3
+     },
+     "name": "Alphabet Inc.",
+     "price": 287.74,
+     "ticker": "GOOG"
+    },
+    {
+     "cap": 1378040566925,
+     "chg_1d_pct": -2.91,
+     "fundamentals": {
+      "consensus": "strong_buy",
+      "div_yield_pct": 0.32,
+      "forward_pe": 17.6,
+      "margin_pct": 31.1,
+      "rating": "strong",
+      "rev_growth_pct": 26.1,
+      "score": 3,
+      "target_upside_pct": 34.5
+     },
+     "name": "Meta Platforms, Inc.",
+     "price": 627.51,
+     "ticker": "META"
+    },
+    {
+     "cap": 251721536003,
+     "chg_1d_pct": -0.7,
+     "fundamentals": {
+      "consensus": "buy",
+      "div_yield_pct": 0.0,
+      "forward_pe": 15.9,
+      "margin_pct": 29.7,
+      "rating": "strong",
+      "rev_growth_pct": 11.8,
+      "score": 4,
+      "target_upside_pct": 41.4
+     },
+     "name": "Netflix, Inc.",
+     "price": 59.78,
+     "ticker": "NFLX"
+    },
+    {
+     "cap": 225659659548,
+     "chg_1d_pct": -1.07,
+     "fundamentals": {
+      "consensus": "buy",
+      "div_yield_pct": 1.52,
+      "forward_pe": 15.2,
+      "margin_pct": 9.7,
+      "rating": "strong",
+      "rev_growth_pct": 15.5,
+      "score": 2,
+      "target_upside_pct": 1.1
+     },
+     "name": "Walt Disney Company (The)",
+     "price": 129.95,
+     "ticker": "DIS"
+    },
+    {
+     "cap": 198046759101,
+     "chg_1d_pct": -0.82,
+     "fundamentals": {
+      "consensus": "buy",
+      "div_yield_pct": 5.92,
+      "forward_pe": 8.9,
+      "margin_pct": 11.8,
+      "rating": "strong",
+      "rev_growth_pct": 1.5,
+      "score": 2,
+      "target_upside_pct": 5.6
+     },
+     "name": "Verizon Communications Inc.",
+     "price": 47.43,
+     "ticker": "VZ"
+    },
+    {
+     "cap": 182589579852,
+     "chg_1d_pct": -2.82,
+     "fundamentals": {
+      "consensus": "buy",
+      "div_yield_pct": 2.7,
+      "forward_pe": 11.8,
+      "margin_pct": 12.0,
+      "rating": "strong",
+      "rev_growth_pct": 7.4,
+      "score": 5,
+      "target_upside_pct": 33.2
+     },
+     "name": "T-Mobile US, Inc.",
+     "price": 168.72,
+     "ticker": "TMUS"
+    },
+    {
+     "cap": 159047475933,
+     "chg_1d_pct": -0.69,
+     "fundamentals": {
+      "consensus": "buy",
+      "div_yield_pct": 4.82,
+      "forward_pe": 8.8,
+      "margin_pct": 10.2,
+      "rating": "strong",
+      "rev_growth_pct": 5.3,
+      "score": 2,
+      "target_upside_pct": 20.3
+     },
+     "name": "AT&T Inc.",
+     "price": 22.89,
+     "ticker": "T"
+    },
+    {
+     "cap": 122546557560,
+     "chg_1d_pct": -5.1,
+     "fundamentals": {
+      "consensus": "buy",
+      "div_yield_pct": 0.0,
+      "forward_pe": 19.1,
+      "margin_pct": 65.9,
+      "rating": "strong",
+      "rev_growth_pct": 55.5,
+      "score": 3,
+      "target_upside_pct": 15.3
+     },
+     "name": "Applovin Corporation",
+     "price": 400.83,
+     "ticker": "APP"
+    },
+    {
+     "cap": 88748953973,
+     "chg_1d_pct": -1.5,
+     "fundamentals": {
+      "consensus": "hold",
+      "div_yield_pct": 5.22,
+      "forward_pe": 7.1,
+      "margin_pct": 9.2,
+      "rating": "strong",
+      "rev_growth_pct": -6.1,
+      "score": 2,
+      "target_upside_pct": 12.3
+     },
+     "name": "Comcast Corporation",
+     "price": 24.91,
+     "ticker": "CMCSA"
+    }
+   ],
+   "vs_sma200_pct": -2.74
+  },
+  {
+   "above_sma200": true,
+   "chg": {
+    "1m": 0.5,
+    "1w": 0.07,
+    "1y": 7.07,
+    "3m": -0.81,
+    "6m": -1.15
+   },
+   "comment": "Outperforming the market short and medium term \u2014 money flowing in",
+   "name": "Real Estate",
+   "price": 43.89,
+   "rank": 6,
+   "rs": {
+    "1m": 2.51,
+    "3m": 3.59,
+    "6m": 1.22
+   },
+   "rs_score": 2.69,
+   "state": "leading",
+   "symbol": "XLRE",
+   "top": [
+    {
+     "cap": 177000989193,
+     "chg_1d_pct": 2.24,
+     "fundamentals": {
+      "consensus": "buy",
+      "div_yield_pct": 1.39,
+      "forward_pe": 84.3,
+      "margin_pct": 12.1,
+      "rating": "strong",
+      "rev_growth_pct": 38.4,
+      "score": 2,
+      "target_upside_pct": 6.4
+     },
+     "name": "Welltower Inc.",
+     "price": 250.74,
+     "ticker": "WELL"
+    },
+    {
+     "cap": 119283323720,
+     "chg_1d_pct": -0.04,
+     "fundamentals": {
+      "consensus": "buy",
+      "div_yield_pct": 3.34,
+      "forward_pe": 35.5,
+      "margin_pct": 43.1,
+      "rating": "strong",
+      "rev_growth_pct": 10.2,
+      "score": 3,
+      "target_upside_pct": 18.9
+     },
+     "name": "Prologis, Inc.",
+     "price": 127.94,
+     "ticker": "PLD"
+    },
+    {
+     "cap": 100285080336,
+     "chg_1d_pct": 0.66,
+     "fundamentals": {
+      "consensus": "strong_buy",
+      "div_yield_pct": 2.04,
+      "forward_pe": 49.1,
+      "margin_pct": 16.2,
+      "rating": "strong",
+      "rev_growth_pct": 10.4,
+      "score": 2,
+      "target_upside_pct": 21.4
+     },
+     "name": "Equinix, Inc.",
+     "price": 1016.84,
+     "ticker": "EQIX"
+    },
+    {
+     "cap": 84690042082,
+     "chg_1d_pct": -0.61,
+     "fundamentals": {
+      "consensus": "strong_buy",
+      "div_yield_pct": 3.91,
+      "forward_pe": 26.0,
+      "margin_pct": 30.1,
+      "rating": "neutral",
+      "rev_growth_pct": 2.5,
+      "score": 1,
+      "target_upside_pct": 18.9
+     },
+     "name": "American Tower Corporation (REI",
+     "price": 181.78,
+     "ticker": "AMT"
+    },
+    {
+     "cap": 74759951992,
+     "chg_1d_pct": -0.06,
+     "fundamentals": {
+      "consensus": "buy",
+      "div_yield_pct": 3.99,
+      "forward_pe": 34.0,
+      "margin_pct": 63.1,
+      "rating": "neutral",
+      "rev_growth_pct": 13.3,
+      "score": -1,
+      "target_upside_pct": 3.6
+     },
+     "name": "Simon Property Group, Inc.",
+     "price": 230.54,
+     "ticker": "SPG"
+    },
+    {
+     "cap": 63358390342,
+     "chg_1d_pct": -0.01,
+     "fundamentals": {
+      "consensus": "strong_buy",
+      "div_yield_pct": 2.85,
+      "forward_pe": 59.2,
+      "margin_pct": 13.1,
+      "rating": "strong",
+      "rev_growth_pct": 20.7,
+      "score": 3,
+      "target_upside_pct": 30.6
+     },
+     "name": "Digital Realty Trust, Inc.",
+     "price": 171.25,
+     "ticker": "DLR"
+    },
+    {
+     "cap": 58812161573,
+     "chg_1d_pct": 0.3,
+     "fundamentals": {
+      "consensus": "hold",
+      "div_yield_pct": 3.59,
+      "forward_pe": 37.9,
+      "margin_pct": 37.7,
+      "rating": "neutral",
+      "rev_growth_pct": 10.8,
+      "score": 0,
+      "target_upside_pct": 2.8
+     },
+     "name": "Public Storage",
+     "price": 334.96,
+     "ticker": "PSA"
+    },
+    {
+     "cap": 55576554788,
+     "chg_1d_pct": 0.44,
+     "fundamentals": {
+      "consensus": "hold",
+      "div_yield_pct": 5.54,
+      "forward_pe": 38.4,
+      "margin_pct": 21.8,
+      "rating": "neutral",
+      "rev_growth_pct": 10.2,
+      "score": 1,
+      "target_upside_pct": 7.1
+     },
+     "name": "Realty Income Corporation",
+     "price": 59.6,
+     "ticker": "O"
+    },
+    {
+     "cap": 43215626677,
+     "chg_1d_pct": 0.68,
+     "fundamentals": {
+      "consensus": "buy",
+      "div_yield_pct": 2.36,
+      "forward_pe": 141.1,
+      "margin_pct": 3.9,
+      "rating": "neutral",
+      "rev_growth_pct": 21.5,
+      "score": -1,
+      "target_upside_pct": 12.7
+     },
+     "name": "Ventas, Inc.",
+     "price": 88.89,
+     "ticker": "VTR"
+    },
+    {
+     "cap": 39632723967,
+     "chg_1d_pct": -0.52,
+     "fundamentals": {
+      "div_yield_pct": 0.0,
+      "forward_pe": 15.2,
+      "margin_pct": 3.1,
+      "rating": "strong",
+      "rev_growth_pct": 12.7,
+      "score": 2,
+      "target_upside_pct": 25.8
+     },
+     "name": "CBRE Group Inc",
+     "price": 135.35,
+     "ticker": "CBRE"
     }
    ],
    "vs_sma200_pct": 0.73
@@ -990,45 +1184,45 @@
   {
    "above_sma200": true,
    "chg": {
-    "1m": -0.35,
-    "1w": 2.23,
-    "1y": 8.45,
-    "3m": -0.52,
-    "6m": 12.76
+    "1m": -1.03,
+    "1w": 0.16,
+    "1y": 7.12,
+    "3m": -3.35,
+    "6m": 8.45
    },
    "comment": "Outperforming the market short and medium term \u2014 money flowing in",
    "name": "Financials",
-   "price": 57.36,
-   "rank": 6,
+   "price": 56.6,
+   "rank": 7,
    "rs": {
-    "1m": 1.2,
-    "3m": 2.71,
-    "6m": 14.59
+    "1m": 0.98,
+    "3m": 1.05,
+    "6m": 10.82
    },
-   "rs_score": 3.74,
+   "rs_score": 2.48,
    "state": "leading",
    "symbol": "XLF",
    "top": [
     {
-     "cap": 874324575693,
-     "chg_1d_pct": 0.68,
+     "cap": 859882009150,
+     "chg_1d_pct": -1.29,
      "fundamentals": {
       "consensus": "buy",
-      "div_yield_pct": 2.04,
-      "forward_pe": 12.7,
+      "div_yield_pct": 2.03,
+      "forward_pe": 12.5,
       "margin_pct": 34.6,
       "rating": "strong",
       "rev_growth_pct": 10.2,
-      "score": 2,
-      "target_upside_pct": 14.6
+      "score": 3,
+      "target_upside_pct": 16.6
      },
      "name": "JP Morgan Chase & Co.",
-     "price": 326.3,
+     "price": 320.91,
      "ticker": "JPM"
     },
     {
-     "cap": 802223671081,
-     "chg_1d_pct": -0.0,
+     "cap": 803272402589,
+     "chg_1d_pct": -0.26,
      "fundamentals": {
       "consensus": "hold",
       "div_yield_pct": 0.0,
@@ -1037,370 +1231,370 @@
       "rating": "neutral",
       "rev_growth_pct": 11.2,
       "score": 0,
-      "target_upside_pct": -1.6
+      "target_upside_pct": -1.7
      },
      "name": "Berkshire Hathaway Inc. New",
-     "price": 573.71,
+     "price": 574.46,
      "ticker": "BRK-B"
     },
     {
-     "cap": 717260244213,
-     "chg_1d_pct": 1.69,
+     "cap": 714222975037,
+     "chg_1d_pct": -0.64,
      "fundamentals": {
       "consensus": "strong_buy",
-      "div_yield_pct": 0.73,
-      "forward_pe": 25.2,
+      "div_yield_pct": 0.72,
+      "forward_pe": 25.1,
       "margin_pct": 51.2,
       "rating": "strong",
       "rev_growth_pct": 13.2,
       "score": 2,
-      "target_upside_pct": 5.1
+      "target_upside_pct": 5.7
      },
      "name": "Visa Inc.",
-     "price": 432.16,
+     "price": 430.33,
      "ticker": "V"
     },
     {
-     "cap": 591411840975,
-     "chg_1d_pct": 1.95,
+     "cap": 584834069250,
+     "chg_1d_pct": -0.8,
      "fundamentals": {
       "consensus": "strong_buy",
-      "div_yield_pct": 0.53,
-      "forward_pe": 29.1,
+      "div_yield_pct": 0.6,
+      "forward_pe": 28.8,
       "margin_pct": 46.7,
       "rating": "strong",
       "rev_growth_pct": 14.0,
       "score": 2,
-      "target_upside_pct": 7.4
+      "target_upside_pct": 9.1
      },
      "name": "Mastercard Incorporated",
-     "price": 674.33,
+     "price": 666.83,
      "ticker": "MA"
     },
     {
-     "cap": 347236180553,
-     "chg_1d_pct": 0.47,
+     "cap": 337017090015,
+     "chg_1d_pct": -2.08,
      "fundamentals": {
       "consensus": "buy",
-      "div_yield_pct": 2.63,
-      "forward_pe": 9.4,
+      "div_yield_pct": 2.64,
+      "forward_pe": 9.2,
       "margin_pct": 28.1,
       "rating": "strong",
       "rev_growth_pct": 3.4,
       "score": 2,
-      "target_upside_pct": 26.9
+      "target_upside_pct": 30.8
      },
      "name": "Bank of America Corporation",
-     "price": 48.93,
+     "price": 47.49,
      "ticker": "BAC"
     },
     {
-     "cap": 278075313237,
-     "chg_1d_pct": 0.85,
+     "cap": 274021691257,
+     "chg_1d_pct": -0.61,
      "fundamentals": {
       "consensus": "buy",
       "div_yield_pct": 2.63,
-      "forward_pe": 12.9,
+      "forward_pe": 12.7,
       "margin_pct": 25.6,
       "rating": "strong",
       "rev_growth_pct": 10.8,
       "score": 2,
-      "target_upside_pct": 19.9
+      "target_upside_pct": 21.7
      },
      "name": "Morgan Stanley",
-     "price": 176.3,
+     "price": 173.73,
      "ticker": "MS"
     },
     {
-     "cap": 252832855994,
-     "chg_1d_pct": 1.39,
-     "fundamentals": {
-      "consensus": "buy",
-      "div_yield_pct": 2.45,
-      "forward_pe": 10.3,
-      "margin_pct": 27.6,
-      "rating": "strong",
-      "rev_growth_pct": 0.4,
-      "score": 4,
-      "target_upside_pct": 17.0
-     },
-     "name": "Wells Fargo & Company",
-     "price": 82.62,
-     "ticker": "WFC"
-    },
-    {
-     "cap": 250962813044,
-     "chg_1d_pct": 0.2,
+     "cap": 248564402711,
+     "chg_1d_pct": -0.52,
      "fundamentals": {
       "consensus": "buy",
       "div_yield_pct": 2.36,
-      "forward_pe": 11.4,
+      "forward_pe": 11.3,
       "margin_pct": 31.2,
       "rating": "strong",
       "rev_growth_pct": 23.3,
       "score": 3,
-      "target_upside_pct": 21.2
+      "target_upside_pct": 22.4
      },
      "name": "Goldman Sachs Group, Inc. (The)",
-     "price": 850.7,
+     "price": 842.57,
      "ticker": "GS"
     },
     {
-     "cap": 219292895515,
-     "chg_1d_pct": 2.19,
+     "cap": 248058960383,
+     "chg_1d_pct": -0.98,
      "fundamentals": {
       "consensus": "buy",
-      "div_yield_pct": 1.21,
-      "forward_pe": 15.9,
+      "div_yield_pct": 2.44,
+      "forward_pe": 10.1,
+      "margin_pct": 27.6,
+      "rating": "strong",
+      "rev_growth_pct": 0.4,
+      "score": 4,
+      "target_upside_pct": 19.2
+     },
+     "name": "Wells Fargo & Company",
+     "price": 81.06,
+     "ticker": "WFC"
+    },
+    {
+     "cap": 213609116245,
+     "chg_1d_pct": -2.3,
+     "fundamentals": {
+      "consensus": "buy",
+      "div_yield_pct": 1.19,
+      "forward_pe": 15.5,
       "margin_pct": 16.8,
       "rating": "strong",
       "rev_growth_pct": 11.3,
-      "score": 2,
-      "target_upside_pct": 13.2
+      "score": 3,
+      "target_upside_pct": 16.2
      },
      "name": "American Express Company",
-     "price": 321.39,
+     "price": 313.06,
      "ticker": "AXP"
     },
     {
-     "cap": 203782334583,
-     "chg_1d_pct": 0.33,
+     "cap": 200609961447,
+     "chg_1d_pct": -1.3,
      "fundamentals": {
       "consensus": "buy",
       "div_yield_pct": 2.25,
-      "forward_pe": 9.1,
+      "forward_pe": 8.9,
       "margin_pct": 23.2,
       "rating": "strong",
       "rev_growth_pct": 8.0,
       "score": 4,
-      "target_upside_pct": 26.0
+      "target_upside_pct": 27.4
      },
      "name": "Citigroup, Inc.",
-     "price": 119.48,
+     "price": 117.62,
      "ticker": "C"
     }
    ],
-   "vs_sma200_pct": 5.93
+   "vs_sma200_pct": 4.49
   },
   {
    "above_sma200": true,
    "chg": {
-    "1m": 0.44,
-    "1w": 0.85,
-    "1y": 6.67,
-    "3m": 0.23,
-    "6m": 0.74
+    "1m": -0.74,
+    "1w": 1.93,
+    "1y": 18.14,
+    "3m": -0.8,
+    "6m": 1.12
    },
    "comment": "Outperforming the market short and medium term \u2014 money flowing in",
-   "name": "Real Estate",
-   "price": 43.83,
-   "rank": 7,
+   "name": "Materials",
+   "price": 52.2,
+   "rank": 8,
    "rs": {
-    "1m": 1.99,
-    "3m": 3.46,
-    "6m": 2.57
+    "1m": 1.27,
+    "3m": 3.6,
+    "6m": 3.49
    },
-   "rs_score": 2.59,
+   "rs_score": 2.42,
    "state": "leading",
-   "symbol": "XLRE",
+   "symbol": "XLB",
    "top": [
     {
-     "cap": 173083163995,
-     "chg_1d_pct": 1.32,
+     "cap": 244184108303,
+     "chg_1d_pct": 0.95,
      "fundamentals": {
       "consensus": "buy",
-      "div_yield_pct": 1.41,
-      "forward_pe": 82.4,
-      "margin_pct": 12.1,
-      "rating": "strong",
-      "rev_growth_pct": 38.4,
-      "score": 2,
-      "target_upside_pct": 8.8
-     },
-     "name": "Welltower Inc.",
-     "price": 245.19,
-     "ticker": "WELL"
-    },
-    {
-     "cap": 119329940620,
-     "chg_1d_pct": -0.09,
-     "fundamentals": {
-      "div_yield_pct": 3.34,
-      "forward_pe": 35.5,
-      "margin_pct": 43.1,
-      "rating": "strong",
-      "rev_growth_pct": 10.2,
-      "score": 2,
-      "target_upside_pct": 18.8
-     },
-     "name": "Prologis, Inc.",
-     "price": 127.99,
-     "ticker": "PLD"
-    },
-    {
-     "cap": 100781160303,
-     "chg_1d_pct": 1.18,
-     "fundamentals": {
-      "consensus": "strong_buy",
-      "div_yield_pct": 2.04,
-      "forward_pe": 49.4,
-      "margin_pct": 16.2,
-      "rating": "strong",
-      "rev_growth_pct": 10.4,
-      "score": 2,
-      "target_upside_pct": 20.9
-     },
-     "name": "Equinix, Inc.",
-     "price": 1021.87,
-     "ticker": "EQIX"
-    },
-    {
-     "cap": 85090710122,
-     "chg_1d_pct": 0.26,
-     "fundamentals": {
-      "consensus": "strong_buy",
-      "div_yield_pct": 3.93,
-      "forward_pe": 26.2,
-      "margin_pct": 30.1,
+      "div_yield_pct": 1.22,
+      "forward_pe": 27.0,
+      "margin_pct": 19.3,
       "rating": "neutral",
-      "rev_growth_pct": 2.5,
-      "score": 1,
-      "target_upside_pct": 18.3
-     },
-     "name": "American Tower Corporation (REI",
-     "price": 182.64,
-     "ticker": "AMT"
-    },
-    {
-     "cap": 75622541878,
-     "chg_1d_pct": 0.32,
-     "fundamentals": {
-      "consensus": "buy",
-      "div_yield_pct": 3.96,
-      "forward_pe": 34.4,
-      "margin_pct": 63.1,
-      "rating": "neutral",
-      "rev_growth_pct": 13.3,
-      "score": -1,
-      "target_upside_pct": 2.4
-     },
-     "name": "Simon Property Group, Inc.",
-     "price": 233.2,
-     "ticker": "SPG"
-    },
-    {
-     "cap": 63199300661,
-     "chg_1d_pct": 0.53,
-     "fundamentals": {
-      "consensus": "strong_buy",
-      "div_yield_pct": 2.87,
-      "forward_pe": 59.1,
-      "margin_pct": 13.1,
-      "rating": "strong",
-      "rev_growth_pct": 20.7,
-      "score": 3,
-      "target_upside_pct": 31.0
-     },
-     "name": "Digital Realty Trust, Inc.",
-     "price": 170.82,
-     "ticker": "DLR"
-    },
-    {
-     "cap": 58397793585,
-     "chg_1d_pct": 1.23,
-     "fundamentals": {
-      "consensus": "hold",
-      "div_yield_pct": 3.65,
-      "forward_pe": 37.6,
-      "margin_pct": 37.7,
-      "rating": "neutral",
-      "rev_growth_pct": 10.8,
+      "rev_growth_pct": 9.2,
       "score": 0,
-      "target_upside_pct": 3.5
+      "target_upside_pct": 5.5
      },
-     "name": "Public Storage",
-     "price": 332.6,
-     "ticker": "PSA"
+     "name": "Linde plc",
+     "price": 528.14,
+     "ticker": "LIN"
     },
     {
-     "cap": 55287482103,
-     "chg_1d_pct": 0.87,
+     "cap": 118327548361,
+     "chg_1d_pct": 2.38,
      "fundamentals": {
-      "consensus": "hold",
-      "div_yield_pct": 5.59,
-      "forward_pe": 38.2,
-      "margin_pct": 21.8,
-      "rating": "neutral",
-      "rev_growth_pct": 10.2,
-      "score": 1,
-      "target_upside_pct": 7.6
-     },
-     "name": "Realty Income Corporation",
-     "price": 59.29,
-     "ticker": "O"
-    },
-    {
-     "cap": 42962818421,
-     "chg_1d_pct": 1.46,
-     "fundamentals": {
-      "consensus": "buy",
-      "div_yield_pct": 2.39,
-      "forward_pe": 140.3,
-      "margin_pct": 3.9,
-      "rating": "neutral",
-      "rev_growth_pct": 21.5,
-      "score": -1,
-      "target_upside_pct": 13.4
-     },
-     "name": "Ventas, Inc.",
-     "price": 88.37,
-     "ticker": "VTR"
-    },
-    {
-     "cap": 40101230494,
-     "chg_1d_pct": 0.34,
-     "fundamentals": {
-      "consensus": "buy",
-      "div_yield_pct": 0.0,
-      "forward_pe": 15.4,
-      "margin_pct": 3.1,
+      "div_yield_pct": 0.96,
+      "forward_pe": 11.2,
+      "margin_pct": 34.7,
       "rating": "strong",
-      "rev_growth_pct": 12.7,
-      "score": 3,
-      "target_upside_pct": 24.3
+      "rev_growth_pct": 15.2,
+      "score": 4,
+      "target_upside_pct": 20.3
      },
-     "name": "CBRE Group Inc",
-     "price": 136.95,
-     "ticker": "CBRE"
+     "name": "Newmont Corporation",
+     "price": 110.84,
+     "ticker": "NEM"
+    },
+    {
+     "cap": 88917074082,
+     "chg_1d_pct": 0.58,
+     "fundamentals": {
+      "consensus": "buy",
+      "div_yield_pct": 0.89,
+      "forward_pe": 27.4,
+      "margin_pct": 10.7,
+      "rating": "neutral",
+      "rev_growth_pct": 7.9,
+      "score": 1,
+      "target_upside_pct": 3.7
+     },
+     "name": "Sherwin-Williams Company (The)",
+     "price": 360.52,
+     "ticker": "SHW"
+    },
+    {
+     "cap": 87892931874,
+     "chg_1d_pct": 0.6,
+     "fundamentals": {
+      "consensus": "strong_buy",
+      "div_yield_pct": 0.94,
+      "forward_pe": 33.1,
+      "margin_pct": 12.0,
+      "rating": "neutral",
+      "rev_growth_pct": 12.7,
+      "score": 0,
+      "target_upside_pct": 9.8
+     },
+     "name": "Ecolab Inc.",
+     "price": 312.3,
+     "ticker": "ECL"
+    },
+    {
+     "cap": 77369471934,
+     "chg_1d_pct": 1.38,
+     "fundamentals": {
+      "consensus": "buy",
+      "div_yield_pct": 1.13,
+      "forward_pe": 12.8,
+      "margin_pct": 13.0,
+      "rating": "strong",
+      "rev_growth_pct": 8.2,
+      "score": 4,
+      "target_upside_pct": 45.3
+     },
+     "name": "Freeport-McMoRan, Inc.",
+     "price": 53.82,
+     "ticker": "FCX"
+    },
+    {
+     "cap": 72066150410,
+     "chg_1d_pct": 0.82,
+     "fundamentals": {
+      "consensus": "buy",
+      "div_yield_pct": 2.26,
+      "forward_pe": 20.8,
+      "margin_pct": 4.1,
+      "rating": "neutral",
+      "rev_growth_pct": 12.3,
+      "score": 1,
+      "target_upside_pct": 7.2
+     },
+     "name": "Air Products and Chemicals, Inc",
+     "price": 323.63,
+     "ticker": "APD"
+    },
+    {
+     "cap": 64441228831,
+     "chg_1d_pct": 2.75,
+     "fundamentals": {
+      "consensus": "strong_buy",
+      "div_yield_pct": 1.66,
+      "forward_pe": 16.3,
+      "margin_pct": 9.2,
+      "rating": "neutral",
+      "rev_growth_pct": 3.0,
+      "score": 1,
+      "target_upside_pct": 25.3
+     },
+     "name": "CRH PLC",
+     "price": 96.44,
+     "ticker": "CRH"
+    },
+    {
+     "cap": 59873095754,
+     "chg_1d_pct": 1.61,
+     "fundamentals": {
+      "consensus": "strong_buy",
+      "div_yield_pct": 0.87,
+      "forward_pe": 11.1,
+      "margin_pct": 9.3,
+      "rating": "strong",
+      "rev_growth_pct": 32.0,
+      "score": 4,
+      "target_upside_pct": 15.8
+     },
+     "name": "Nucor Corporation",
+     "price": 262.9,
+     "ticker": "NUE"
+    },
+    {
+     "cap": 37635404394,
+     "chg_1d_pct": 1.22,
+     "fundamentals": {
+      "consensus": "buy",
+      "div_yield_pct": 0.73,
+      "forward_pe": 28.8,
+      "margin_pct": 13.8,
+      "rating": "neutral",
+      "rev_growth_pct": -4.7,
+      "score": 0,
+      "target_upside_pct": 8.1
+     },
+     "name": "Vulcan Materials Company (Holdi",
+     "price": 290.05,
+     "ticker": "VMC"
+    },
+    {
+     "cap": 33694156326,
+     "chg_1d_pct": 3.61,
+     "fundamentals": {
+      "consensus": "buy",
+      "div_yield_pct": 0.62,
+      "forward_pe": 31.5,
+      "margin_pct": 31.9,
+      "rating": "neutral",
+      "rev_growth_pct": 28.3,
+      "score": 1,
+      "target_upside_pct": 11.6
+     },
+     "name": "Martin Marietta Materials, Inc.",
+     "price": 561.14,
+     "ticker": "MLM"
     }
    ],
-   "vs_sma200_pct": 0.6
+   "vs_sma200_pct": 2.0
   },
   {
    "above_sma200": false,
    "chg": {
-    "1m": 0.93,
-    "1w": 5.99,
-    "1y": 13.11,
-    "3m": -0.86,
-    "6m": -1.59
+    "1m": 0.57,
+    "1w": 5.74,
+    "1y": 12.79,
+    "3m": -1.29,
+    "6m": -2.19
    },
    "comment": "Outperforming the market short and medium term \u2014 money flowing in",
    "name": "Industrials",
-   "price": 171.29,
-   "rank": 8,
+   "price": 172.3,
+   "rank": 9,
    "rs": {
-    "1m": 2.48,
-    "3m": 2.37,
-    "6m": 0.24
+    "1m": 2.58,
+    "3m": 3.11,
+    "6m": 0.18
    },
-   "rs_score": 2.11,
+   "rs_score": 2.41,
    "state": "leading",
    "symbol": "XLI",
    "top": [
     {
-     "cap": 354327758378,
-     "chg_1d_pct": 0.77,
+     "cap": 354254724771,
+     "chg_1d_pct": 0.41,
      "fundamentals": {
       "consensus": "buy",
       "div_yield_pct": 0.56,
@@ -1409,15 +1603,32 @@
       "rating": "neutral",
       "rev_growth_pct": 15.9,
       "score": 1,
-      "target_upside_pct": 11.4
+      "target_upside_pct": 11.5
      },
      "name": "GE Aerospace",
-     "price": 339.61,
+     "price": 339.54,
      "ticker": "GE"
     },
     {
-     "cap": 274595728424,
-     "chg_1d_pct": 1.05,
+     "cap": 276729977619,
+     "chg_1d_pct": 0.85,
+     "fundamentals": {
+      "consensus": "buy",
+      "div_yield_pct": 1.43,
+      "forward_pe": 25.4,
+      "margin_pct": 8.8,
+      "rating": "strong",
+      "rev_growth_pct": 11.1,
+      "score": 2,
+      "target_upside_pct": 10.9
+     },
+     "name": "RTX Corporation",
+     "price": 205.49,
+     "ticker": "RTX"
+    },
+    {
+     "cap": 274563486986,
+     "chg_1d_pct": 1.7,
      "fundamentals": {
       "consensus": "buy",
       "div_yield_pct": 1.11,
@@ -1429,224 +1640,207 @@
       "target_upside_pct": 35.4
      },
      "name": "Caterpillar, Inc.",
-     "price": 596.18,
+     "price": 596.11,
      "ticker": "CAT"
     },
     {
-     "cap": 273659539403,
-     "chg_1d_pct": 1.5,
-     "fundamentals": {
-      "consensus": "buy",
-      "div_yield_pct": 1.46,
-      "forward_pe": 25.1,
-      "margin_pct": 8.8,
-      "rating": "strong",
-      "rev_growth_pct": 11.1,
-      "score": 2,
-      "target_upside_pct": 12.1
-     },
-     "name": "RTX Corporation",
-     "price": 203.21,
-     "ticker": "RTX"
-    },
-    {
-     "cap": 218286626338,
-     "chg_1d_pct": 1.2,
+     "cap": 226098316593,
+     "chg_1d_pct": 2.7,
      "fundamentals": {
       "consensus": "strong_buy",
-      "div_yield_pct": 0.25,
-      "forward_pe": 30.9,
+      "div_yield_pct": 0.24,
+      "forward_pe": 32.1,
       "margin_pct": 23.5,
       "rating": "strong",
       "rev_growth_pct": 26.8,
       "score": 4,
-      "target_upside_pct": 41.5
+      "target_upside_pct": 36.1
      },
      "name": "GE Vernova Inc.",
-     "price": 812.32,
+     "price": 841.39,
      "ticker": "GEV"
     },
     {
-     "cap": 179924789199,
-     "chg_1d_pct": 0.12,
+     "cap": 179834727282,
+     "chg_1d_pct": 3.14,
      "fundamentals": {
       "consensus": "buy",
-      "div_yield_pct": 1.88,
+      "div_yield_pct": 1.05,
+      "forward_pe": 29.1,
+      "margin_pct": 10.2,
+      "rating": "neutral",
+      "rev_growth_pct": -1.8,
+      "score": 0,
+      "target_upside_pct": 5.3
+     },
+     "name": "Deere & Company",
+     "price": 665.79,
+     "ticker": "DE"
+    },
+    {
+     "cap": 179277641797,
+     "chg_1d_pct": -0.52,
+     "fundamentals": {
+      "consensus": "buy",
+      "div_yield_pct": 1.87,
       "forward_pe": 21.0,
       "margin_pct": 28.9,
       "rating": "strong",
       "rev_growth_pct": 15.3,
       "score": 2,
-      "target_upside_pct": 9.0
+      "target_upside_pct": 9.3
      },
      "name": "Union Pacific Corporation",
-     "price": 303.05,
+     "price": 301.96,
      "ticker": "UNP"
     },
     {
-     "cap": 174816133983,
-     "chg_1d_pct": -0.91,
+     "cap": 142552867554,
+     "chg_1d_pct": 1.92,
      "fundamentals": {
       "consensus": "buy",
-      "div_yield_pct": 0.99,
-      "forward_pe": 28.3,
-      "margin_pct": 10.2,
-      "rating": "neutral",
-      "rev_growth_pct": -1.8,
-      "score": 0,
-      "target_upside_pct": 8.3
-     },
-     "name": "Deere & Company",
-     "price": 647.21,
-     "ticker": "DE"
-    },
-    {
-     "cap": 139970555144,
-     "chg_1d_pct": 1.31,
-     "fundamentals": {
-      "consensus": "buy",
-      "div_yield_pct": 2.4,
-      "forward_pe": 18.2,
+      "div_yield_pct": 2.37,
+      "forward_pe": 18.5,
       "margin_pct": 8.2,
       "rating": "strong",
       "rev_growth_pct": 11.3,
-      "score": 3,
-      "target_upside_pct": 8.8
+      "score": 2,
+      "target_upside_pct": 6.9
      },
      "name": "Lockheed Martin Corporation",
-     "price": 607.08,
+     "price": 618.28,
      "ticker": "LMT"
     },
     {
-     "cap": 137401096293,
-     "chg_1d_pct": 0.42,
-     "fundamentals": {
-      "consensus": "strong_buy",
-      "div_yield_pct": 0.0,
-      "forward_pe": 84.2,
-      "margin_pct": 8.1,
-      "rating": "neutral",
-      "rev_growth_pct": 3.9,
-      "score": 1,
-      "target_upside_pct": 33.7
-     },
-     "name": "Boeing Company (The)",
-     "price": 174.3,
-     "ticker": "BA"
-    },
-    {
-     "cap": 137217454000,
-     "chg_1d_pct": 0.57,
+     "cap": 138238683000,
+     "chg_1d_pct": 1.11,
      "fundamentals": {
       "consensus": "buy",
       "div_yield_pct": 1.25,
-      "forward_pe": 21.4,
+      "forward_pe": 21.6,
       "margin_pct": 12.2,
       "rating": "strong",
       "rev_growth_pct": 28.0,
       "score": 2,
-      "target_upside_pct": 31.8
+      "target_upside_pct": 29.8
      },
      "name": "Eaton Corporation, PLC",
-     "price": 353.38,
+     "price": 356.01,
      "ticker": "ETN"
     },
     {
-     "cap": 120792021525,
-     "chg_1d_pct": -0.08,
+     "cap": 136825635591,
+     "chg_1d_pct": 0.39,
+     "fundamentals": {
+      "consensus": "strong_buy",
+      "div_yield_pct": 0.0,
+      "forward_pe": 83.9,
+      "margin_pct": 8.1,
+      "rating": "neutral",
+      "rev_growth_pct": 3.9,
+      "score": 1,
+      "target_upside_pct": 34.3
+     },
+     "name": "Boeing Company (The)",
+     "price": 173.57,
+     "ticker": "BA"
+    },
+    {
+     "cap": 121124889592,
+     "chg_1d_pct": 0.57,
      "fundamentals": {
       "consensus": "buy",
-      "div_yield_pct": 0.83,
+      "div_yield_pct": 0.84,
       "forward_pe": 23.3,
       "margin_pct": 16.6,
       "rating": "strong",
       "rev_growth_pct": 17.9,
       "score": 3,
-      "target_upside_pct": 19.2
+      "target_upside_pct": 18.8
      },
      "name": "Parker-Hannifin Corporation",
-     "price": 958.01,
+     "price": 960.65,
      "ticker": "PH"
     }
    ],
-   "vs_sma200_pct": -1.01
+   "vs_sma200_pct": -0.42
   },
   {
    "above_sma200": true,
    "chg": {
-    "1m": -4.9,
-    "1w": 5.8,
-    "1y": 40.07,
-    "3m": -1.76,
-    "6m": 8.93
+    "1m": -5.77,
+    "1w": 3.17,
+    "1y": 39.41,
+    "3m": -2.77,
+    "6m": 6.94
    },
    "comment": "Was strong, now lagging vs the market \u2014 rotation out",
    "name": "Energy",
-   "price": 63.96,
-   "rank": 9,
+   "price": 62.83,
+   "rank": 10,
    "rs": {
-    "1m": -3.35,
-    "3m": 1.47,
-    "6m": 10.76
+    "1m": -3.76,
+    "3m": 1.63,
+    "6m": 9.31
    },
-   "rs_score": 0.45,
+   "rs_score": 0.09,
    "state": "weakening",
    "symbol": "XLE",
    "top": [
     {
-     "cap": 680268728227,
-     "chg_1d_pct": 1.24,
+     "cap": 668870123531,
+     "chg_1d_pct": -1.04,
      "fundamentals": {
       "consensus": "buy",
-      "div_yield_pct": 2.64,
-      "forward_pe": 13.2,
+      "div_yield_pct": 2.62,
+      "forward_pe": 12.9,
       "margin_pct": 10.5,
       "rating": "strong",
       "rev_growth_pct": 32.6,
       "score": 3,
-      "target_upside_pct": 12.3
+      "target_upside_pct": 14.3
      },
      "name": "ExxonMobil Holdings Corporation",
-     "price": 164.12,
+     "price": 161.37,
      "ticker": "XOM"
     },
     {
-     "cap": 431977548070,
-     "chg_1d_pct": 1.54,
+     "cap": 422875946435,
+     "chg_1d_pct": -1.55,
      "fundamentals": {
       "consensus": "buy",
-      "div_yield_pct": 3.33,
-      "forward_pe": 13.2,
+      "div_yield_pct": 3.3,
+      "forward_pe": 12.9,
       "margin_pct": 11.9,
       "rating": "strong",
       "rev_growth_pct": 34.8,
       "score": 4,
-      "target_upside_pct": 11.7
+      "target_upside_pct": 14.1
      },
      "name": "Chevron Corporation",
-     "price": 216.9,
+     "price": 212.33,
      "ticker": "CVX"
     },
     {
-     "cap": 172339870230,
-     "chg_1d_pct": 1.04,
+     "cap": 167527608902,
+     "chg_1d_pct": -2.25,
      "fundamentals": {
       "consensus": "buy",
-      "div_yield_pct": 2.66,
-      "forward_pe": 12.3,
+      "div_yield_pct": 2.64,
+      "forward_pe": 12.0,
       "margin_pct": 16.8,
       "rating": "strong",
       "rev_growth_pct": 29.3,
       "score": 4,
-      "target_upside_pct": 7.9
+      "target_upside_pct": 10.8
      },
      "name": "ConocoPhillips",
-     "price": 141.46,
+     "price": 137.51,
      "ticker": "COP"
     },
     {
-     "cap": 110892130804,
-     "chg_1d_pct": -0.0,
+     "cap": 109703948700,
+     "chg_1d_pct": -0.78,
      "fundamentals": {
       "consensus": "buy",
       "div_yield_pct": 1.16,
@@ -1655,504 +1849,310 @@
       "rating": "strong",
       "rev_growth_pct": 60.9,
       "score": 4,
-      "target_upside_pct": 16.3
+      "target_upside_pct": 17.3
      },
      "name": "Marathon Petroleum Corporation",
-     "price": 379.85,
+     "price": 375.78,
      "ticker": "MPC"
     },
     {
-     "cap": 104864781291,
-     "chg_1d_pct": 0.49,
+     "cap": 105963432584,
+     "chg_1d_pct": 0.04,
      "fundamentals": {
       "consensus": "hold",
-      "div_yield_pct": 1.37,
-      "forward_pe": 6.9,
+      "div_yield_pct": 1.35,
+      "forward_pe": 7.0,
       "margin_pct": 8.8,
       "rating": "strong",
       "rev_growth_pct": 46.5,
-      "score": 4,
-      "target_upside_pct": 17.0
+      "score": 3,
+      "target_upside_pct": 14.2
      },
      "name": "Valero Energy Corporation",
-     "price": 353.16,
+     "price": 356.86,
      "ticker": "VLO"
     },
     {
-     "cap": 101344345005,
-     "chg_1d_pct": 0.78,
+     "cap": 100726905074,
+     "chg_1d_pct": -0.62,
      "fundamentals": {
       "consensus": "buy",
-      "div_yield_pct": 2.12,
+      "div_yield_pct": 2.1,
       "forward_pe": 8.1,
       "margin_pct": 7.5,
       "rating": "strong",
       "rev_growth_pct": 46.4,
       "score": 4,
-      "target_upside_pct": 13.6
+      "target_upside_pct": 14.4
      },
      "name": "Phillips 66",
-     "price": 252.77,
+     "price": 251.23,
      "ticker": "PSX"
     },
     {
-     "cap": 89119883570,
-     "chg_1d_pct": 3.45,
+     "cap": 90293961904,
+     "chg_1d_pct": 2.13,
      "fundamentals": {
       "consensus": "strong_buy",
-      "div_yield_pct": 2.98,
-      "forward_pe": 28.6,
+      "div_yield_pct": 2.91,
+      "forward_pe": 29.0,
       "margin_pct": 24.7,
       "rating": "neutral",
       "rev_growth_pct": 12.3,
       "score": 1,
-      "target_upside_pct": 17.1
+      "target_upside_pct": 16.3
      },
      "name": "Williams Companies, Inc. (The)",
-     "price": 72.87,
+     "price": 73.83,
      "ticker": "WMB"
     },
     {
-     "cap": 82653295285,
-     "chg_1d_pct": 1.66,
+     "cap": 79761122367,
+     "chg_1d_pct": -2.39,
      "fundamentals": {
       "consensus": "buy",
-      "div_yield_pct": 2.88,
-      "forward_pe": 9.1,
+      "div_yield_pct": 2.87,
+      "forward_pe": 8.8,
       "margin_pct": 28.1,
       "rating": "strong",
       "rev_growth_pct": 42.7,
       "score": 3,
-      "target_upside_pct": 8.0
+      "target_upside_pct": 11.8
      },
      "name": "EOG Resources, Inc.",
-     "price": 155.18,
+     "price": 149.75,
      "ticker": "EOG"
     },
     {
-     "cap": 75021124526,
-     "chg_1d_pct": 2.76,
+     "cap": 73663980814,
+     "chg_1d_pct": -1.16,
      "fundamentals": {
       "consensus": "buy",
-      "div_yield_pct": 3.63,
-      "forward_pe": 21.9,
+      "div_yield_pct": 3.55,
+      "forward_pe": 21.5,
       "margin_pct": 19.6,
       "rating": "strong",
       "rev_growth_pct": 9.3,
       "score": 2,
-      "target_upside_pct": 10.8
+      "target_upside_pct": 12.8
      },
      "name": "Kinder Morgan, Inc.",
-     "price": 33.72,
+     "price": 33.11,
      "ticker": "KMI"
     },
     {
-     "cap": 73781095570,
-     "chg_1d_pct": -0.47,
+     "cap": 73482084038,
+     "chg_1d_pct": -1.52,
      "fundamentals": {
       "consensus": "buy",
-      "div_yield_pct": 2.38,
+      "div_yield_pct": 2.36,
       "forward_pe": 16.0,
       "margin_pct": 8.4,
       "rating": "strong",
       "rev_growth_pct": 5.8,
       "score": 2,
-      "target_upside_pct": 26.0
+      "target_upside_pct": 26.6
      },
      "name": "SLB Limited",
-     "price": 49.35,
+     "price": 49.15,
      "ticker": "SLB"
     }
    ],
-   "vs_sma200_pct": 6.58
-  },
-  {
-   "above_sma200": true,
-   "chg": {
-    "1m": -3.76,
-    "1w": 2.95,
-    "1y": 15.83,
-    "3m": -2.46,
-    "6m": 0.04
-   },
-   "comment": "Was strong, now lagging vs the market \u2014 rotation out",
-   "name": "Materials",
-   "price": 51.65,
-   "rank": 10,
-   "rs": {
-    "1m": -2.21,
-    "3m": 0.77,
-    "6m": 1.87
-   },
-   "rs_score": -0.55,
-   "state": "weakening",
-   "symbol": "XLB",
-   "top": [
-    {
-     "cap": 241174227315,
-     "chg_1d_pct": -0.4,
-     "fundamentals": {
-      "consensus": "buy",
-      "div_yield_pct": 1.22,
-      "forward_pe": 26.7,
-      "margin_pct": 19.3,
-      "rating": "neutral",
-      "rev_growth_pct": 9.2,
-      "score": 0,
-      "target_upside_pct": 6.8
-     },
-     "name": "Linde plc",
-     "price": 521.63,
-     "ticker": "LIN"
-    },
-    {
-     "cap": 115359751677,
-     "chg_1d_pct": 1.87,
-     "fundamentals": {
-      "consensus": "buy",
-      "div_yield_pct": 0.98,
-      "forward_pe": 10.9,
-      "margin_pct": 34.7,
-      "rating": "strong",
-      "rev_growth_pct": 15.2,
-      "score": 5,
-      "target_upside_pct": 23.5
-     },
-     "name": "Newmont Corporation",
-     "price": 108.06,
-     "ticker": "NEM"
-    },
-    {
-     "cap": 88712366517,
-     "chg_1d_pct": 1.08,
-     "fundamentals": {
-      "consensus": "buy",
-      "div_yield_pct": 0.9,
-      "forward_pe": 27.3,
-      "margin_pct": 10.7,
-      "rating": "neutral",
-      "rev_growth_pct": 7.9,
-      "score": 1,
-      "target_upside_pct": 3.9
-     },
-     "name": "Sherwin-Williams Company (The)",
-     "price": 359.69,
-     "ticker": "SHW"
-    },
-    {
-     "cap": 87656524372,
-     "chg_1d_pct": 1.22,
-     "fundamentals": {
-      "consensus": "strong_buy",
-      "div_yield_pct": 0.95,
-      "forward_pe": 33.0,
-      "margin_pct": 12.0,
-      "rating": "neutral",
-      "rev_growth_pct": 12.7,
-      "score": 0,
-      "target_upside_pct": 10.2
-     },
-     "name": "Ecolab Inc.",
-     "price": 311.46,
-     "ticker": "ECL"
-    },
-    {
-     "cap": 76435058022,
-     "chg_1d_pct": 1.43,
-     "fundamentals": {
-      "consensus": "buy",
-      "div_yield_pct": 1.14,
-      "forward_pe": 12.7,
-      "margin_pct": 13.0,
-      "rating": "strong",
-      "rev_growth_pct": 8.2,
-      "score": 4,
-      "target_upside_pct": 47.1
-     },
-     "name": "Freeport-McMoRan, Inc.",
-     "price": 53.17,
-     "ticker": "FCX"
-    },
-    {
-     "cap": 70852540671,
-     "chg_1d_pct": 1.08,
-     "fundamentals": {
-      "consensus": "buy",
-      "div_yield_pct": 2.3,
-      "forward_pe": 20.5,
-      "margin_pct": 4.1,
-      "rating": "neutral",
-      "rev_growth_pct": 12.3,
-      "score": 1,
-      "target_upside_pct": 9.0
-     },
-     "name": "Air Products and Chemicals, Inc",
-     "price": 318.18,
-     "ticker": "APD"
-    },
-    {
-     "cap": 63385472489,
-     "chg_1d_pct": -0.97,
-     "fundamentals": {
-      "consensus": "strong_buy",
-      "div_yield_pct": 1.63,
-      "forward_pe": 16.0,
-      "margin_pct": 9.2,
-      "rating": "neutral",
-      "rev_growth_pct": 3.0,
-      "score": 1,
-      "target_upside_pct": 27.4
-     },
-     "name": "CRH PLC",
-     "price": 94.86,
-     "ticker": "CRH"
-    },
-    {
-     "cap": 58891532260,
-     "chg_1d_pct": -3.81,
-     "fundamentals": {
-      "consensus": "strong_buy",
-      "div_yield_pct": 0.83,
-      "forward_pe": 10.9,
-      "margin_pct": 9.3,
-      "rating": "strong",
-      "rev_growth_pct": 32.0,
-      "score": 4,
-      "target_upside_pct": 17.5
-     },
-     "name": "Nucor Corporation",
-     "price": 258.59,
-     "ticker": "NUE"
-    },
-    {
-     "cap": 37074863291,
-     "chg_1d_pct": -0.56,
-     "fundamentals": {
-      "div_yield_pct": 0.72,
-      "forward_pe": 28.3,
-      "margin_pct": 13.8,
-      "rating": "neutral",
-      "rev_growth_pct": -4.7,
-      "score": -1,
-      "target_upside_pct": 9.8
-     },
-     "name": "Vulcan Materials Company (Holdi",
-     "price": 285.73,
-     "ticker": "VMC"
-    },
-    {
-     "cap": 32383354328,
-     "chg_1d_pct": -0.13,
-     "fundamentals": {
-      "div_yield_pct": 0.62,
-      "forward_pe": 30.3,
-      "margin_pct": 31.9,
-      "rating": "neutral",
-      "rev_growth_pct": 28.3,
-      "score": 1,
-      "target_upside_pct": 16.1
-     },
-     "name": "Martin Marietta Materials, Inc.",
-     "price": 539.31,
-     "ticker": "MLM"
-    }
-   ],
-   "vs_sma200_pct": 0.91
+   "vs_sma200_pct": 4.64
   },
   {
    "above_sma200": false,
    "chg": {
-    "1m": -5.53,
-    "1w": 4.77,
-    "1y": 14.95,
-    "3m": -10.36,
-    "6m": -16.13
+    "1m": -5.34,
+    "1w": 7.25,
+    "1y": 15.51,
+    "3m": -10.15,
+    "6m": -13.5
    },
    "comment": "Underperforming short and medium term \u2014 money flowing out",
    "name": "Technology",
-   "price": 164.58,
+   "price": 167.09,
    "rank": 11,
    "rs": {
-    "1m": -3.98,
-    "3m": -7.13,
-    "6m": -14.3
+    "1m": -3.33,
+    "3m": -5.75,
+    "6m": -11.13
    },
-   "rs_score": -6.63,
+   "rs_score": -5.35,
    "state": "lagging",
    "symbol": "XLK",
    "top": [
     {
-     "cap": 5163780622480,
-     "chg_1d_pct": 0.11,
+     "cap": 5094309428600,
+     "chg_1d_pct": -1.17,
      "fundamentals": {
       "consensus": "buy",
       "div_yield_pct": 0.31,
-      "forward_pe": 33.3,
+      "forward_pe": 32.8,
       "margin_pct": 27.6,
       "rating": "strong",
       "rev_growth_pct": 11.7,
       "score": 2,
-      "target_upside_pct": -1.2
+      "target_upside_pct": 0.1
      },
      "name": "Apple Inc.",
-     "price": 351.58,
+     "price": 346.85,
      "ticker": "AAPL"
     },
     {
-     "cap": 3683529680000,
-     "chg_1d_pct": -2.93,
+     "cap": 3646955970000,
+     "chg_1d_pct": -0.76,
      "fundamentals": {
       "consensus": "buy",
-      "div_yield_pct": 0.64,
-      "forward_pe": 9.2,
+      "div_yield_pct": 0.66,
+      "forward_pe": 9.1,
       "margin_pct": 62.5,
       "rating": "strong",
       "rev_growth_pct": 103.2,
       "score": 4,
-      "target_upside_pct": 57.2
+      "target_upside_pct": 58.8
      },
      "name": "NVIDIA Corporation",
-     "price": 152.08,
+     "price": 150.57,
      "ticker": "NVDA"
     },
     {
-     "cap": 3526055100947,
-     "chg_1d_pct": -0.17,
+     "cap": 3469896134585,
+     "chg_1d_pct": -1.98,
      "fundamentals": {
       "consensus": "strong_buy",
       "div_yield_pct": 0.82,
-      "forward_pe": 19.6,
+      "forward_pe": 19.3,
       "margin_pct": 41.2,
       "rating": "strong",
       "rev_growth_pct": 18.8,
       "score": 3,
-      "target_upside_pct": 34.0
+      "target_upside_pct": 36.2
      },
      "name": "Microsoft Corporation",
-     "price": 474.67,
+     "price": 467.11,
      "ticker": "MSFT"
     },
     {
-     "cap": 1629851824230,
-     "chg_1d_pct": 0.21,
+     "cap": 1636988194527,
+     "chg_1d_pct": 1.09,
      "fundamentals": {
       "consensus": "strong_buy",
       "div_yield_pct": 0.76,
-      "forward_pe": 17.7,
+      "forward_pe": 17.8,
       "margin_pct": 42.9,
       "rating": "strong",
       "rev_growth_pct": 85.5,
       "score": 3,
-      "target_upside_pct": 52.2
+      "target_upside_pct": 50.9
      },
      "name": "Broadcom Inc.",
-     "price": 342.58,
+     "price": 344.08,
      "ticker": "AVGO"
     },
     {
-     "cap": 832102991862,
-     "chg_1d_pct": 0.71,
+     "cap": 859581127226,
+     "chg_1d_pct": 5.78,
      "fundamentals": {
       "consensus": "strong_buy",
       "div_yield_pct": 0.08,
-      "forward_pe": 3.6,
+      "forward_pe": 3.7,
       "margin_pct": 63.8,
       "rating": "strong",
       "rev_growth_pct": 379.3,
       "score": 4,
-      "target_upside_pct": 103.9
+      "target_upside_pct": 97.0
      },
      "name": "Micron Technology, Inc.",
-     "price": 736.77,
+     "price": 761.1,
      "ticker": "MU"
     },
     {
-     "cap": 752342828828,
-     "chg_1d_pct": -0.5,
+     "cap": 799695471384,
+     "chg_1d_pct": 7.14,
      "fundamentals": {
       "consensus": "strong_buy",
       "div_yield_pct": 0.0,
-      "forward_pe": 26.1,
+      "forward_pe": 27.8,
       "margin_pct": 16.8,
       "rating": "strong",
       "rev_growth_pct": 44.7,
       "score": 3,
-      "target_upside_pct": 40.3
+      "target_upside_pct": 31.9
      },
      "name": "Advanced Micro Devices, Inc.",
-     "price": 461.39,
+     "price": 490.43,
      "ticker": "AMD"
     },
     {
-     "cap": 509267777471,
-     "chg_1d_pct": -0.84,
+     "cap": 527336157606,
+     "chg_1d_pct": 4.33,
      "fundamentals": {
       "consensus": "strong_buy",
-      "div_yield_pct": 0.7,
-      "forward_pe": 20.6,
+      "div_yield_pct": 0.71,
+      "forward_pe": 21.4,
       "margin_pct": 34.1,
       "rating": "strong",
       "rev_growth_pct": 55.2,
       "score": 3,
-      "target_upside_pct": 56.8
+      "target_upside_pct": 51.3
      },
      "name": "ASML Holding N.V. - New York Re",
-     "price": 1321.34,
+     "price": 1368.22,
      "ticker": "ASML"
     },
     {
-     "cap": 421558696922,
-     "chg_1d_pct": 1.69,
+     "cap": 429852864564,
+     "chg_1d_pct": 7.51,
+     "fundamentals": {
+      "div_yield_pct": 1.66,
+      "forward_pe": 18.0,
+      "margin_pct": 22.3,
+      "rating": "strong",
+      "rev_growth_pct": 24.4,
+      "score": 2,
+      "target_upside_pct": 18.3
+     },
+     "name": "Cisco Systems, Inc.",
+     "price": 109.06,
+     "ticker": "CSCO"
+    },
+    {
+     "cap": 417356886381,
+     "chg_1d_pct": -1.13,
      "fundamentals": {
       "consensus": "buy",
       "div_yield_pct": 0.0,
-      "forward_pe": 72.2,
+      "forward_pe": 71.4,
       "margin_pct": 50.3,
       "rating": "strong",
       "rev_growth_pct": 95.9,
       "score": 2,
-      "target_upside_pct": 21.4
+      "target_upside_pct": 22.7
      },
      "name": "Palantir Technologies Inc.",
-     "price": 183.6,
+     "price": 181.77,
      "ticker": "PLTR"
     },
     {
-     "cap": 401119805857,
-     "chg_1d_pct": 0.09,
-     "fundamentals": {
-      "consensus": "buy",
-      "div_yield_pct": 1.65,
-      "forward_pe": 16.8,
-      "margin_pct": 22.3,
-      "rating": "strong",
-      "rev_growth_pct": 24.4,
-      "score": 3,
-      "target_upside_pct": 26.8
-     },
-     "name": "Cisco Systems, Inc.",
-     "price": 101.77,
-     "ticker": "CSCO"
-    },
-    {
-     "cap": 326652000000,
-     "chg_1d_pct": 0.81,
+     "cap": 376456650000,
+     "chg_1d_pct": 14.17,
      "fundamentals": {
       "consensus": "buy",
       "div_yield_pct": 0.0,
-      "forward_pe": 81.5,
+      "forward_pe": 93.8,
       "margin_pct": 3.7,
       "rating": "neutral",
       "rev_growth_pct": 39.2,
-      "score": 1,
-      "target_upside_pct": 2.7
+      "score": 0,
+      "target_upside_pct": -10.4
      },
      "name": "Palo Alto Networks, Inc.",
-     "price": 400.8,
+     "price": 461.91,
      "ticker": "PANW"
     }
    ],
-   "vs_sma200_pct": -4.31
+   "vs_sma200_pct": -2.92
   }
  ]
 }
