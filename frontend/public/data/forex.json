@@ -1,5 +1,5 @@
 {
- "bar_date": "2026-12-16",
+ "bar_date": "2026-12-17",
  "currencies": [
   {
    "bank": "Federal Reserve",
@@ -33,9 +33,9 @@
    "suggestion": "Low yield and weakening \u2014 funding currency",
    "vs_usd": {
     "above_sma200": false,
-    "chg_1m_pct": -2.5,
-    "price": 1.07227,
-    "sma200": 1.14281
+    "chg_1m_pct": -2.8,
+    "price": 1.06849,
+    "sma200": 1.1424
    }
   },
   {
@@ -54,9 +54,9 @@
    "suggestion": "Neutral carry, negative trend",
    "vs_usd": {
     "above_sma200": false,
-    "chg_1m_pct": -3.05,
-    "price": 1.27823,
-    "sma200": 1.33614
+    "chg_1m_pct": -3.26,
+    "price": 1.27738,
+    "sma200": 1.33587
    }
   },
   {
@@ -75,7 +75,7 @@
    "suggestion": "Low yield and weakening \u2014 funding currency",
    "vs_usd": {
     "above_sma200": false,
-    "chg_1m_pct": -1.56,
+    "chg_1m_pct": -1.62,
     "price": 0.00617,
     "sma200": 0.00628
    }
@@ -96,9 +96,9 @@
    "suggestion": "Low yield and weakening \u2014 funding currency",
    "vs_usd": {
     "above_sma200": false,
-    "chg_1m_pct": -3.57,
-    "price": 1.14825,
-    "sma200": 1.23548
+    "chg_1m_pct": -3.56,
+    "price": 1.14634,
+    "sma200": 1.23483
    }
   },
   {
@@ -117,9 +117,9 @@
    "suggestion": "Low yield and weakening \u2014 funding currency",
    "vs_usd": {
     "above_sma200": false,
-    "chg_1m_pct": -1.11,
-    "price": 0.69169,
-    "sma200": 0.71523
+    "chg_1m_pct": -1.12,
+    "price": 0.69152,
+    "sma200": 0.71502
    }
   },
   {
@@ -138,9 +138,9 @@
    "suggestion": "Neutral carry, negative trend",
    "vs_usd": {
     "above_sma200": false,
-    "chg_1m_pct": -4.88,
-    "price": 0.64082,
-    "sma200": 0.70019
+    "chg_1m_pct": -4.8,
+    "price": 0.6416,
+    "sma200": 0.69985
    }
   },
   {
@@ -159,9 +159,9 @@
    "suggestion": "Low yield and weakening \u2014 funding currency",
    "vs_usd": {
     "above_sma200": false,
-    "chg_1m_pct": -2.92,
-    "price": 0.53402,
-    "sma200": 0.57505
+    "chg_1m_pct": -3.2,
+    "price": 0.53223,
+    "sma200": 0.57477
    }
   },
   {
@@ -181,12 +181,12 @@
    "vs_usd": {
     "above_sma200": false,
     "chg_1m_pct": -1.68,
-    "price": 0.0195,
-    "sma200": 0.02111
+    "price": 0.01949,
+    "sma200": 0.02109
    }
   }
  ],
- "generated_at": "2026-12-16T09:56:20Z",
+ "generated_at": "2026-12-17T02:40:41Z",
  "outlook_as_of": "2026-07-06",
  "pair_alerts": [
   {
@@ -202,14 +202,14 @@
   },
   {
    "category": "rsi_extended",
-   "close": 0.8709,
-   "date": "2026-12-16",
+   "close": 0.8723,
+   "date": "2026-12-17",
    "direction": "bearish",
    "rule": "RSI_OVERBOUGHT",
    "ticker": "USDCHF",
    "values": {
-    "rsi": 75.9,
-    "sma200": 0.8099
+    "rsi": 76.7,
+    "sma200": 0.8104
    }
   }
  ],
@@ -218,54 +218,54 @@
    "above_sma200": false,
    "alignment": "aligned_bear",
    "carry_pct": -2.0,
-   "chg_1m_pct": -2.5,
+   "chg_1m_pct": -2.8,
    "comment": "Negative carry and downtrend agree \u2014 cleanest bearish setup",
-   "price": 1.07227,
-   "sma200": 1.14281,
+   "price": 1.06849,
+   "sma200": 1.1424,
    "symbol": "EURUSD",
-   "vs_sma200_pct": -6.17
+   "vs_sma200_pct": -6.47
   },
   {
    "above_sma200": false,
    "alignment": "trend_only",
    "carry_pct": -0.25,
-   "chg_1m_pct": -3.05,
+   "chg_1m_pct": -3.26,
    "comment": "Flat rate balance \u2014 trend is the whole story (down)",
-   "price": 1.27823,
-   "sma200": 1.33614,
+   "price": 1.27738,
+   "sma200": 1.33587,
    "symbol": "GBPUSD",
-   "vs_sma200_pct": -4.33
+   "vs_sma200_pct": -4.38
   },
   {
    "above_sma200": true,
    "alignment": "aligned_bull",
    "carry_pct": 3.25,
-   "chg_1m_pct": 1.59,
+   "chg_1m_pct": 1.65,
    "comment": "Carry and trend agree \u2014 cleanest bullish setup",
-   "price": 162.05901,
-   "sma200": 159.23615,
+   "price": 162.129,
+   "sma200": 159.25009,
    "symbol": "USDJPY",
-   "vs_sma200_pct": 1.77
+   "vs_sma200_pct": 1.81
   },
   {
    "above_sma200": true,
    "alignment": "aligned_bull",
    "carry_pct": 4.0,
-   "chg_1m_pct": 3.7,
+   "chg_1m_pct": 3.69,
    "comment": "Carry and trend agree \u2014 cleanest bullish setup",
-   "price": 0.87091,
-   "sma200": 0.80993,
+   "price": 0.87233,
+   "sma200": 0.81037,
    "symbol": "USDCHF",
-   "vs_sma200_pct": 7.53
+   "vs_sma200_pct": 7.65
   },
   {
    "above_sma200": true,
    "alignment": "aligned_bull",
    "carry_pct": 1.75,
-   "chg_1m_pct": 1.12,
+   "chg_1m_pct": 1.13,
    "comment": "Carry and trend agree \u2014 cleanest bullish setup",
-   "price": 1.44574,
-   "sma200": 1.39847,
+   "price": 1.4461,
+   "sma200": 1.39889,
    "symbol": "USDCAD",
    "vs_sma200_pct": 3.38
   },
@@ -273,67 +273,67 @@
    "above_sma200": false,
    "alignment": "trend_only",
    "carry_pct": -0.4,
-   "chg_1m_pct": -4.88,
+   "chg_1m_pct": -4.8,
    "comment": "Flat rate balance \u2014 trend is the whole story (down)",
-   "price": 0.64082,
-   "sma200": 0.70019,
+   "price": 0.6416,
+   "sma200": 0.69985,
    "symbol": "AUDUSD",
-   "vs_sma200_pct": -8.48
+   "vs_sma200_pct": -8.32
   },
   {
    "above_sma200": false,
    "alignment": "aligned_bear",
    "carry_pct": -1.75,
-   "chg_1m_pct": -2.92,
+   "chg_1m_pct": -3.2,
    "comment": "Negative carry and downtrend agree \u2014 cleanest bearish setup",
-   "price": 0.53402,
-   "sma200": 0.57505,
+   "price": 0.53223,
+   "sma200": 0.57477,
    "symbol": "NZDUSD",
-   "vs_sma200_pct": -7.13
+   "vs_sma200_pct": -7.4
   },
   {
    "above_sma200": false,
    "alignment": "aligned_bear",
    "carry_pct": -1.75,
-   "chg_1m_pct": 0.56,
+   "chg_1m_pct": 0.46,
    "comment": "Negative carry and downtrend agree \u2014 cleanest bearish setup",
-   "price": 0.83874,
-   "sma200": 0.85518,
+   "price": 0.83626,
+   "sma200": 0.85504,
    "symbol": "EURGBP",
-   "vs_sma200_pct": -1.92
+   "vs_sma200_pct": -2.2
   },
   {
    "above_sma200": false,
    "alignment": "conflict",
    "carry_pct": 1.25,
-   "chg_1m_pct": -0.97,
+   "chg_1m_pct": -1.23,
    "comment": "Positive carry but below SMA200 \u2014 carry is fighting the trend",
-   "price": 173.737,
-   "sma200": 181.95542,
+   "price": 173.181,
+   "sma200": 181.90495,
    "symbol": "EURJPY",
-   "vs_sma200_pct": -4.52
+   "vs_sma200_pct": -4.8
   },
   {
    "above_sma200": false,
    "alignment": "conflict",
    "carry_pct": 3.0,
-   "chg_1m_pct": -1.52,
+   "chg_1m_pct": -1.68,
    "comment": "Positive carry but below SMA200 \u2014 carry is fighting the trend",
-   "price": 207.12801,
-   "sma200": 212.73431,
+   "price": 207.08,
+   "sma200": 212.70844,
    "symbol": "GBPJPY",
-   "vs_sma200_pct": -2.64
+   "vs_sma200_pct": -2.65
   },
   {
    "above_sma200": true,
    "alignment": "conflict",
    "carry_pct": -34.0,
-   "chg_1m_pct": 1.7,
+   "chg_1m_pct": 1.71,
    "comment": "Uptrend despite negative carry \u2014 momentum outrunning rates",
-   "price": 51.2778,
-   "sma200": 47.4727,
+   "price": 51.3022,
+   "sma200": 47.5085,
    "symbol": "USDTRY",
-   "vs_sma200_pct": 8.02
+   "vs_sma200_pct": 7.99
   }
  ],
  "rates_as_of": "2026-01-28",
