@@ -2,3391 +2,90 @@
  "alerts": [
   {
    "category": "price_sma200",
-   "close": 40.82,
-   "date": "2026-12-21",
-   "direction": "bullish",
-   "fib": {
-    "daily": {
-     "high": 52.96,
-     "levels": [
-      {
-       "dist_pct": -11.16,
-       "label": "23.6%",
-       "price": 45.9484
-      },
-      {
-       "dist_pct": -1.9,
-       "label": "38.2%",
-       "price": 41.6108
-      },
-      {
-       "dist_pct": 7.13,
-       "label": "50.0%",
-       "price": 38.105
-      },
-      {
-       "dist_pct": 17.98,
-       "label": "61.8%",
-       "price": 34.5992
-      },
-      {
-       "dist_pct": 37.87,
-       "label": "78.6%",
-       "price": 29.6079
-      }
-     ],
-     "low": 23.25,
-     "nearest": {
-      "dist_pct": -1.9,
-      "label": "38.2%",
-      "price": 41.6108
-     },
-     "position_pct": 59.1
-    },
-    "weekly": {
-     "high": 52.96,
-     "levels": [
-      {
-       "dist_pct": -6.52,
-       "label": "23.6%",
-       "price": 43.6663
-      },
-      {
-       "dist_pct": 7.66,
-       "label": "38.2%",
-       "price": 37.9168
-      },
-      {
-       "dist_pct": 22.69,
-       "label": "50.0%",
-       "price": 33.27
-      },
-      {
-       "dist_pct": 42.61,
-       "label": "61.8%",
-       "price": 28.6232
-      },
-      {
-       "dist_pct": 85.48,
-       "label": "78.6%",
-       "price": 22.0073
-      }
-     ],
-     "low": 13.58,
-     "nearest": {
-      "dist_pct": -6.52,
-      "label": "23.6%",
-      "price": 43.6663
-     },
-     "position_pct": 69.2
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "hold",
-     "n_analysts": 27,
-     "price": 40.82,
-     "target_high": 62.0,
-     "target_low": 38.0,
-     "target_mean": 49.59
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 0,
-     "earnings_growth": 1,
-     "fcf_yield": 1,
-     "target_upside": 1,
-     "valuation": 1
-    },
-    "flags": [],
-    "metrics": {
-     "earnings_growth_pct": 250.9,
-     "fcf_yield_pct": 15.4,
-     "forward_pe": 7.2,
-     "rec_mean": 2.6,
-     "target_upside_pct": 21.5
-    },
-    "profile": {
-     "current_ratio": 0.84,
-     "debt_to_equity": 0.42,
-     "div_yield": 2.45,
-     "ev_ebitda": 2.8,
-     "fcf_to_net_income": 0.97,
-     "gross_margin": 79.0,
-     "net_debt_to_ebitda": 0.53,
-     "net_margin": 23.5,
-     "op_margin": 43.3,
-     "p_fcf": 6.5,
-     "payout": 16.3,
-     "peg": 0.2,
-     "rev_growth": 31.5,
-     "roe": 33.3
-    },
-    "rating": "strong",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-11-12",
-      "firm": "Bernstein",
-      "from_grade": "Market Perform",
-      "to_grade": "Market Perform"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-09",
-      "firm": "Truist Securities",
-      "from_grade": "Hold",
-      "to_grade": "Hold"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-05",
-      "firm": "Barclays",
-      "from_grade": "Equal-Weight",
-      "to_grade": "Equal-Weight"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-05",
-      "firm": "Stephens & Co.",
-      "from_grade": "Equal-Weight",
-      "to_grade": "Equal-Weight"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-05",
-      "firm": "Evercore ISI Group",
-      "from_grade": "In-Line",
-      "to_grade": "In-Line"
-     }
-    ],
-    "score": 4,
-    "sector": "Energy",
-    "summary": "highly profitable (op margin 43%, ROE 33%) \u00b7 low leverage (0.5\u00d7 net debt/EBITDA) \u00b7 cheap valuation (fwd P/E 7) \u00b7 strong growth (rev +32%, EPS +251%)"
-   },
-   "macd_confirms": false,
-   "market": "us",
-   "rule": "PRICE_SMA200_BULL",
-   "sector": {
-    "factor": 0,
-    "name": "Energy",
-    "state": "weakening",
-    "symbol": "XLE"
-   },
-   "ticker": "APA",
-   "values": {
-    "sma200": 40.64
-   },
-   "verdict": "hold",
-   "verdict_reason": "MACD momentum does not confirm \u2014 possible false break",
-   "volume": {
-    "above_avg": false,
-    "avg20": 5722880,
-    "ratio": 0.85,
-    "today": 4889700
-   }
-  },
-  {
-   "category": "price_sma200",
-   "close": 33.13,
-   "date": "2026-12-21",
-   "direction": "bullish",
-   "fib": {
-    "daily": {
-     "high": 70.57,
-     "levels": [
-      {
-       "dist_pct": -44.81,
-       "label": "23.6%",
-       "price": 60.0255
-      },
-      {
-       "dist_pct": -38.08,
-       "label": "38.2%",
-       "price": 53.5022
-      },
-      {
-       "dist_pct": -31.31,
-       "label": "50.0%",
-       "price": 48.23
-      },
-      {
-       "dist_pct": -22.88,
-       "label": "61.8%",
-       "price": 42.9578
-      },
-      {
-       "dist_pct": -6.55,
-       "label": "78.6%",
-       "price": 35.4515
-      }
-     ],
-     "low": 25.89,
-     "nearest": {
-      "dist_pct": -6.55,
-      "label": "78.6%",
-      "price": 35.4515
-     },
-     "position_pct": 16.2
-    },
-    "weekly": {
-     "high": 97.43,
-     "levels": [
-      {
-       "dist_pct": -58.87,
-       "label": "23.6%",
-       "price": 80.5466
-      },
-      {
-       "dist_pct": -52.74,
-       "label": "38.2%",
-       "price": 70.1017
-      },
-      {
-       "dist_pct": -46.27,
-       "label": "50.0%",
-       "price": 61.66
-      },
-      {
-       "dist_pct": -37.75,
-       "label": "61.8%",
-       "price": 53.2183
-      },
-      {
-       "dist_pct": -19.59,
-       "label": "78.6%",
-       "price": 41.1996
-      }
-     ],
-     "low": 25.89,
-     "nearest": {
-      "dist_pct": -19.59,
-      "label": "78.6%",
-      "price": 41.1996
-     },
-     "position_pct": 10.1
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "buy",
-     "n_analysts": 21,
-     "price": 33.13,
-     "target_high": 50.0,
-     "target_low": 26.0,
-     "target_mean": 35.67
-    },
-    "coverage": {
-     "present": 4,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 1,
-     "fcf_yield": 0,
-     "target_upside": 0,
-     "valuation": 0
-    },
-    "flags": [],
-    "metrics": {
-     "fcf_yield_pct": 3.3,
-     "forward_pe": 18.8,
-     "rec_mean": 2.2,
-     "target_upside_pct": 7.7
-    },
-    "profile": {
-     "current_ratio": 1.32,
-     "debt_to_equity": 0.15,
-     "ev_ebitda": 25.1,
-     "fcf_to_net_income": 2.47,
-     "gross_margin": 78.3,
-     "net_debt_to_ebitda": 1.2,
-     "net_margin": 4.9,
-     "op_margin": 5.8,
-     "p_fcf": 30.1,
-     "payout": 0.0,
-     "peg": 0.11,
-     "rev_growth": 14.1,
-     "roe": 2.2
-    },
-    "rating": "neutral",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-10-28",
-      "firm": "JP Morgan",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-28",
-      "firm": "Wells Fargo",
-      "from_grade": "Underweight",
-      "to_grade": "Underweight"
-     },
-     {
-      "action": "reit",
-      "date": "2026-10-28",
-      "firm": "Needham",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-28",
-      "firm": "BTIG",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     },
-     {
-      "action": "reit",
-      "date": "2026-10-06",
-      "firm": "Needham",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     }
-    ],
-    "score": 1,
-    "sector": "Real Estate",
-    "summary": "thin margins (op margin 6%, ROE 2%) \u00b7 moderate leverage (1.2\u00d7 net debt/EBITDA) \u00b7 fair valuation (fwd P/E 19) \u00b7 growing (rev +14%)"
-   },
-   "macd_confirms": false,
-   "market": "us",
-   "rule": "PRICE_SMA200_BULL",
-   "sector": {
-    "factor": 1,
-    "name": "Real Estate",
-    "state": "leading",
-    "symbol": "XLRE"
-   },
-   "ticker": "CSGP",
-   "values": {
-    "sma200": 32.82
-   },
-   "verdict": "hold",
-   "verdict_reason": "MACD momentum does not confirm \u2014 possible false break",
-   "volume": {
-    "above_avg": true,
-    "avg20": 5073480,
-    "ratio": 1.22,
-    "today": 6182500
-   }
-  },
-  {
-   "category": "price_sma200",
-   "close": 143.57,
-   "date": "2026-12-21",
-   "direction": "bullish",
-   "fib": {
-    "daily": {
-     "high": 165.93,
-     "levels": [
-      {
-       "dist_pct": -4.76,
-       "label": "23.6%",
-       "price": 150.7458
-      },
-      {
-       "dist_pct": 1.57,
-       "label": "38.2%",
-       "price": 141.3521
-      },
-      {
-       "dist_pct": 7.33,
-       "label": "50.0%",
-       "price": 133.76
-      },
-      {
-       "dist_pct": 13.79,
-       "label": "61.8%",
-       "price": 126.1679
-      },
-      {
-       "dist_pct": 24.46,
-       "label": "78.6%",
-       "price": 115.3588
-      }
-     ],
-     "low": 101.59,
-     "nearest": {
-      "dist_pct": 1.57,
-      "label": "38.2%",
-      "price": 141.3521
-     },
-     "position_pct": 65.2
-    },
-    "weekly": {
-     "high": 165.93,
-     "levels": [
-      {
-       "dist_pct": -4.76,
-       "label": "23.6%",
-       "price": 150.7458
-      },
-      {
-       "dist_pct": 1.57,
-       "label": "38.2%",
-       "price": 141.3521
-      },
-      {
-       "dist_pct": 7.33,
-       "label": "50.0%",
-       "price": 133.76
-      },
-      {
-       "dist_pct": 13.79,
-       "label": "61.8%",
-       "price": 126.1679
-      },
-      {
-       "dist_pct": 24.46,
-       "label": "78.6%",
-       "price": 115.3588
-      }
-     ],
-     "low": 101.59,
-     "nearest": {
-      "dist_pct": 1.57,
-      "label": "38.2%",
-      "price": 141.3521
-     },
-     "position_pct": 65.2
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "buy",
-     "n_analysts": 30,
-     "price": 143.57,
-     "target_high": 200.0,
-     "target_low": 137.0,
-     "target_mean": 164.93
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 0,
-     "earnings_growth": 1,
-     "fcf_yield": 1,
-     "target_upside": 0,
-     "valuation": 1
-    },
-    "flags": [],
-    "metrics": {
-     "earnings_growth_pct": 97.4,
-     "fcf_yield_pct": 7.5,
-     "forward_pe": 8.6,
-     "rec_mean": 2.4,
-     "target_upside_pct": 14.9
-    },
-    "profile": {
-     "current_ratio": 1.9,
-     "debt_to_equity": 0.25,
-     "div_yield": 3.06,
-     "ev_ebitda": 4.8,
-     "fcf_to_net_income": 0.68,
-     "gross_margin": 63.0,
-     "net_debt_to_ebitda": 0.16,
-     "net_margin": 28.1,
-     "op_margin": 35.5,
-     "p_fcf": 13.4,
-     "payout": 26.3,
-     "peg": 0.37,
-     "rev_growth": 42.7,
-     "roe": 25.8
-    },
-    "rating": "strong",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-11-10",
-      "firm": "Susquehanna",
-      "from_grade": "Positive",
-      "to_grade": "Positive"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-09",
-      "firm": "UBS",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-09",
-      "firm": "Truist Securities",
-      "from_grade": "Hold",
-      "to_grade": "Hold"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-06",
-      "firm": "Barclays",
-      "from_grade": "Equal-Weight",
-      "to_grade": "Equal-Weight"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-20",
-      "firm": "Susquehanna",
-      "from_grade": "Positive",
-      "to_grade": "Positive"
-     }
-    ],
-    "score": 3,
-    "sector": "Energy",
-    "summary": "highly profitable (op margin 36%, ROE 26%) \u00b7 low leverage (0.2\u00d7 net debt/EBITDA) \u00b7 cheap valuation (fwd P/E 9) \u00b7 strong growth (rev +43%, EPS +97%)"
-   },
-   "macd_confirms": false,
-   "market": "us",
-   "rule": "PRICE_SMA200_BULL",
-   "sector": {
-    "factor": 0,
-    "name": "Energy",
-    "state": "weakening",
-    "symbol": "XLE"
-   },
-   "ticker": "EOG",
-   "values": {
-    "sma200": 142.59
-   },
-   "verdict": "hold",
-   "verdict_reason": "MACD momentum does not confirm \u2014 possible false break",
-   "volume": {
-    "above_avg": false,
-    "avg20": 4133620,
-    "ratio": 0.71,
-    "today": 2928600
-   }
-  },
-  {
-   "category": "price_sma200",
-   "close": 327.56,
+   "close": 76.8,
    "date": "2026-12-21",
    "direction": "bearish",
-   "fib": {
-    "daily": {
-     "high": 397.63,
-     "levels": [
-      {
-       "dist_pct": -11.28,
-       "label": "23.6%",
-       "price": 369.1967
-      },
-      {
-       "dist_pct": -6.84,
-       "label": "38.2%",
-       "price": 351.6066
-      },
-      {
-       "dist_pct": -2.91,
-       "label": "50.0%",
-       "price": 337.39
-      },
-      {
-       "dist_pct": 1.36,
-       "label": "61.8%",
-       "price": 323.1734
-      },
-      {
-       "dist_pct": 8.13,
-       "label": "78.6%",
-       "price": 302.9327
-      }
-     ],
-     "low": 277.15,
-     "nearest": {
-      "dist_pct": 1.36,
-      "label": "61.8%",
-      "price": 323.1734
-     },
-     "position_pct": 41.8
-    },
-    "weekly": {
-     "high": 426.75,
-     "levels": [
-      {
-       "dist_pct": -16.32,
-       "label": "23.6%",
-       "price": 391.4444
-      },
-      {
-       "dist_pct": -11.38,
-       "label": "38.2%",
-       "price": 369.6028
-      },
-      {
-       "dist_pct": -6.93,
-       "label": "50.0%",
-       "price": 351.95
-      },
-      {
-       "dist_pct": -2.02,
-       "label": "61.8%",
-       "price": 334.2972
-      },
-      {
-       "dist_pct": 5.95,
-       "label": "78.6%",
-       "price": 309.1644
-      }
-     ],
-     "low": 277.15,
-     "nearest": {
-      "dist_pct": -2.02,
-      "label": "61.8%",
-      "price": 334.2972
-     },
-     "position_pct": 33.7
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "buy",
-     "n_analysts": 32,
-     "price": 327.56,
-     "target_high": 420.0,
-     "target_low": 310.0,
-     "target_mean": 375.19
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 1,
-     "earnings_growth": 0,
-     "fcf_yield": 0,
-     "target_upside": 0,
-     "valuation": 0
-    },
-    "flags": [
-     "high_leverage"
-    ],
-    "metrics": {
-     "earnings_growth_pct": 2.8,
-     "fcf_yield_pct": 3.5,
-     "forward_pe": 20.9,
-     "rec_mean": 1.9,
-     "target_upside_pct": 14.5
-    },
-    "profile": {
-     "current_ratio": 1.08,
-     "debt_to_equity": 3.42,
-     "div_yield": 2.85,
-     "ev_ebitda": 15.6,
-     "fcf_to_net_income": 0.81,
-     "gross_margin": 32.6,
-     "net_debt_to_ebitda": 2.42,
-     "net_margin": 8.4,
-     "op_margin": 11.9,
-     "p_fcf": 28.2,
-     "payout": 64.5,
-     "peg": 233.21,
-     "rev_growth": 4.9,
-     "roe": 94.8
-    },
-    "rating": "neutral",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-11-10",
-      "firm": "Bernstein",
-      "from_grade": "Market Perform",
-      "to_grade": "Market Perform"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-09",
-      "firm": "JP Morgan",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-26",
-      "firm": "Stifel",
-      "from_grade": "Hold",
-      "to_grade": "Hold"
-     }
-    ],
-    "score": 1,
-    "sector": "Consumer Cyclical",
-    "summary": "profitable (op margin 12%, ROE 95%) \u00b7 high leverage (D/E 3.4\u00d7) \u00b7 fair valuation (fwd P/E 21) \u00b7 flat (rev +5%, EPS +3%)"
-   },
-   "macd_confirms": true,
-   "market": "us",
-   "rule": "PRICE_SMA200_BEAR",
-   "sector": {
-    "factor": 0,
-    "name": "Consumer Cyclical",
-    "state": "weakening",
-    "symbol": "XLY"
-   },
-   "ticker": "HD",
-   "values": {
-    "sma200": 328.47
-   },
-   "verdict": "sell",
-   "verdict_reason": "Bearish signal confirmed by MACD",
-   "volume": {
-    "above_avg": false,
-    "avg20": 4751975,
-    "ratio": 0.76,
-    "today": 3626300
-   }
-  },
-  {
-   "category": "price_sma200",
-   "close": 317.98,
-   "date": "2026-12-21",
-   "direction": "bullish",
-   "fib": {
-    "daily": {
-     "high": 460.0,
-     "levels": [
-      {
-       "dist_pct": -22.77,
-       "label": "23.6%",
-       "price": 411.705
-      },
-      {
-       "dist_pct": -16.72,
-       "label": "38.2%",
-       "price": 381.8275
-      },
-      {
-       "dist_pct": -11.1,
-       "label": "50.0%",
-       "price": 357.68
-      },
-      {
-       "dist_pct": -4.66,
-       "label": "61.8%",
-       "price": 333.5325
-      },
-      {
-       "dist_pct": 6.29,
-       "label": "78.6%",
-       "price": 299.153
-      }
-     ],
-     "low": 255.36,
-     "nearest": {
-      "dist_pct": -4.66,
-      "label": "61.8%",
-      "price": 333.5325
-     },
-     "position_pct": 30.6
-    },
-    "weekly": {
-     "high": 460.0,
-     "levels": [
-      {
-       "dist_pct": -18.24,
-       "label": "23.6%",
-       "price": 388.9357
-      },
-      {
-       "dist_pct": -7.82,
-       "label": "38.2%",
-       "price": 344.9722
-      },
-      {
-       "dist_pct": 2.76,
-       "label": "50.0%",
-       "price": 309.44
-      },
-      {
-       "dist_pct": 16.09,
-       "label": "61.8%",
-       "price": 273.9078
-      },
-      {
-       "dist_pct": 42.39,
-       "label": "78.6%",
-       "price": 223.3197
-      }
-     ],
-     "low": 158.88,
-     "nearest": {
-      "dist_pct": 2.76,
-      "label": "50.0%",
-      "price": 309.44
-     },
-     "position_pct": 52.8
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "n_analysts": 12,
-     "price": 317.98,
-     "target_high": 407.0,
-     "target_low": 300.0,
-     "target_mean": 357.67
-    },
-    "coverage": {
-     "present": 4,
-     "total": 5
-    },
-    "factors": {
-     "earnings_growth": 1,
-     "fcf_yield": 0,
-     "target_upside": 0,
-     "valuation": 0
-    },
-    "flags": [
-     "earnings_not_cash_backed"
-    ],
-    "metrics": {
-     "earnings_growth_pct": 48.9,
-     "fcf_yield_pct": 1.5,
-     "forward_pe": 15.5,
-     "target_upside_pct": 12.5
-    },
-    "profile": {
-     "current_ratio": 1.26,
-     "debt_to_equity": 0.53,
-     "div_yield": 1.77,
-     "ev_ebitda": 12.1,
-     "fcf_to_net_income": 0.26,
-     "gross_margin": 12.7,
-     "net_debt_to_ebitda": 2.05,
-     "net_margin": 5.4,
-     "op_margin": 6.8,
-     "p_fcf": 64.8,
-     "payout": 29.7,
-     "peg": 7.25,
-     "rev_growth": 10.8,
-     "roe": 14.0
-    },
-    "rating": "neutral",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-11-10",
-      "firm": "Citigroup",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-03",
-      "firm": "JP Morgan",
-      "from_grade": "Neutral",
-      "to_grade": "Neutral"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-03",
-      "firm": "Bernstein",
-      "from_grade": "Market Perform",
-      "to_grade": "Market Perform"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-14",
-      "firm": "Bernstein",
-      "from_grade": "Market Perform",
-      "to_grade": "Market Perform"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-09",
-      "firm": "TD Cowen",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     }
-    ],
-    "score": 1,
-    "sector": "Industrials",
-    "summary": "thin margins (op margin 7%, ROE 14%) \u00b7 moderate leverage (2.0\u00d7 net debt/EBITDA) \u00b7 fair valuation (fwd P/E 16) \u00b7 rev +11% / EPS +49%"
-   },
-   "macd_confirms": false,
-   "market": "us",
-   "rule": "PRICE_SMA200_BULL",
-   "sector": {
-    "factor": 1,
-    "name": "Industrials",
-    "state": "leading",
-    "symbol": "XLI"
-   },
-   "ticker": "HII",
-   "values": {
-    "sma200": 314.61
-   },
-   "verdict": "hold",
-   "verdict_reason": "MACD momentum does not confirm \u2014 possible false break",
-   "volume": {
-    "above_avg": true,
-    "avg20": 376885,
-    "ratio": 1.11,
-    "today": 417500
-   }
-  },
-  {
-   "category": "price_sma200",
-   "close": 429.9,
-   "date": "2026-12-21",
-   "direction": "bullish",
-   "fib": {
-    "daily": {
-     "high": 603.88,
-     "levels": [
-      {
-       "dist_pct": -20.23,
-       "label": "23.6%",
-       "price": 538.9068
-      },
-      {
-       "dist_pct": -13.8,
-       "label": "38.2%",
-       "price": 498.7116
-      },
-      {
-       "dist_pct": -7.79,
-       "label": "50.0%",
-       "price": 466.225
-      },
-      {
-       "dist_pct": -0.88,
-       "label": "61.8%",
-       "price": 433.7384
-      },
-      {
-       "dist_pct": 10.95,
-       "label": "78.6%",
-       "price": 387.4863
-      }
-     ],
-     "low": 328.57,
-     "nearest": {
-      "dist_pct": -0.88,
-      "label": "61.8%",
-      "price": 433.7384
-     },
-     "position_pct": 36.8
-    },
-    "weekly": {
-     "high": 616.0,
-     "levels": [
-      {
-       "dist_pct": -21.57,
-       "label": "23.6%",
-       "price": 548.1665
-      },
-      {
-       "dist_pct": -15.07,
-       "label": "38.2%",
-       "price": 506.2017
-      },
-      {
-       "dist_pct": -8.97,
-       "label": "50.0%",
-       "price": 472.285
-      },
-      {
-       "dist_pct": -1.93,
-       "label": "61.8%",
-       "price": 438.3683
-      },
-      {
-       "dist_pct": 10.21,
-       "label": "78.6%",
-       "price": 390.08
-      }
-     ],
-     "low": 328.57,
-     "nearest": {
-      "dist_pct": -1.93,
-      "label": "61.8%",
-      "price": 438.3683
-     },
-     "position_pct": 35.3
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "buy",
-     "n_analysts": 32,
-     "price": 429.9,
-     "target_high": 685.0,
-     "target_low": 324.0,
-     "target_mean": 487.85
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 1,
-     "earnings_growth": -1,
-     "fcf_yield": 0,
-     "target_upside": 0,
-     "valuation": 0
-    },
-    "flags": [],
-    "metrics": {
-     "earnings_growth_pct": -23.6,
-     "fcf_yield_pct": 2.3,
-     "forward_pe": 34.5,
-     "rec_mean": 1.7,
-     "target_upside_pct": 13.5
-    },
-    "profile": {
-     "current_ratio": 3.33,
-     "ev_ebitda": 32.5,
-     "fcf_to_net_income": 1.16,
-     "gross_margin": 66.6,
-     "net_debt_to_ebitda": -0.9,
-     "net_margin": 25.5,
-     "op_margin": 31.7,
-     "p_fcf": 43.4,
-     "payout": 0.0,
-     "peg": 4.05,
-     "rev_growth": 21.7,
-     "roe": 17.9
-    },
-    "rating": "neutral",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-10-21",
-      "firm": "Leerink Partners",
-      "from_grade": "Outperform",
-      "to_grade": "Outperform"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-21",
-      "firm": "JP Morgan",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-21",
-      "firm": "Evercore ISI Group",
-      "from_grade": "In-Line",
-      "to_grade": "In-Line"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-21",
-      "firm": "Wells Fargo",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     },
-     {
-      "action": "reit",
-      "date": "2026-10-21",
-      "firm": "TD Cowen",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     }
-    ],
-    "score": 0,
-    "sector": "Healthcare",
-    "summary": "highly profitable (op margin 32%, ROE 18%) \u00b7 net cash \u00b7 premium valuation (fwd P/E 34) \u00b7 rev +22% / EPS -24%"
-   },
-   "macd_confirms": true,
-   "market": "us",
-   "rule": "PRICE_SMA200_BULL",
-   "sector": {
-    "factor": 0,
-    "name": "Healthcare",
-    "state": "weakening",
-    "symbol": "XLV"
-   },
-   "ticker": "ISRG",
-   "values": {
-    "sma200": 419.82
-   },
-   "verdict": "buy",
-   "verdict_reason": "Bullish signal confirmed by MACD",
-   "volume": {
-    "above_avg": false,
-    "avg20": 2346805,
-    "ratio": 0.84,
-    "today": 1978200
-   }
-  },
-  {
-   "category": "price_sma200",
-   "close": 215.68,
-   "date": "2026-12-21",
-   "direction": "bearish",
-   "fib": {
-    "daily": {
-     "high": 293.06,
-     "levels": [
-      {
-       "dist_pct": -18.92,
-       "label": "23.6%",
-       "price": 266.012
-      },
-      {
-       "dist_pct": -13.48,
-       "label": "38.2%",
-       "price": 249.279
-      },
-      {
-       "dist_pct": -8.52,
-       "label": "50.0%",
-       "price": 235.755
-      },
-      {
-       "dist_pct": -2.95,
-       "label": "61.8%",
-       "price": 222.231
-      },
-      {
-       "dist_pct": 6.26,
-       "label": "78.6%",
-       "price": 202.9765
-      }
-     ],
-     "low": 178.45,
-     "nearest": {
-      "dist_pct": -2.95,
-      "label": "61.8%",
-      "price": 222.231
-     },
-     "position_pct": 32.5
-    },
-    "weekly": {
-     "high": 293.06,
-     "levels": [
-      {
-       "dist_pct": -18.92,
-       "label": "23.6%",
-       "price": 266.012
-      },
-      {
-       "dist_pct": -13.48,
-       "label": "38.2%",
-       "price": 249.279
-      },
-      {
-       "dist_pct": -8.52,
-       "label": "50.0%",
-       "price": 235.755
-      },
-      {
-       "dist_pct": -2.95,
-       "label": "61.8%",
-       "price": 222.231
-      },
-      {
-       "dist_pct": 6.26,
-       "label": "78.6%",
-       "price": 202.9765
-      }
-     ],
-     "low": 178.45,
-     "nearest": {
-      "dist_pct": -2.95,
-      "label": "61.8%",
-      "price": 222.231
-     },
-     "position_pct": 32.5
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "buy",
-     "n_analysts": 33,
-     "price": 215.68,
-     "target_high": 290.0,
-     "target_low": 190.0,
-     "target_mean": 249.76
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 1,
-     "earnings_growth": 0,
-     "fcf_yield": 1,
-     "target_upside": 1,
-     "valuation": 0
-    },
-    "flags": [],
-    "metrics": {
-     "earnings_growth_pct": 3.4,
-     "fcf_yield_pct": 5.1,
-     "forward_pe": 17.1,
-     "rec_mean": 1.9,
-     "target_upside_pct": 15.8
-    },
-    "profile": {
-     "current_ratio": 1.12,
-     "div_yield": 2.32,
-     "ev_ebitda": 12.5,
-     "fcf_to_net_income": 0.92,
-     "gross_margin": 32.4,
-     "net_debt_to_ebitda": 3.01,
-     "net_margin": 7.3,
-     "op_margin": 10.9,
-     "p_fcf": 19.7,
-     "payout": 41.1,
-     "peg": 28.6,
-     "rev_growth": 9.3
-    },
-    "rating": "strong",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-11-10",
-      "firm": "Bernstein",
-      "from_grade": "Outperform",
-      "to_grade": "Outperform"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-09",
-      "firm": "JP Morgan",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-26",
-      "firm": "Stifel",
-      "from_grade": "Hold",
-      "to_grade": "Hold"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-20",
-      "firm": "Evercore ISI Group",
-      "from_grade": "In-Line",
-      "to_grade": "In-Line"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-06",
-      "firm": "Evercore ISI Group",
-      "from_grade": "In-Line",
-      "to_grade": "In-Line"
-     }
-    ],
-    "score": 3,
-    "sector": "Consumer Cyclical",
-    "summary": "profitable (op margin 11%) \u00b7 moderate leverage (3.0\u00d7 net debt/EBITDA) \u00b7 fair valuation (fwd P/E 17) \u00b7 rev +9% / EPS +3%"
-   },
-   "macd_confirms": true,
-   "market": "us",
-   "rule": "PRICE_SMA200_BEAR",
-   "sector": {
-    "factor": 0,
-    "name": "Consumer Cyclical",
-    "state": "weakening",
-    "symbol": "XLY"
-   },
-   "ticker": "LOW",
-   "values": {
-    "sma200": 217.97
-   },
-   "verdict": "hold",
-   "verdict_reason": "Bearish signal but fundamentals/sector strong \u2014 trim rather than exit",
-   "volume": {
-    "above_avg": false,
-    "avg20": 2966605,
-    "ratio": 0.85,
-    "today": 2514700
-   }
-  },
-  {
-   "category": "price_sma200",
-   "close": 43.57,
-   "date": "2026-12-21",
-   "direction": "bearish",
-   "fib": {
-    "daily": {
-     "high": 50.17,
-     "levels": [
-      {
-       "dist_pct": -6.69,
-       "label": "23.6%",
-       "price": 46.6914
-      },
-      {
-       "dist_pct": -2.18,
-       "label": "38.2%",
-       "price": 44.5393
-      },
-      {
-       "dist_pct": 1.8,
-       "label": "50.0%",
-       "price": 42.8
-      },
-      {
-       "dist_pct": 6.11,
-       "label": "61.8%",
-       "price": 41.0607
-      },
-      {
-       "dist_pct": 12.92,
-       "label": "78.6%",
-       "price": 38.5844
-      }
-     ],
-     "low": 35.43,
-     "nearest": {
-      "dist_pct": 1.8,
-      "label": "50.0%",
-      "price": 42.8
-     },
-     "position_pct": 55.2
-    },
-    "weekly": {
-     "high": 50.17,
-     "levels": [
-      {
-       "dist_pct": -0.35,
-       "label": "23.6%",
-       "price": 43.7225
-      },
-      {
-       "dist_pct": 9.65,
-       "label": "38.2%",
-       "price": 39.7338
-      },
-      {
-       "dist_pct": 19.34,
-       "label": "50.0%",
-       "price": 36.51
-      },
-      {
-       "dist_pct": 30.89,
-       "label": "61.8%",
-       "price": 33.2862
-      },
-      {
-       "dist_pct": 51.83,
-       "label": "78.6%",
-       "price": 28.6965
-      }
-     ],
-     "low": 22.85,
-     "nearest": {
-      "dist_pct": -0.35,
-      "label": "23.6%",
-      "price": 43.7225
-     },
-     "position_pct": 75.8
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "buy",
-     "n_analysts": 25,
-     "price": 43.57,
-     "target_high": 57.0,
-     "target_low": 37.0,
-     "target_mean": 50.4
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 1,
-     "earnings_growth": 0,
-     "fcf_yield": 0,
-     "target_upside": 1,
-     "valuation": 0
-    },
-    "flags": [],
-    "metrics": {
-     "earnings_growth_pct": 8.0,
-     "fcf_yield_pct": 1.7,
-     "forward_pe": 33.5,
-     "rec_mean": 1.9,
-     "target_upside_pct": 15.7
-    },
-    "profile": {
-     "current_ratio": 3.81,
-     "debt_to_equity": 0.01,
-     "ev_ebitda": 27.4,
-     "fcf_to_net_income": 0.67,
-     "gross_margin": 55.3,
-     "net_debt_to_ebitda": -1.21,
-     "net_margin": 22.7,
-     "op_margin": 29.8,
-     "p_fcf": 58.8,
-     "payout": 0.0,
-     "peg": 4.43,
-     "rev_growth": 16.7,
-     "roe": 24.7
-    },
-    "rating": "strong",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-11-09",
-      "firm": "Bernstein",
-      "from_grade": "Market Perform",
-      "to_grade": "Market Perform"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-06",
-      "firm": "UBS",
-      "from_grade": "Neutral",
-      "to_grade": "Neutral"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-06",
-      "firm": "Piper Sandler",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-06",
-      "firm": "Wells Fargo",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-26",
-      "firm": "JP Morgan",
-      "from_grade": "Neutral",
-      "to_grade": "Neutral"
-     }
-    ],
-    "score": 2,
-    "sector": "Consumer Defensive",
-    "summary": "highly profitable (op margin 30%, ROE 25%) \u00b7 net cash \u00b7 premium valuation (fwd P/E 34) \u00b7 rev +17% / EPS +8%"
-   },
-   "macd_confirms": false,
-   "market": "us",
-   "rule": "PRICE_SMA200_BEAR",
-   "sector": {
-    "factor": 0,
-    "name": "Consumer Defensive",
-    "state": "weakening",
-    "symbol": "XLP"
-   },
-   "ticker": "MNST",
-   "values": {
-    "sma200": 43.74
-   },
-   "verdict": "hold",
-   "verdict_reason": "MACD momentum does not confirm \u2014 possible false breakdown",
-   "volume": {
-    "above_avg": false,
-    "avg20": 12190360,
-    "ratio": 0.64,
-    "today": 7780200
-   }
-  },
-  {
-   "category": "price_sma200",
-   "close": 800.0,
-   "date": "2026-12-21",
-   "direction": "bearish",
-   "fib": {
-    "daily": {
-     "high": 1255.0,
-     "levels": [
-      {
-       "dist_pct": -21.43,
-       "label": "23.6%",
-       "price": 1018.233
-      },
-      {
-       "dist_pct": -8.23,
-       "label": "38.2%",
-       "price": 871.7585
-      },
-      {
-       "dist_pct": 6.19,
-       "label": "50.0%",
-       "price": 753.375
-      },
-      {
-       "dist_pct": 25.99,
-       "label": "61.8%",
-       "price": 634.9915
-      },
-      {
-       "dist_pct": 71.51,
-       "label": "78.6%",
-       "price": 466.4455
-      }
-     ],
-     "low": 251.75,
-     "nearest": {
-      "dist_pct": 6.19,
-      "label": "50.0%",
-      "price": 753.375
-     },
-     "position_pct": 54.6
-    },
-    "weekly": {
-     "high": 1255.0,
-     "levels": [
-      {
-       "dist_pct": -17.81,
-       "label": "23.6%",
-       "price": 973.3434
-      },
-      {
-       "dist_pct": 0.11,
-       "label": "38.2%",
-       "price": 799.0983
-      },
-      {
-       "dist_pct": 21.53,
-       "label": "50.0%",
-       "price": 658.27
-      },
-      {
-       "dist_pct": 54.61,
-       "label": "61.8%",
-       "price": 517.4417
-      },
-      {
-       "dist_pct": 152.41,
-       "label": "78.6%",
-       "price": 316.9404
-      }
-     ],
-     "low": 61.54,
-     "nearest": {
-      "dist_pct": 0.11,
-      "label": "38.2%",
-      "price": 799.0983
-     },
-     "position_pct": 61.9
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "strong_buy",
-     "n_analysts": 45,
-     "price": 800.0,
-     "target_high": 3000.0,
-     "target_low": 361.0,
-     "target_mean": 1298.69
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 1,
-     "earnings_growth": 1,
-     "fcf_yield": 1,
-     "target_upside": 1,
-     "valuation": 1
-    },
-    "flags": [
-     "earnings_not_cash_backed"
-    ],
-    "metrics": {
-     "earnings_growth_pct": 795.4,
-     "fcf_yield_pct": 5.2,
-     "forward_pe": 3.9,
-     "rec_mean": 1.5,
-     "target_upside_pct": 62.3
-    },
-    "profile": {
-     "current_ratio": 4.11,
-     "debt_to_equity": 0.03,
-     "div_yield": 0.07,
-     "ev_ebitda": 5.4,
-     "fcf_to_net_income": 0.37,
-     "gross_margin": 84.6,
-     "net_debt_to_ebitda": -0.45,
-     "net_margin": 69.3,
-     "op_margin": 79.7,
-     "p_fcf": 19.1,
-     "payout": 0.5,
-     "peg": 0.1,
-     "rev_growth": 366.3,
-     "roe": 104.5
-    },
-    "rating": "strong",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-10-22",
-      "firm": "Rosenblatt",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     },
-     {
-      "action": "reit",
-      "date": "2026-10-22",
-      "firm": "Needham",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-13",
-      "firm": "Rosenblatt",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-07",
-      "firm": "DA Davidson",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-01",
-      "firm": "Mizuho",
-      "from_grade": "Outperform",
-      "to_grade": "Outperform"
-     }
-    ],
-    "score": 5,
-    "sector": "Technology",
-    "summary": "highly profitable (op margin 80%, ROE 104%) \u00b7 net cash \u00b7 cheap valuation (fwd P/E 4) \u00b7 strong growth (rev +366%, EPS +795%)"
-   },
-   "macd_confirms": false,
-   "market": "us",
-   "rule": "PRICE_SMA200_BEAR",
-   "sector": {
-    "factor": 0,
-    "name": "Technology",
-    "state": "improving",
-    "symbol": "XLK"
-   },
-   "ticker": "MU",
-   "values": {
-    "sma200": 804.57
-   },
-   "verdict": "hold",
-   "verdict_reason": "MACD momentum does not confirm \u2014 possible false breakdown",
-   "volume": {
-    "above_avg": false,
-    "avg20": 41403120,
-    "ratio": 0.69,
-    "today": 28538800
-   }
-  },
-  {
-   "category": "price_sma200",
-   "close": 566.83,
-   "date": "2026-12-21",
-   "direction": "bullish",
-   "fib": {
-    "daily": {
-     "high": 774.0,
-     "levels": [
-      {
-       "dist_pct": -19.29,
-       "label": "23.6%",
-       "price": 702.2702
-      },
-      {
-       "dist_pct": -13.84,
-       "label": "38.2%",
-       "price": 657.8949
-      },
-      {
-       "dist_pct": -8.87,
-       "label": "50.0%",
-       "price": 622.03
-      },
-      {
-       "dist_pct": -3.3,
-       "label": "61.8%",
-       "price": 586.1651
-      },
-      {
-       "dist_pct": 5.93,
-       "label": "78.6%",
-       "price": 535.1032
-      }
-     ],
-     "low": 470.06,
-     "nearest": {
-      "dist_pct": -3.3,
-      "label": "61.8%",
-      "price": 586.1651
-     },
-     "position_pct": 31.8
-    },
-    "weekly": {
-     "high": 774.0,
-     "levels": [
-      {
-       "dist_pct": -18.08,
-       "label": "23.6%",
-       "price": 691.9286
-      },
-      {
-       "dist_pct": -11.59,
-       "label": "38.2%",
-       "price": 641.1557
-      },
-      {
-       "dist_pct": -5.55,
-       "label": "50.0%",
-       "price": 600.12
-      },
-      {
-       "dist_pct": 1.39,
-       "label": "61.8%",
-       "price": 559.0843
-      },
-      {
-       "dist_pct": 13.22,
-       "label": "78.6%",
-       "price": 500.6606
-      }
-     ],
-     "low": 426.24,
-     "nearest": {
-      "dist_pct": 1.39,
-      "label": "61.8%",
-      "price": 559.0843
-     },
-     "position_pct": 40.4
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "buy",
-     "n_analysts": 25,
-     "price": 566.83,
-     "target_high": 815.0,
-     "target_low": 430.0,
-     "target_mean": 632.72
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 1,
-     "earnings_growth": 0,
-     "fcf_yield": 0,
-     "target_upside": 0,
-     "valuation": 0
-    },
-    "flags": [],
-    "metrics": {
-     "earnings_growth_pct": 2.9,
-     "fcf_yield_pct": 3.9,
-     "forward_pe": 18.9,
-     "rec_mean": 1.9,
-     "target_upside_pct": 11.6
-    },
-    "profile": {
-     "current_ratio": 1.23,
-     "debt_to_equity": 0.93,
-     "div_yield": 1.74,
-     "ev_ebitda": 12.9,
-     "fcf_to_net_income": 0.7,
-     "gross_margin": 20.0,
-     "net_debt_to_ebitda": 1.87,
-     "net_margin": 10.4,
-     "op_margin": 13.3,
-     "p_fcf": 25.6,
-     "payout": 30.2,
-     "peg": 8.15,
-     "rev_growth": 6.7,
-     "roe": 26.1
-    },
-    "rating": "neutral",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-10-27",
-      "firm": "Bernstein",
-      "from_grade": "Market Perform",
-      "to_grade": "Market Perform"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-26",
-      "firm": "JP Morgan",
-      "from_grade": "Neutral",
-      "to_grade": "Neutral"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-22",
-      "firm": "Barclays",
-      "from_grade": "Underweight",
-      "to_grade": "Underweight"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-21",
-      "firm": "UBS",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-21",
-      "firm": "BNP Paribas",
-      "from_grade": "Outperform",
-      "to_grade": "Outperform"
-     }
-    ],
-    "score": 1,
-    "sector": "Industrials",
-    "summary": "profitable (op margin 13%, ROE 26%) \u00b7 moderate leverage (1.9\u00d7 net debt/EBITDA) \u00b7 fair valuation (fwd P/E 19) \u00b7 rev +7% / EPS +3%"
-   },
-   "macd_confirms": false,
-   "market": "us",
-   "rule": "PRICE_SMA200_BULL",
-   "sector": {
-    "factor": 1,
-    "name": "Industrials",
-    "state": "leading",
-    "symbol": "XLI"
-   },
-   "ticker": "NOC",
-   "values": {
-    "sma200": 565.12
-   },
-   "verdict": "hold",
-   "verdict_reason": "MACD momentum does not confirm \u2014 possible false break",
-   "volume": {
-    "above_avg": true,
-    "avg20": 792470,
-    "ratio": 1.01,
-    "today": 803900
-   }
-  },
-  {
-   "category": "price_sma200",
-   "close": 321.37,
-   "date": "2026-12-21",
-   "direction": "bullish",
-   "fib": {
-    "daily": {
-     "high": 358.6,
-     "levels": [
-      {
-       "dist_pct": -5.35,
-       "label": "23.6%",
-       "price": 339.5312
-      },
-      {
-       "dist_pct": -1.94,
-       "label": "38.2%",
-       "price": 327.7344
-      },
-      {
-       "dist_pct": 1.0,
-       "label": "50.0%",
-       "price": 318.2
-      },
-      {
-       "dist_pct": 4.12,
-       "label": "61.8%",
-       "price": 308.6656
-      },
-      {
-       "dist_pct": 8.91,
-       "label": "78.6%",
-       "price": 295.0912
-      }
-     ],
-     "low": 277.8,
-     "nearest": {
-      "dist_pct": 1.0,
-      "label": "50.0%",
-      "price": 318.2
-     },
-     "position_pct": 53.9
-    },
-    "weekly": {
-     "high": 358.6,
-     "levels": [
-      {
-       "dist_pct": -0.06,
-       "label": "23.6%",
-       "price": 321.5551
-      },
-      {
-       "dist_pct": 7.61,
-       "label": "38.2%",
-       "price": 298.6375
-      },
-      {
-       "dist_pct": 14.73,
-       "label": "50.0%",
-       "price": 280.115
-      },
-      {
-       "dist_pct": 22.85,
-       "label": "61.8%",
-       "price": 261.5925
-      },
-      {
-       "dist_pct": 36.62,
-       "label": "78.6%",
-       "price": 235.2216
-      }
-     ],
-     "low": 201.63,
-     "nearest": {
-      "dist_pct": -0.06,
-      "label": "23.6%",
-      "price": 321.5551
-     },
-     "position_pct": 76.3
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "hold",
-     "n_analysts": 18,
-     "price": 321.37,
-     "target_high": 400.0,
-     "target_low": 320.0,
-     "target_mean": 356.33
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 0,
-     "earnings_growth": 0,
-     "fcf_yield": 0,
-     "target_upside": 0,
-     "valuation": 0
-    },
-    "flags": [],
-    "metrics": {
-     "earnings_growth_pct": 6.7,
-     "fcf_yield_pct": 2.2,
-     "forward_pe": 22.1,
-     "rec_mean": 2.6,
-     "target_upside_pct": 10.9
-    },
-    "profile": {
-     "current_ratio": 0.9,
-     "debt_to_equity": 1.02,
-     "div_yield": 1.68,
-     "ev_ebitda": 15.1,
-     "fcf_to_net_income": 0.6,
-     "gross_margin": 44.7,
-     "net_debt_to_ebitda": 2.68,
-     "net_margin": 20.7,
-     "op_margin": 33.7,
-     "p_fcf": 44.6,
-     "payout": 45.3,
-     "peg": 49.82,
-     "rev_growth": 13.6,
-     "roe": 16.8
-    },
-    "rating": "neutral",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-10-23",
-      "firm": "Citigroup",
-      "from_grade": "Neutral",
-      "to_grade": "Neutral"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-23",
-      "firm": "Evercore ISI Group",
-      "from_grade": "In-Line",
-      "to_grade": "In-Line"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-23",
-      "firm": "JP Morgan",
-      "from_grade": "Neutral",
-      "to_grade": "Neutral"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-23",
-      "firm": "RBC Capital",
-      "from_grade": "Sector Perform",
-      "to_grade": "Sector Perform"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-23",
-      "firm": "TD Cowen",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     }
-    ],
-    "score": 0,
-    "sector": "Industrials",
-    "summary": "highly profitable (op margin 34%, ROE 17%) \u00b7 moderate leverage (2.7\u00d7 net debt/EBITDA) \u00b7 fair valuation (fwd P/E 22) \u00b7 growing (rev +14%, EPS +7%)"
-   },
-   "macd_confirms": false,
-   "market": "us",
-   "rule": "PRICE_SMA200_BULL",
-   "sector": {
-    "factor": 1,
-    "name": "Industrials",
-    "state": "leading",
-    "symbol": "XLI"
-   },
-   "ticker": "NSC",
-   "values": {
-    "sma200": 318.94
-   },
-   "verdict": "hold",
-   "verdict_reason": "MACD momentum does not confirm \u2014 possible false break",
-   "volume": {
-    "above_avg": false,
-    "avg20": 1011920,
-    "ratio": 0.67,
-    "today": 677100
-   }
-  },
-  {
-   "category": "price_sma200",
-   "close": 91.18,
-   "date": "2026-12-21",
-   "direction": "bullish",
-   "fib": {
-    "daily": {
-     "high": 99.85,
-     "levels": [
-      {
-       "dist_pct": -1.85,
-       "label": "23.6%",
-       "price": 92.9022
-      },
-      {
-       "dist_pct": 2.91,
-       "label": "38.2%",
-       "price": 88.6039
-      },
-      {
-       "dist_pct": 7.11,
-       "label": "50.0%",
-       "price": 85.13
-      },
-      {
-       "dist_pct": 11.66,
-       "label": "61.8%",
-       "price": 81.6561
-      },
-      {
-       "dist_pct": 18.86,
-       "label": "78.6%",
-       "price": 76.7102
-      }
-     ],
-     "low": 70.41,
-     "nearest": {
-      "dist_pct": -1.85,
-      "label": "23.6%",
-      "price": 92.9022
-     },
-     "position_pct": 70.6
-    },
-    "weekly": {
-     "high": 111.02,
-     "levels": [
-      {
-       "dist_pct": -8.75,
-       "label": "23.6%",
-       "price": 99.928
-      },
-      {
-       "dist_pct": -2.03,
-       "label": "38.2%",
-       "price": 93.066
-      },
-      {
-       "dist_pct": 4.18,
-       "label": "50.0%",
-       "price": 87.52
-      },
-      {
-       "dist_pct": 11.23,
-       "label": "61.8%",
-       "price": 81.974
-      },
-      {
-       "dist_pct": 23.09,
-       "label": "78.6%",
-       "price": 74.078
-      }
-     ],
-     "low": 64.02,
-     "nearest": {
-      "dist_pct": -2.03,
-      "label": "38.2%",
-      "price": 93.066
-     },
-     "position_pct": 57.8
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "buy",
-     "n_analysts": 21,
-     "price": 91.18,
-     "target_high": 115.0,
-     "target_low": 93.0,
-     "target_mean": 101.62
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 0,
-     "earnings_growth": 1,
-     "fcf_yield": 0,
-     "target_upside": 0,
-     "valuation": 1
-    },
-    "flags": [
-     "earnings_not_cash_backed"
-    ],
-    "metrics": {
-     "earnings_growth_pct": 43.0,
-     "fcf_yield_pct": 1.3,
-     "forward_pe": 14.9,
-     "rec_mean": 2.3,
-     "target_upside_pct": 11.4
-    },
-    "profile": {
-     "current_ratio": 0.84,
-     "debt_to_equity": 0.88,
-     "div_yield": 4.69,
-     "ev_ebitda": 12.3,
-     "fcf_to_net_income": 0.19,
-     "gross_margin": 25.2,
-     "net_debt_to_ebitda": 3.68,
-     "net_margin": 9.4,
-     "op_margin": 14.2,
-     "p_fcf": 74.2,
-     "payout": 65.8,
-     "peg": 0.92,
-     "rev_growth": 44.3,
-     "roe": 15.0
-    },
-    "rating": "strong",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-11-03",
-      "firm": "Scotiabank",
-      "from_grade": "Sector Perform",
-      "to_grade": "Sector Perform"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-02",
-      "firm": "Freedom Broker",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-30",
-      "firm": "Truist Securities",
-      "from_grade": "Hold",
-      "to_grade": "Hold"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-21",
-      "firm": "RBC Capital",
-      "from_grade": "Sector Perform",
-      "to_grade": "Sector Perform"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-06",
-      "firm": "JP Morgan",
-      "from_grade": "Neutral",
-      "to_grade": "Neutral"
-     }
-    ],
-    "score": 2,
-    "sector": "Energy",
-    "summary": "profitable (op margin 14%, ROE 15%) \u00b7 moderate leverage (3.7\u00d7 net debt/EBITDA) \u00b7 cheap valuation (fwd P/E 15) \u00b7 strong growth (rev +44%, EPS +43%)"
-   },
-   "macd_confirms": true,
-   "market": "us",
-   "rule": "PRICE_SMA200_BULL",
-   "sector": {
-    "factor": 0,
-    "name": "Energy",
-    "state": "weakening",
-    "symbol": "XLE"
-   },
-   "ticker": "OKE",
-   "values": {
-    "sma200": 89.94
-   },
-   "verdict": "buy",
-   "verdict_reason": "Bullish signal, MACD confirms, strong fundamentals",
-   "volume": {
-    "above_avg": true,
-    "avg20": 3607110,
-    "ratio": 1.02,
-    "today": 3697000
-   }
-  },
-  {
-   "category": "price_sma200",
-   "close": 87.74,
-   "date": "2026-12-21",
-   "direction": "bullish",
-   "fib": {
-    "daily": {
-     "high": 125.36,
-     "levels": [
-      {
-       "dist_pct": -22.18,
-       "label": "23.6%",
-       "price": 112.7529
-      },
-      {
-       "dist_pct": -16.4,
-       "label": "38.2%",
-       "price": 104.9536
-      },
-      {
-       "dist_pct": -11.06,
-       "label": "50.0%",
-       "price": 98.65
-      },
-      {
-       "dist_pct": -4.99,
-       "label": "61.8%",
-       "price": 92.3464
-      },
-      {
-       "dist_pct": 5.24,
-       "label": "78.6%",
-       "price": 83.3719
-      }
-     ],
-     "low": 71.94,
-     "nearest": {
-      "dist_pct": -4.99,
-      "label": "61.8%",
-      "price": 92.3464
-     },
-     "position_pct": 29.6
-    },
-    "weekly": {
-     "high": 139.41,
-     "levels": [
-      {
-       "dist_pct": -28.95,
-       "label": "23.6%",
-       "price": 123.4871
-      },
-      {
-       "dist_pct": -22.79,
-       "label": "38.2%",
-       "price": 113.6365
-      },
-      {
-       "dist_pct": -16.97,
-       "label": "50.0%",
-       "price": 105.675
-      },
-      {
-       "dist_pct": -10.21,
-       "label": "61.8%",
-       "price": 97.7135
-      },
-      {
-       "dist_pct": 1.58,
-       "label": "78.6%",
-       "price": 86.3786
-      }
-     ],
-     "low": 71.94,
-     "nearest": {
-      "dist_pct": 1.58,
-      "label": "78.6%",
-      "price": 86.3786
-     },
-     "position_pct": 23.4
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "buy",
-     "n_analysts": 33,
-     "price": 87.74,
-     "target_high": 151.29,
-     "target_low": 84.59,
-     "target_mean": 113.62
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 1,
-     "earnings_growth": 0,
-     "fcf_yield": 1,
-     "target_upside": 1,
-     "valuation": 1
-    },
-    "flags": [],
-    "metrics": {
-     "earnings_growth_pct": 1.6,
-     "fcf_yield_pct": 44.1,
-     "forward_pe": 7.0,
-     "rec_mean": 1.7,
-     "target_upside_pct": 29.5
-    },
-    "profile": {
-     "current_ratio": 2.69,
-     "debt_to_equity": 0.01,
-     "fcf_to_net_income": 0.6,
-     "gross_margin": 56.7,
-     "net_debt_to_ebitda": -4.28,
-     "net_margin": 20.5,
-     "op_margin": 23.2,
-     "p_fcf": 2.3,
-     "payout": 0.0,
-     "peg": 0.37,
-     "rev_growth": 0.1,
-     "roe": 21.3
-    },
-    "rating": "strong",
-    "rating_changes": [
-     {
-      "action": "down",
-      "date": "2026-11-09",
-      "firm": "Morgan Stanley",
-      "from_grade": "Overweight",
-      "to_grade": "Equal-Weight"
-     }
-    ],
-    "score": 4,
-    "sector": "Consumer Cyclical",
-    "summary": "highly profitable (op margin 23%, ROE 21%) \u00b7 net cash \u00b7 cheap valuation (fwd P/E 7) \u00b7 flat (rev +0%, EPS +2%)"
-   },
-   "macd_confirms": false,
-   "market": "us",
-   "rule": "PRICE_SMA200_BULL",
-   "sector": {
-    "factor": 0,
-    "name": "Consumer Cyclical",
-    "state": "weakening",
-    "symbol": "XLY"
-   },
-   "ticker": "PDD",
-   "values": {
-    "sma200": 87.67
-   },
-   "verdict": "hold",
-   "verdict_reason": "MACD momentum does not confirm \u2014 possible false break",
-   "volume": {
-    "above_avg": false,
-    "avg20": 8485600,
-    "ratio": 0.68,
-    "today": 5804300
-   }
-  },
-  {
-   "category": "price_sma200",
-   "close": 946.02,
-   "date": "2026-12-21",
-   "direction": "bullish",
-   "fib": {
-    "daily": {
-     "high": 1099.9399,
-     "levels": [
-      {
-       "dist_pct": -8.39,
-       "label": "23.6%",
-       "price": 1032.6965
-      },
-      {
-       "dist_pct": -4.55,
-       "label": "38.2%",
-       "price": 991.0967
-      },
-      {
-       "dist_pct": -1.2,
-       "label": "50.0%",
-       "price": 957.475
-      },
-      {
-       "dist_pct": 2.4,
-       "label": "61.8%",
-       "price": 923.8532
-      },
-      {
-       "dist_pct": 8.0,
-       "label": "78.6%",
-       "price": 875.985
-      }
-     ],
-     "low": 815.01,
-     "nearest": {
-      "dist_pct": -1.2,
-      "label": "50.0%",
-      "price": 957.475
-     },
-     "position_pct": 46.0
-    },
-    "weekly": {
-     "high": 1099.9399,
-     "levels": [
-      {
-       "dist_pct": -1.01,
-       "label": "23.6%",
-       "price": 955.6283
-      },
-      {
-       "dist_pct": 9.2,
-       "label": "38.2%",
-       "price": 866.3508
-      },
-      {
-       "dist_pct": 19.12,
-       "label": "50.0%",
-       "price": 794.195
-      },
-      {
-       "dist_pct": 31.02,
-       "label": "61.8%",
-       "price": 722.0392
-      },
-      {
-       "dist_pct": 52.75,
-       "label": "78.6%",
-       "price": 619.3089
-      }
-     ],
-     "low": 488.45,
-     "nearest": {
-      "dist_pct": -1.01,
-      "label": "23.6%",
-      "price": 955.6283
-     },
-     "position_pct": 74.8
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "buy",
-     "n_analysts": 25,
-     "price": 946.02,
-     "target_high": 1275.0,
-     "target_low": 740.0,
-     "target_mean": 1139.89
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 1,
-     "earnings_growth": 1,
-     "fcf_yield": 0,
-     "target_upside": 1,
-     "valuation": 0
-    },
-    "flags": [],
-    "metrics": {
-     "earnings_growth_pct": 10.0,
-     "fcf_yield_pct": 2.4,
-     "forward_pe": 22.9,
-     "rec_mean": 1.6,
-     "target_upside_pct": 20.5
-    },
-    "profile": {
-     "current_ratio": 0.94,
-     "debt_to_equity": 1.09,
-     "div_yield": 0.85,
-     "ev_ebitda": 22.8,
-     "fcf_to_net_income": 0.76,
-     "gross_margin": 37.7,
-     "net_debt_to_ebitda": 2.81,
-     "net_margin": 16.6,
-     "op_margin": 22.2,
-     "p_fcf": 42.1,
-     "payout": 26.1,
-     "peg": 2.09,
-     "rev_growth": 17.9,
-     "roe": 25.0
-    },
-    "rating": "strong",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-11-10",
-      "firm": "Evercore ISI Group",
-      "from_grade": "Outperform",
-      "to_grade": "Outperform"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-14",
-      "firm": "TD Cowen",
-      "from_grade": "Hold",
-      "to_grade": "Hold"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-12",
-      "firm": "Citigroup",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-09",
-      "firm": "JP Morgan",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     },
-     {
-      "action": "init",
-      "date": "2026-09-25",
-      "firm": "Wells Fargo",
-      "from_grade": null,
-      "to_grade": "Equal-Weight"
-     }
-    ],
-    "score": 3,
-    "sector": "Industrials",
-    "summary": "highly profitable (op margin 22%, ROE 25%) \u00b7 moderate leverage (2.8\u00d7 net debt/EBITDA) \u00b7 fair valuation (fwd P/E 23) \u00b7 rev +18% / EPS +10%"
-   },
-   "macd_confirms": true,
-   "market": "us",
-   "rule": "PRICE_SMA200_BULL",
-   "sector": {
-    "factor": 1,
-    "name": "Industrials",
-    "state": "leading",
-    "symbol": "XLI"
-   },
-   "ticker": "PH",
-   "values": {
-    "sma200": 942.03
-   },
-   "verdict": "buy",
-   "verdict_reason": "Bullish signal, MACD confirms, strong fundamentals, sector leading",
-   "volume": {
-    "above_avg": false,
-    "avg20": 627185,
-    "ratio": 0.71,
-    "today": 442200
-   }
-  },
-  {
-   "category": "price_sma200",
-   "close": 34.66,
-   "date": "2026-12-21",
-   "direction": "bearish",
-   "fib": {
-    "daily": {
-     "high": 56.28,
-     "levels": [
-      {
-       "dist_pct": -30.25,
-       "label": "23.6%",
-       "price": 49.6909
-      },
-      {
-       "dist_pct": -24.02,
-       "label": "38.2%",
-       "price": 45.6146
-      },
-      {
-       "dist_pct": -18.1,
-       "label": "50.0%",
-       "price": 42.32
-      },
-      {
-       "dist_pct": -11.19,
-       "label": "61.8%",
-       "price": 39.0254
-      },
-      {
-       "dist_pct": 0.95,
-       "label": "78.6%",
-       "price": 34.3349
-      }
-     ],
-     "low": 28.36,
-     "nearest": {
-      "dist_pct": 0.95,
-      "label": "78.6%",
-      "price": 34.3349
-     },
-     "position_pct": 22.6
-    },
-    "weekly": {
-     "high": 63.99,
-     "levels": [
-      {
-       "dist_pct": -37.64,
-       "label": "23.6%",
-       "price": 55.5813
-      },
-      {
-       "dist_pct": -31.2,
-       "label": "38.2%",
-       "price": 50.3793
-      },
-      {
-       "dist_pct": -24.94,
-       "label": "50.0%",
-       "price": 46.175
-      },
-      {
-       "dist_pct": -17.42,
-       "label": "61.8%",
-       "price": 41.9707
-      },
-      {
-       "dist_pct": -3.68,
-       "label": "78.6%",
-       "price": 35.9848
-      }
-     ],
-     "low": 28.36,
-     "nearest": {
-      "dist_pct": -3.68,
-      "label": "78.6%",
-      "price": 35.9848
-     },
-     "position_pct": 17.7
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "buy",
-     "n_analysts": 28,
-     "price": 34.66,
-     "target_high": 43.0,
-     "target_low": 31.0,
-     "target_mean": 37.39
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 1,
-     "earnings_growth": -1,
-     "fcf_yield": 0,
-     "target_upside": 0,
-     "valuation": 0
-    },
-    "flags": [
-     "high_leverage",
-     "earnings_not_cash_backed"
-    ],
-    "metrics": {
-     "earnings_growth_pct": -12.1,
-     "fcf_yield_pct": 0.7,
-     "forward_pe": 16.9,
-     "rec_mean": 2.2,
-     "target_upside_pct": 7.9
-    },
-    "profile": {
-     "current_ratio": 1.38,
-     "debt_to_equity": 2.53,
-     "div_yield": 2.77,
-     "ev_ebitda": 12.9,
-     "fcf_to_net_income": 0.13,
-     "gross_margin": 36.3,
-     "net_debt_to_ebitda": 3.42,
-     "net_margin": 6.1,
-     "op_margin": 8.7,
-     "p_fcf": 141.8,
-     "payout": 51.1,
-     "peg": 5.48,
-     "rev_growth": 5.1,
-     "roe": 37.3
-    },
-    "rating": "neutral",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-10-23",
-      "firm": "Telsey Advisory Group",
-      "from_grade": "Outperform",
-      "to_grade": "Outperform"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-23",
-      "firm": "Truist Securities",
-      "from_grade": "Hold",
-      "to_grade": "Hold"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-23",
-      "firm": "Piper Sandler",
-      "from_grade": "Neutral",
-      "to_grade": "Neutral"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-23",
-      "firm": "JP Morgan",
-      "from_grade": "Neutral",
-      "to_grade": "Neutral"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-23",
-      "firm": "Wells Fargo",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     }
-    ],
-    "score": 0,
-    "sector": "Consumer Cyclical",
-    "summary": "profitable (op margin 9%, ROE 37%) \u00b7 high leverage (D/E 2.5\u00d7) \u00b7 fair valuation (fwd P/E 17) \u00b7 rev +5% / EPS -12%"
-   },
-   "macd_confirms": true,
-   "market": "us",
-   "rule": "PRICE_SMA200_BEAR",
-   "sector": {
-    "factor": 0,
-    "name": "Consumer Cyclical",
-    "state": "weakening",
-    "symbol": "XLY"
-   },
-   "ticker": "TSCO",
-   "values": {
-    "sma200": 35.27
-   },
-   "verdict": "sell",
-   "verdict_reason": "Bearish signal confirmed by MACD",
-   "volume": {
-    "above_avg": false,
-    "avg20": 9708440,
-    "ratio": 0.86,
-    "today": 8309200
-   }
-  },
-  {
-   "category": "price_sma200",
-   "close": 148.9,
-   "date": "2026-12-21",
-   "direction": "bullish",
-   "fib": {
-    "daily": {
-     "high": 182.56,
-     "levels": [
-      {
-       "dist_pct": -10.11,
-       "label": "23.6%",
-       "price": 165.6459
-      },
-      {
-       "dist_pct": -4.05,
-       "label": "38.2%",
-       "price": 155.1821
-      },
-      {
-       "dist_pct": 1.48,
-       "label": "50.0%",
-       "price": 146.725
-      },
-      {
-       "dist_pct": 7.69,
-       "label": "61.8%",
-       "price": 138.2679
-      },
-      {
-       "dist_pct": 17.96,
-       "label": "78.6%",
-       "price": 126.2274
-      }
-     ],
-     "low": 110.89,
-     "nearest": {
-      "dist_pct": 1.48,
-      "label": "50.0%",
-      "price": 146.725
-     },
-     "position_pct": 53.0
-    },
-    "weekly": {
-     "high": 219.82,
-     "levels": [
-      {
-       "dist_pct": -21.34,
-       "label": "23.6%",
-       "price": 189.3028
-      },
-      {
-       "dist_pct": -12.63,
-       "label": "38.2%",
-       "price": 170.4236
-      },
-      {
-       "dist_pct": -4.04,
-       "label": "50.0%",
-       "price": 155.165
-      },
-      {
-       "dist_pct": 6.43,
-       "label": "61.8%",
-       "price": 139.9064
-      },
-      {
-       "dist_pct": 25.99,
-       "label": "78.6%",
-       "price": 118.1823
-      }
-     ],
-     "low": 90.51,
-     "nearest": {
-      "dist_pct": -4.04,
-      "label": "50.0%",
-      "price": 155.165
-     },
-     "position_pct": 45.2
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "strong_buy",
-     "n_analysts": 23,
-     "price": 148.9,
-     "target_high": 270.0,
-     "target_low": 109.0,
-     "target_mean": 198.92
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 1,
-     "earnings_growth": 1,
-     "fcf_yield": 0,
-     "target_upside": 1,
-     "valuation": 0
-    },
-    "flags": [
-     "high_leverage",
-     "earnings_not_cash_backed"
-    ],
-    "metrics": {
-     "earnings_growth_pct": 84.6,
-     "fcf_yield_pct": 1.8,
-     "forward_pe": 15.1,
-     "rec_mean": 1.4,
-     "target_upside_pct": 33.6
-    },
-    "profile": {
-     "current_ratio": 1.16,
-     "debt_to_equity": 3.37,
-     "div_yield": 0.62,
-     "ev_ebitda": 9.2,
-     "fcf_to_net_income": 0.36,
-     "gross_margin": 41.5,
-     "net_debt_to_ebitda": 2.42,
-     "net_margin": 13.1,
-     "op_margin": 23.0,
-     "p_fcf": 55.9,
-     "payout": 12.4,
-     "peg": 1.68,
-     "rev_growth": 27.7,
-     "roe": 46.3
-    },
-    "rating": "strong",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-11-09",
-      "firm": "Scotiabank",
-      "from_grade": "Sector Outperform",
-      "to_grade": "Sector Outperform"
-     },
-     {
-      "action": "reit",
-      "date": "2026-11-06",
-      "firm": "Bernstein",
-      "from_grade": "Outperform",
-      "to_grade": "Outperform"
-     },
-     {
-      "action": "down",
-      "date": "2026-11-04",
-      "firm": "Keybanc",
-      "from_grade": "Overweight",
-      "to_grade": "Sector Weight"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-28",
-      "firm": "CIBC",
-      "from_grade": "Outperformer",
-      "to_grade": "Outperformer"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-28",
-      "firm": "Scotiabank",
-      "from_grade": "Sector Outperform",
-      "to_grade": "Sector Outperform"
-     }
-    ],
-    "score": 3,
-    "sector": "Utilities",
-    "summary": "highly profitable (op margin 23%, ROE 46%) \u00b7 high leverage (D/E 3.4\u00d7) \u00b7 fair valuation (fwd P/E 15) \u00b7 strong growth (rev +28%, EPS +85%)"
-   },
-   "macd_confirms": true,
-   "market": "us",
-   "rule": "PRICE_SMA200_BULL",
-   "sector": {
-    "factor": 0,
-    "name": "Utilities",
-    "state": "weakening",
-    "symbol": "XLU"
-   },
-   "ticker": "VST",
-   "values": {
-    "sma200": 147.68
-   },
-   "verdict": "buy",
-   "verdict_reason": "Bullish signal, MACD confirms, strong fundamentals",
-   "volume": {
-    "above_avg": true,
-    "avg20": 4894805,
-    "ratio": 1.81,
-    "today": 8877600
-   }
-  },
-  {
-   "category": "price_sma200",
-   "close": 73.68,
-   "date": "2026-12-21",
-   "direction": "bullish",
-   "fib": {
-    "daily": {
-     "high": 80.08,
-     "levels": [
-      {
-       "dist_pct": -1.66,
-       "label": "23.6%",
-       "price": 74.921
-      },
-      {
-       "dist_pct": 2.72,
-       "label": "38.2%",
-       "price": 71.7295
-      },
-      {
-       "dist_pct": 6.55,
-       "label": "50.0%",
-       "price": 69.15
-      },
-      {
-       "dist_pct": 10.68,
-       "label": "61.8%",
-       "price": 66.5705
-      },
-      {
-       "dist_pct": 17.14,
-       "label": "78.6%",
-       "price": 62.898
-      }
-     ],
-     "low": 58.22,
-     "nearest": {
-      "dist_pct": -1.66,
-      "label": "23.6%",
-      "price": 74.921
-     },
-     "position_pct": 70.7
-    },
-    "weekly": {
-     "high": 80.08,
-     "levels": [
-      {
-       "dist_pct": 0.44,
-       "label": "23.6%",
-       "price": 73.354
-      },
-      {
-       "dist_pct": 6.48,
-       "label": "38.2%",
-       "price": 69.193
-      },
-      {
-       "dist_pct": 11.92,
-       "label": "50.0%",
-       "price": 65.83
-      },
-      {
-       "dist_pct": 17.95,
-       "label": "61.8%",
-       "price": 62.467
-      },
-      {
-       "dist_pct": 27.74,
-       "label": "78.6%",
-       "price": 57.679
-      }
-     ],
-     "low": 51.58,
-     "nearest": {
-      "dist_pct": 0.44,
-      "label": "23.6%",
-      "price": 73.354
-     },
-     "position_pct": 77.5
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "strong_buy",
-     "n_analysts": 24,
-     "price": 73.68,
-     "target_high": 104.0,
-     "target_low": 75.0,
-     "target_mean": 87.33
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 1,
-     "earnings_growth": 0,
-     "fcf_yield": -1,
-     "target_upside": 1,
-     "valuation": 0
-    },
-    "flags": [
-     "high_leverage",
-     "earnings_not_cash_backed"
-    ],
-    "metrics": {
-     "earnings_growth_pct": 5.9,
-     "fcf_yield_pct": -3.1,
-     "forward_pe": 29.0,
-     "rec_mean": 1.4,
-     "target_upside_pct": 18.5
-    },
-    "profile": {
-     "current_ratio": 0.75,
-     "debt_to_equity": 1.58,
-     "div_yield": 2.85,
-     "ev_ebitda": 18.5,
-     "fcf_to_net_income": -0.91,
-     "gross_margin": 63.1,
-     "net_debt_to_ebitda": 4.58,
-     "net_margin": 24.7,
-     "op_margin": 36.6,
-     "payout": 81.7,
-     "peg": 1.09,
-     "rev_growth": 12.3,
-     "roe": 18.3
-    },
-    "rating": "neutral",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-10-22",
-      "firm": "CIBC",
-      "from_grade": "Outperformer",
-      "to_grade": "Outperformer"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-14",
-      "firm": "Jefferies",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     }
-    ],
-    "score": 1,
-    "sector": "Energy",
-    "summary": "highly profitable (op margin 37%, ROE 18%) \u00b7 high leverage (4.6\u00d7 net debt/EBITDA) \u00b7 premium valuation (fwd P/E 29) \u00b7 growing (rev +12%, EPS +6%)"
-   },
-   "macd_confirms": true,
-   "market": "us",
-   "rule": "PRICE_SMA200_BULL",
-   "sector": {
-    "factor": 0,
-    "name": "Energy",
-    "state": "weakening",
-    "symbol": "XLE"
-   },
-   "ticker": "WMB",
-   "values": {
-    "sma200": 72.36
-   },
-   "verdict": "buy",
-   "verdict_reason": "Bullish signal confirmed by MACD",
-   "volume": {
-    "above_avg": false,
-    "avg20": 8810240,
-    "ratio": 0.73,
-    "today": 6451500
-   }
-  },
-  {
-   "category": "price_sma200",
-   "close": 162.7,
-   "date": "2026-12-18",
-   "direction": "bullish",
-   "fib": {
-    "daily": {
-     "high": 188.8,
-     "levels": [
-      {
-       "dist_pct": -6.98,
-       "label": "23.6%",
-       "price": 174.9114
-      },
-      {
-       "dist_pct": -2.18,
-       "label": "38.2%",
-       "price": 166.3193
-      },
-      {
-       "dist_pct": 2.09,
-       "label": "50.0%",
-       "price": 159.375
-      },
-      {
-       "dist_pct": 6.74,
-       "label": "61.8%",
-       "price": 152.4307
-      },
-      {
-       "dist_pct": 14.14,
-       "label": "78.6%",
-       "price": 142.5439
-      }
-     ],
-     "low": 129.95,
-     "nearest": {
-      "dist_pct": 2.09,
-      "label": "50.0%",
-      "price": 159.375
-     },
-     "position_pct": 55.6
-    },
-    "weekly": {
-     "high": 263.8,
-     "levels": [
-      {
-       "dist_pct": -29.93,
-       "label": "23.6%",
-       "price": 232.2114
-      },
-      {
-       "dist_pct": -23.5,
-       "label": "38.2%",
-       "price": 212.6693
-      },
-      {
-       "dist_pct": -17.36,
-       "label": "50.0%",
-       "price": 196.875
-      },
-      {
-       "dist_pct": -10.15,
-       "label": "61.8%",
-       "price": 181.0807
-      },
-      {
-       "dist_pct": 2.59,
-       "label": "78.6%",
-       "price": 158.5939
-      }
-     ],
-     "low": 129.95,
-     "nearest": {
-      "dist_pct": 2.59,
-      "label": "78.6%",
-      "price": 158.5939
-     },
-     "position_pct": 24.5
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "buy",
-     "n_analysts": 30,
-     "price": 161.15,
-     "target_high": 245.0,
-     "target_low": 157.0,
-     "target_mean": 196.83
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 1,
-     "earnings_growth": 1,
-     "fcf_yield": 1,
-     "target_upside": 1,
-     "valuation": 1
-    },
-    "flags": [],
-    "metrics": {
-     "earnings_growth_pct": 58.1,
-     "fcf_yield_pct": 6.4,
-     "forward_pe": 13.7,
-     "rec_mean": 1.9,
-     "target_upside_pct": 22.1
-    },
-    "profile": {
-     "current_ratio": 1.42,
-     "debt_to_equity": 0.9,
-     "div_yield": 1.74,
-     "ev_ebitda": 11.0,
-     "fcf_to_net_income": 1.07,
-     "gross_margin": 52.3,
-     "net_debt_to_ebitda": 1.46,
-     "net_margin": 6.1,
-     "op_margin": 9.2,
-     "p_fcf": 15.6,
-     "payout": 30.2,
-     "peg": 4.12,
-     "rev_growth": 9.4,
-     "roe": 26.3
-    },
-    "rating": "strong",
-    "rating_changes": [],
-    "score": 5,
-    "sector": "Consumer Cyclical",
-    "summary": "profitable (op margin 9%, ROE 26%) \u00b7 moderate leverage (1.5\u00d7 net debt/EBITDA) \u00b7 cheap valuation (fwd P/E 14) \u00b7 rev +9% / EPS +58%"
-   },
-   "macd_confirms": false,
-   "market": "de",
-   "rule": "PRICE_SMA200_BULL",
-   "sector": null,
-   "ticker": "ADS.DE",
-   "values": {
-    "sma200": 158.24
-   },
-   "verdict": "hold",
-   "verdict_reason": "MACD momentum does not confirm \u2014 possible false break",
-   "volume": {
-    "above_avg": true,
-    "avg20": 572471,
-    "ratio": 2.64,
-    "today": 1511328
-   }
-  },
-  {
-   "category": "price_sma200",
-   "close": 77.2,
-   "date": "2026-12-18",
-   "direction": "bullish",
    "fib": {
     "daily": {
      "high": 110.15,
      "levels": [
       {
-       "dist_pct": -22.79,
+       "dist_pct": -23.19,
        "label": "23.6%",
        "price": 99.9855
       },
       {
-       "dist_pct": -17.61,
+       "dist_pct": -18.03,
        "label": "38.2%",
        "price": 93.6973
       },
       {
-       "dist_pct": -12.88,
+       "dist_pct": -13.33,
        "label": "50.0%",
        "price": 88.615
       },
       {
-       "dist_pct": -7.58,
+       "dist_pct": -8.06,
        "label": "61.8%",
        "price": 83.5327
       },
       {
-       "dist_pct": 1.18,
+       "dist_pct": 0.66,
        "label": "78.6%",
        "price": 76.297
       }
      ],
      "low": 67.08,
      "nearest": {
-      "dist_pct": 1.18,
+      "dist_pct": 0.66,
       "label": "78.6%",
       "price": 76.297
      },
-     "position_pct": 23.5
+     "position_pct": 22.6
     },
     "weekly": {
      "high": 137.7,
      "levels": [
       {
-       "dist_pct": -36.22,
+       "dist_pct": -36.55,
        "label": "23.6%",
        "price": 121.0337
       },
       {
-       "dist_pct": -30.28,
+       "dist_pct": -30.64,
        "label": "38.2%",
        "price": 110.7232
       },
       {
-       "dist_pct": -24.6,
+       "dist_pct": -24.99,
        "label": "50.0%",
        "price": 102.39
       },
       {
-       "dist_pct": -17.92,
+       "dist_pct": -18.35,
        "label": "61.8%",
        "price": 94.0568
       },
       {
-       "dist_pct": -6.07,
+       "dist_pct": -6.56,
        "label": "78.6%",
        "price": 82.1927
       }
      ],
      "low": 67.08,
      "nearest": {
-      "dist_pct": -6.07,
+      "dist_pct": -6.56,
       "label": "78.6%",
       "price": 82.1927
      },
-     "position_pct": 14.3
+     "position_pct": 13.8
     }
    },
    "fundamentals": {
     "analyst": {
      "consensus": "hold",
      "n_analysts": 21,
-     "price": 76.8,
+     "price": 76.1,
      "target_high": 95.0,
      "target_low": 67.0,
      "target_mean": 80.62
@@ -3405,22 +104,22 @@
     "flags": [],
     "metrics": {
      "earnings_growth_pct": 1.9,
-     "fcf_yield_pct": 3.3,
-     "forward_pe": 19.4,
+     "fcf_yield_pct": 3.5,
+     "forward_pe": 19.2,
      "rec_mean": 3.1,
-     "target_upside_pct": 5.0
+     "target_upside_pct": 5.9
     },
     "profile": {
      "current_ratio": 2.0,
      "debt_to_equity": 0.01,
-     "div_yield": 1.3,
-     "ev_ebitda": 8.9,
+     "div_yield": 1.31,
+     "ev_ebitda": 8.8,
      "fcf_to_net_income": 0.6,
      "gross_margin": 57.1,
      "net_debt_to_ebitda": -1.73,
      "net_margin": 9.8,
      "op_margin": 13.6,
-     "p_fcf": 29.9,
+     "p_fcf": 28.7,
      "payout": 23.3,
      "peg": 2.27,
      "rev_growth": -4.5,
@@ -3432,260 +131,260 @@
     "sector": "Consumer Defensive",
     "summary": "profitable (op margin 14%, ROE 11%) \u00b7 net cash \u00b7 fair valuation (fwd P/E 19) \u00b7 rev -4% / EPS +2%"
    },
-   "macd_confirms": false,
+   "macd_confirms": true,
    "market": "de",
-   "rule": "PRICE_SMA200_BULL",
+   "rule": "PRICE_SMA200_BEAR",
    "sector": null,
    "ticker": "BEI.DE",
    "values": {
-    "sma200": 76.92
+    "sma200": 76.91
    },
-   "verdict": "hold",
-   "verdict_reason": "MACD momentum does not confirm \u2014 possible false break",
+   "verdict": "sell",
+   "verdict_reason": "Bearish signal confirmed by MACD",
    "volume": {
-    "above_avg": true,
-    "avg20": 445310,
-    "ratio": 1.77,
-    "today": 787110
+    "above_avg": false,
+    "avg20": 432792,
+    "ratio": 0.64,
+    "today": 277390
    }
   },
   {
    "category": "price_sma200",
-   "close": 27.95,
-   "date": "2026-12-18",
+   "close": 39.72,
+   "date": "2026-12-21",
    "direction": "bullish",
    "fib": {
     "daily": {
-     "high": 34.36,
+     "high": 45.9,
      "levels": [
       {
-       "dist_pct": -12.12,
+       "dist_pct": -8.11,
        "label": "23.6%",
-       "price": 31.8041
+       "price": 43.2261
       },
       {
-       "dist_pct": -7.52,
+       "dist_pct": -4.45,
        "label": "38.2%",
-       "price": 30.2229
+       "price": 41.5719
       },
       {
-       "dist_pct": -3.44,
+       "dist_pct": -1.28,
        "label": "50.0%",
-       "price": 28.945
+       "price": 40.235
       },
       {
-       "dist_pct": 1.02,
+       "dist_pct": 2.11,
        "label": "61.8%",
-       "price": 27.6671
+       "price": 38.8981
       },
       {
-       "dist_pct": 8.13,
+       "dist_pct": 7.37,
        "label": "78.6%",
-       "price": 25.8476
+       "price": 36.9946
       }
      ],
-     "low": 23.53,
+     "low": 34.57,
      "nearest": {
-      "dist_pct": 1.02,
-      "label": "61.8%",
-      "price": 27.6671
+      "dist_pct": -1.28,
+      "label": "50.0%",
+      "price": 40.235
      },
-     "position_pct": 40.8
+     "position_pct": 45.5
     },
     "weekly": {
-     "high": 35.91,
+     "high": 54.02,
      "levels": [
       {
-       "dist_pct": -15.27,
+       "dist_pct": -19.64,
        "label": "23.6%",
-       "price": 32.9883
+       "price": 49.4298
       },
       {
-       "dist_pct": -10.36,
+       "dist_pct": -14.75,
        "label": "38.2%",
-       "price": 31.1808
+       "price": 46.5901
       },
       {
-       "dist_pct": -5.96,
+       "dist_pct": -10.33,
        "label": "50.0%",
-       "price": 29.72
+       "price": 44.295
       },
       {
-       "dist_pct": -1.09,
+       "dist_pct": -5.43,
        "label": "61.8%",
-       "price": 28.2592
+       "price": 41.9999
       },
       {
-       "dist_pct": 6.76,
+       "dist_pct": 2.55,
        "label": "78.6%",
-       "price": 26.1793
+       "price": 38.7323
       }
      ],
-     "low": 23.53,
+     "low": 34.57,
      "nearest": {
-      "dist_pct": -1.09,
-      "label": "61.8%",
-      "price": 28.2592
+      "dist_pct": 2.55,
+      "label": "78.6%",
+      "price": 38.7323
      },
-     "position_pct": 35.7
+     "position_pct": 26.5
     }
    },
    "fundamentals": {
     "analyst": {
-     "consensus": "buy",
-     "n_analysts": 18,
-     "price": 28.47,
-     "target_high": 44.0,
-     "target_low": 28.1,
-     "target_mean": 34.76
+     "consensus": "hold",
+     "n_analysts": 17,
+     "price": 39.73,
+     "target_high": 62.0,
+     "target_low": 28.0,
+     "target_mean": 38.56
     },
     "coverage": {
      "present": 5,
      "total": 5
     },
     "factors": {
-     "analyst": 1,
-     "earnings_growth": 1,
+     "analyst": 0,
+     "earnings_growth": -1,
      "fcf_yield": 1,
-     "target_upside": 1,
+     "target_upside": 0,
      "valuation": 1
     },
     "flags": [],
     "metrics": {
-     "earnings_growth_pct": 15.5,
-     "fcf_yield_pct": 21.1,
-     "forward_pe": 11.2,
-     "rec_mean": 1.7,
-     "target_upside_pct": 22.1
+     "earnings_growth_pct": -35.4,
+     "fcf_yield_pct": 14.5,
+     "forward_pe": 10.5,
+     "rec_mean": 3.4,
+     "target_upside_pct": -2.9
     },
     "profile": {
      "current_ratio": 0.99,
-     "debt_to_equity": 1.6,
-     "div_yield": 3.51,
-     "ev_ebitda": 6.9,
-     "fcf_to_net_income": 3.2,
-     "gross_margin": 43.9,
-     "net_debt_to_ebitda": 3.13,
-     "net_margin": 7.3,
-     "op_margin": 22.1,
-     "p_fcf": 4.7,
-     "payout": 53.8,
-     "peg": 0.38,
-     "rev_growth": 7.5,
-     "roe": 15.4
+     "debt_to_equity": 0.79,
+     "div_yield": 3.75,
+     "ev_ebitda": 7.8,
+     "fcf_to_net_income": 1.81,
+     "gross_margin": 26.5,
+     "net_debt_to_ebitda": 3.63,
+     "net_margin": 4.2,
+     "op_margin": 10.1,
+     "p_fcf": 6.9,
+     "payout": 50.0,
+     "peg": 0.52,
+     "rev_growth": 1.1,
+     "roe": 7.8
     },
-    "rating": "strong",
+    "rating": "neutral",
     "rating_changes": [],
-    "score": 5,
-    "sector": "Communication Services",
-    "summary": "highly profitable (op margin 22%, ROE 15%) \u00b7 moderate leverage (3.1\u00d7 net debt/EBITDA) \u00b7 cheap valuation (fwd P/E 11) \u00b7 rev +8% / EPS +16%"
+    "score": 1,
+    "sector": "Healthcare",
+    "summary": "profitable (op margin 10%, ROE 8%) \u00b7 moderate leverage (3.6\u00d7 net debt/EBITDA) \u00b7 cheap valuation (fwd P/E 10) \u00b7 rev +1% / EPS -35%"
    },
    "macd_confirms": true,
    "market": "de",
    "rule": "PRICE_SMA200_BULL",
    "sector": null,
-   "ticker": "DTE.DE",
+   "ticker": "FME.DE",
    "values": {
-    "sma200": 27.76
+    "sma200": 39.54
    },
    "verdict": "buy",
-   "verdict_reason": "Bullish signal, MACD confirms, strong fundamentals",
+   "verdict_reason": "Bullish signal confirmed by MACD",
    "volume": {
-    "above_avg": true,
-    "avg20": 6676281,
-    "ratio": 2.3,
-    "today": 15384029
+    "above_avg": false,
+    "avg20": 1214134,
+    "ratio": 0.73,
+    "today": 887055
    }
   },
   {
-   "category": "price_sma200_weekly",
-   "close": 198.26,
-   "date": "2026-12-18",
-   "direction": "bullish",
+   "category": "price_sma200",
+   "close": 77.5,
+   "date": "2026-12-21",
+   "direction": "bearish",
    "fib": {
     "daily": {
-     "high": 202.5,
+     "high": 93.5,
      "levels": [
       {
-       "dist_pct": 3.42,
+       "dist_pct": -8.66,
        "label": "23.6%",
-       "price": 192.4842
+       "price": 84.8506
       },
       {
-       "dist_pct": 6.86,
+       "dist_pct": -2.52,
        "label": "38.2%",
-       "price": 186.2879
+       "price": 79.4997
       },
       {
-       "dist_pct": 9.81,
+       "dist_pct": 3.09,
        "label": "50.0%",
-       "price": 181.28
+       "price": 75.175
       },
       {
-       "dist_pct": 12.93,
+       "dist_pct": 9.39,
        "label": "61.8%",
-       "price": 176.2721
+       "price": 70.8503
       },
       {
-       "dist_pct": 17.69,
+       "dist_pct": 19.8,
        "label": "78.6%",
-       "price": 169.1422
+       "price": 64.6931
       }
      ],
-     "low": 160.06,
+     "low": 56.85,
      "nearest": {
-      "dist_pct": 3.42,
-      "label": "23.6%",
-      "price": 192.4842
+      "dist_pct": -2.52,
+      "label": "38.2%",
+      "price": 79.4997
      },
-     "position_pct": 91.9
+     "position_pct": 56.3
     },
     "weekly": {
-     "high": 234.33,
+     "high": 93.5,
      "levels": [
       {
-       "dist_pct": -8.18,
+       "dist_pct": -5.59,
        "label": "23.6%",
-       "price": 216.8023
+       "price": 82.087
       },
       {
-       "dist_pct": -3.34,
+       "dist_pct": 3.3,
        "label": "38.2%",
-       "price": 205.9589
+       "price": 75.0265
       },
       {
-       "dist_pct": 0.95,
+       "dist_pct": 11.8,
        "label": "50.0%",
-       "price": 197.195
+       "price": 69.32
       },
       {
-       "dist_pct": 5.65,
+       "dist_pct": 21.83,
        "label": "61.8%",
-       "price": 188.4311
+       "price": 63.6135
       },
       {
-       "dist_pct": 13.14,
+       "dist_pct": 39.67,
        "label": "78.6%",
-       "price": 175.9538
+       "price": 55.489
       }
      ],
-     "low": 160.06,
+     "low": 45.14,
      "nearest": {
-      "dist_pct": 0.95,
-      "label": "50.0%",
-      "price": 197.195
+      "dist_pct": 3.3,
+      "label": "38.2%",
+      "price": 75.0265
      },
-     "position_pct": 52.5
+     "position_pct": 66.9
     }
    },
    "fundamentals": {
     "analyst": {
      "consensus": "strong_buy",
-     "n_analysts": 24,
-     "price": 199.07,
-     "target_high": 260.0,
-     "target_low": 188.0,
-     "target_mean": 217.83
+     "n_analysts": 13,
+     "price": 75.8,
+     "target_high": 137.0,
+     "target_low": 93.0,
+     "target_mean": 116.52
     },
     "coverage": {
      "present": 5,
@@ -3693,574 +392,6 @@
     },
     "factors": {
      "analyst": 1,
-     "earnings_growth": -1,
-     "fcf_yield": 0,
-     "target_upside": 0,
-     "valuation": 0
-    },
-    "flags": [
-     "high_leverage"
-    ],
-    "metrics": {
-     "earnings_growth_pct": -9.9,
-     "fcf_yield_pct": 3.3,
-     "forward_pe": 28.5,
-     "rec_mean": 1.5,
-     "target_upside_pct": 9.4
-    },
-    "profile": {
-     "current_ratio": 0.35,
-     "debt_to_equity": 4.64,
-     "div_yield": 3.6,
-     "ev_ebitda": 20.1,
-     "fcf_to_net_income": 0.91,
-     "gross_margin": 73.5,
-     "net_debt_to_ebitda": 6.14,
-     "net_margin": 30.1,
-     "op_margin": 45.5,
-     "p_fcf": 30.6,
-     "payout": 99.6,
-     "peg": 5.27,
-     "rev_growth": 2.5,
-     "roe": 33.0
-    },
-    "rating": "neutral",
-    "rating_changes": [
-     {
-      "action": "reit",
-      "date": "2026-11-05",
-      "firm": "Argus Research",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-30",
-      "firm": "Truist Securities",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-28",
-      "firm": "Citigroup",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-28",
-      "firm": "JP Morgan",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     },
-     {
-      "action": "reit",
-      "date": "2026-10-28",
-      "firm": "RBC Capital",
-      "from_grade": "Outperform",
-      "to_grade": "Outperform"
-     }
-    ],
-    "score": 0,
-    "sector": "Real Estate",
-    "summary": "highly profitable (op margin 46%, ROE 33%) \u00b7 high leverage (6.1\u00d7 net debt/EBITDA) \u00b7 premium valuation (fwd P/E 28) \u00b7 rev +2% / EPS -10%"
-   },
-   "macd_confirms": true,
-   "market": "us",
-   "rule": "PRICE_SMA200W_BULL",
-   "sector": {
-    "factor": 1,
-    "name": "Real Estate",
-    "state": "leading",
-    "symbol": "XLRE"
-   },
-   "ticker": "AMT",
-   "values": {
-    "sma200": 194.04
-   },
-   "verdict": "buy",
-   "verdict_reason": "Bullish signal confirmed by MACD, sector leading",
-   "volume": {
-    "above_avg": true,
-    "avg20": 2810350,
-    "ratio": 1.16,
-    "today": 3269800
-   }
-  },
-  {
-   "category": "price_sma200_weekly",
-   "close": 440.81,
-   "date": "2026-12-18",
-   "direction": "bullish",
-   "fib": {
-    "daily": {
-     "high": 665.07,
-     "levels": [
-      {
-       "dist_pct": -22.68,
-       "label": "23.6%",
-       "price": 576.4803
-      },
-      {
-       "dist_pct": -14.55,
-       "label": "38.2%",
-       "price": 521.6748
-      },
-      {
-       "dist_pct": -6.62,
-       "label": "50.0%",
-       "price": 477.38
-      },
-      {
-       "dist_pct": 2.93,
-       "label": "61.8%",
-       "price": 433.0852
-      },
-      {
-       "dist_pct": 20.47,
-       "label": "78.6%",
-       "price": 370.0213
-      }
-     ],
-     "low": 289.69,
-     "nearest": {
-      "dist_pct": 2.93,
-      "label": "61.8%",
-      "price": 433.0852
-     },
-     "position_pct": 41.6
-    },
-    "weekly": {
-     "high": 885.92,
-     "levels": [
-      {
-       "dist_pct": -40.18,
-       "label": "23.6%",
-       "price": 745.2097
-      },
-      {
-       "dist_pct": -32.27,
-       "label": "38.2%",
-       "price": 658.1601
-      },
-      {
-       "dist_pct": -24.17,
-       "label": "50.0%",
-       "price": 587.805
-      },
-      {
-       "dist_pct": -13.85,
-       "label": "61.8%",
-       "price": 517.4499
-      },
-      {
-       "dist_pct": 6.82,
-       "label": "78.6%",
-       "price": 417.2832
-      }
-     ],
-     "low": 289.69,
-     "nearest": {
-      "dist_pct": 6.82,
-      "label": "78.6%",
-      "price": 417.2832
-     },
-     "position_pct": 26.2
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "buy",
-     "n_analysts": 20,
-     "price": 445.76,
-     "target_high": 700.0,
-     "target_low": 380.0,
-     "target_mean": 521.85
-    },
-    "coverage": {
-     "present": 4,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 1,
-     "fcf_yield": 0,
-     "target_upside": 1,
-     "valuation": -1
-    },
-    "flags": [
-     "high_leverage",
-     "earnings_not_cash_backed"
-    ],
-    "metrics": {
-     "fcf_yield_pct": 0.2,
-     "forward_pe": 47.8,
-     "rec_mean": 1.7,
-     "target_upside_pct": 17.1
-    },
-    "profile": {
-     "current_ratio": 3.0,
-     "debt_to_equity": 0.79,
-     "ev_ebitda": 214.4,
-     "fcf_to_net_income": 0.26,
-     "gross_margin": 57.3,
-     "net_debt_to_ebitda": 7.59,
-     "net_margin": 7.6,
-     "op_margin": 1.5,
-     "p_fcf": 549.2,
-     "payout": 0.0,
-     "peg": 8.21,
-     "rev_growth": 27.9,
-     "roe": 7.6
-    },
-    "rating": "neutral",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-11-09",
-      "firm": "Barclays",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-07",
-      "firm": "JP Morgan",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-06",
-      "firm": "RBC Capital",
-      "from_grade": "Outperform",
-      "to_grade": "Outperform"
-     },
-     {
-      "action": "reit",
-      "date": "2026-11-06",
-      "firm": "Piper Sandler",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-06",
-      "firm": "Needham",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     }
-    ],
-    "score": 1,
-    "sector": "Industrials",
-    "summary": "thin margins (op margin 2%, ROE 8%) \u00b7 high leverage (7.6\u00d7 net debt/EBITDA) \u00b7 expensive valuation (fwd P/E 48) \u00b7 strong growth (rev +28%)"
-   },
-   "macd_confirms": true,
-   "market": "us",
-   "rule": "PRICE_SMA200W_BULL",
-   "sector": {
-    "factor": 1,
-    "name": "Industrials",
-    "state": "leading",
-    "symbol": "XLI"
-   },
-   "ticker": "AXON",
-   "values": {
-    "sma200": 434.15
-   },
-   "verdict": "buy",
-   "verdict_reason": "Bullish signal, MACD confirms, strong fundamentals, sector leading",
-   "volume": {
-    "above_avg": false,
-    "avg20": 1559770,
-    "ratio": 0.91,
-    "today": 1415600
-   }
-  },
-  {
-   "category": "price_sma200_weekly",
-   "close": 2929.2,
-   "date": "2026-12-18",
-   "direction": "bearish",
-   "fib": {
-    "daily": {
-     "high": 3887.03,
-     "levels": [
-      {
-       "dist_pct": -18.86,
-       "label": "23.6%",
-       "price": 3614.1243
-      },
-      {
-       "dist_pct": -14.88,
-       "label": "38.2%",
-       "price": 3445.2928
-      },
-      {
-       "dist_pct": -11.37,
-       "label": "50.0%",
-       "price": 3308.84
-      },
-      {
-       "dist_pct": -7.56,
-       "label": "61.8%",
-       "price": 3172.3871
-      },
-      {
-       "dist_pct": -1.53,
-       "label": "78.6%",
-       "price": 2978.1152
-      }
-     ],
-     "low": 2730.6499,
-     "nearest": {
-      "dist_pct": -1.53,
-      "label": "78.6%",
-      "price": 2978.1152
-     },
-     "position_pct": 17.5
-    },
-    "weekly": {
-     "high": 4388.1099,
-     "levels": [
-      {
-       "dist_pct": -26.63,
-       "label": "23.6%",
-       "price": 3996.9493
-      },
-      {
-       "dist_pct": -21.9,
-       "label": "38.2%",
-       "price": 3754.9602
-      },
-      {
-       "dist_pct": -17.61,
-       "label": "50.0%",
-       "price": 3559.3799
-      },
-      {
-       "dist_pct": -12.82,
-       "label": "61.8%",
-       "price": 3363.7996
-      },
-      {
-       "dist_pct": -4.95,
-       "label": "78.6%",
-       "price": 3085.3463
-      }
-     ],
-     "low": 2730.6499,
-     "nearest": {
-      "dist_pct": -4.95,
-      "label": "78.6%",
-      "price": 3085.3463
-     },
-     "position_pct": 12.2
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "buy",
-     "n_analysts": 25,
-     "price": 2932.51,
-     "target_high": 4450.0,
-     "target_low": 3045.0,
-     "target_mean": 3631.36
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 1,
-     "earnings_growth": 1,
-     "fcf_yield": 0,
-     "target_upside": 1,
-     "valuation": 0
-    },
-    "flags": [
-     "earnings_not_cash_backed"
-    ],
-    "metrics": {
-     "earnings_growth_pct": 20.8,
-     "fcf_yield_pct": 2.6,
-     "forward_pe": 15.5,
-     "rec_mean": 1.5,
-     "target_upside_pct": 23.8
-    },
-    "profile": {
-     "current_ratio": 0.89,
-     "ev_ebitda": 13.5,
-     "fcf_to_net_income": 0.46,
-     "gross_margin": 52.1,
-     "net_debt_to_ebitda": 2.94,
-     "net_margin": 12.9,
-     "op_margin": 18.0,
-     "p_fcf": 38.5,
-     "payout": 0.0,
-     "peg": 2.03,
-     "rev_growth": 7.2
-    },
-    "rating": "strong",
-    "rating_changes": [
-     {
-      "action": "init",
-      "date": "2026-09-29",
-      "firm": "Bernstein",
-      "from_grade": null,
-      "to_grade": "Outperform"
-     },
-     {
-      "action": "main",
-      "date": "2026-09-28",
-      "firm": "JP Morgan",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     },
-     {
-      "action": "main",
-      "date": "2026-09-23",
-      "firm": "Roth Capital",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     },
-     {
-      "action": "main",
-      "date": "2026-09-23",
-      "firm": "Truist Securities",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     },
-     {
-      "action": "main",
-      "date": "2026-09-23",
-      "firm": "TD Cowen",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     }
-    ],
-    "score": 3,
-    "sector": "Consumer Cyclical",
-    "summary": "profitable (op margin 18%) \u00b7 moderate leverage (2.9\u00d7 net debt/EBITDA) \u00b7 fair valuation (fwd P/E 16) \u00b7 rev +7% / EPS +21%"
-   },
-   "macd_confirms": true,
-   "market": "us",
-   "rule": "PRICE_SMA200W_BEAR",
-   "sector": {
-    "factor": 0,
-    "name": "Consumer Cyclical",
-    "state": "weakening",
-    "symbol": "XLY"
-   },
-   "ticker": "AZO",
-   "values": {
-    "sma200": 3153.95
-   },
-   "verdict": "hold",
-   "verdict_reason": "Bearish signal but fundamentals/sector strong \u2014 trim rather than exit",
-   "volume": {
-    "above_avg": false,
-    "avg20": 224075,
-    "ratio": 0.8,
-    "today": 179300
-   }
-  },
-  {
-   "category": "price_sma200_weekly",
-   "close": 54.98,
-   "date": "2026-12-18",
-   "direction": "bearish",
-   "fib": {
-    "daily": {
-     "high": 68.64,
-     "levels": [
-      {
-       "dist_pct": -13.87,
-       "label": "23.6%",
-       "price": 64.7271
-      },
-      {
-       "dist_pct": -10.52,
-       "label": "38.2%",
-       "price": 62.3064
-      },
-      {
-       "dist_pct": -7.62,
-       "label": "50.0%",
-       "price": 60.35
-      },
-      {
-       "dist_pct": -4.53,
-       "label": "61.8%",
-       "price": 58.3936
-      },
-      {
-       "dist_pct": 0.26,
-       "label": "78.6%",
-       "price": 55.6081
-      }
-     ],
-     "low": 52.06,
-     "nearest": {
-      "dist_pct": 0.26,
-      "label": "78.6%",
-      "price": 55.6081
-     },
-     "position_pct": 22.3
-    },
-    "weekly": {
-     "high": 68.64,
-     "levels": [
-      {
-       "dist_pct": -10.77,
-       "label": "23.6%",
-       "price": 62.4757
-      },
-      {
-       "dist_pct": -4.96,
-       "label": "38.2%",
-       "price": 58.6622
-      },
-      {
-       "dist_pct": 0.31,
-       "label": "50.0%",
-       "price": 55.58
-      },
-      {
-       "dist_pct": 6.19,
-       "label": "61.8%",
-       "price": 52.4978
-      },
-      {
-       "dist_pct": 15.88,
-       "label": "78.6%",
-       "price": 48.1097
-      }
-     ],
-     "low": 42.52,
-     "nearest": {
-      "dist_pct": 0.31,
-      "label": "50.0%",
-      "price": 55.58
-     },
-     "position_pct": 50.7
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "hold",
-     "n_analysts": 24,
-     "price": 55.75,
-     "target_high": 80.0,
-     "target_low": 40.0,
-     "target_mean": 64.12
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 0,
      "earnings_growth": -1,
      "fcf_yield": 1,
      "target_upside": 1,
@@ -4268,1934 +399,49 @@
     },
     "flags": [],
     "metrics": {
-     "earnings_growth_pct": -2.8,
-     "fcf_yield_pct": 5.6,
-     "forward_pe": 8.3,
-     "rec_mean": 2.5,
-     "target_upside_pct": 15.0
+     "earnings_growth_pct": -16.4,
+     "fcf_yield_pct": 7.1,
+     "forward_pe": 8.1,
+     "rec_mean": 1.3,
+     "target_upside_pct": 53.7
     },
     "profile": {
-     "current_ratio": 1.59,
-     "debt_to_equity": 1.91,
-     "div_yield": 4.56,
-     "ev_ebitda": 8.0,
-     "fcf_to_net_income": 0.69,
-     "gross_margin": 70.5,
-     "net_debt_to_ebitda": 1.77,
-     "net_margin": 18.5,
-     "op_margin": 32.4,
-     "p_fcf": 17.9,
-     "payout": 55.9,
-     "peg": 2.6,
-     "rev_growth": 6.9,
-     "roe": 44.0
+     "current_ratio": 1.22,
+     "debt_to_equity": 0.45,
+     "div_yield": 1.89,
+     "ev_ebitda": 6.5,
+     "fcf_to_net_income": 0.83,
+     "gross_margin": 37.1,
+     "net_debt_to_ebitda": 0.36,
+     "net_margin": 9.3,
+     "op_margin": 14.8,
+     "p_fcf": 14.0,
+     "payout": 21.9,
+     "peg": 0.15,
+     "rev_growth": 1.0,
+     "roe": 18.3
     },
     "rating": "strong",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-10-30",
-      "firm": "Morgan Stanley",
-      "from_grade": "Underweight",
-      "to_grade": "Underweight"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-26",
-      "firm": "Piper Sandler",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-13",
-      "firm": "Wells Fargo",
-      "from_grade": "Equal-Weight",
-      "to_grade": "Equal-Weight"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-08",
-      "firm": "Cantor Fitzgerald",
-      "from_grade": "Neutral",
-      "to_grade": "Neutral"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-07",
-      "firm": "Morgan Stanley",
-      "from_grade": "Underweight",
-      "to_grade": "Underweight"
-     }
-    ],
-    "score": 2,
-    "sector": "Healthcare",
-    "summary": "highly profitable (op margin 32%, ROE 44%) \u00b7 moderate leverage (1.8\u00d7 net debt/EBITDA) \u00b7 cheap valuation (fwd P/E 8) \u00b7 rev +7% / EPS -3%"
-   },
-   "macd_confirms": true,
-   "market": "us",
-   "rule": "PRICE_SMA200W_BEAR",
-   "sector": {
-    "factor": 0,
-    "name": "Healthcare",
-    "state": "weakening",
-    "symbol": "XLV"
-   },
-   "ticker": "BMY",
-   "values": {
-    "sma200": 55.05
-   },
-   "verdict": "hold",
-   "verdict_reason": "Bearish signal but fundamentals/sector strong \u2014 trim rather than exit",
-   "volume": {
-    "above_avg": false,
-    "avg20": 15967560,
-    "ratio": 0.91,
-    "today": 14480000
-   }
-  },
-  {
-   "category": "price_sma200_weekly",
-   "close": 186.1,
-   "date": "2026-12-18",
-   "direction": "bullish",
-   "fib": {
-    "daily": {
-     "high": 191.35,
-     "levels": [
-      {
-       "dist_pct": 8.76,
-       "label": "23.6%",
-       "price": 169.1117
-      },
-      {
-       "dist_pct": 18.39,
-       "label": "38.2%",
-       "price": 155.3541
-      },
-      {
-       "dist_pct": 27.52,
-       "label": "50.0%",
-       "price": 144.235
-      },
-      {
-       "dist_pct": 38.17,
-       "label": "61.8%",
-       "price": 133.1159
-      },
-      {
-       "dist_pct": 56.82,
-       "label": "78.6%",
-       "price": 117.2852
-      }
-     ],
-     "low": 97.12,
-     "nearest": {
-      "dist_pct": 8.76,
-      "label": "23.6%",
-      "price": 169.1117
-     },
-     "position_pct": 92.1
-    },
-    "weekly": {
-     "high": 222.92,
-     "levels": [
-      {
-       "dist_pct": -4.81,
-       "label": "23.6%",
-       "price": 193.2312
-      },
-      {
-       "dist_pct": 5.18,
-       "label": "38.2%",
-       "price": 174.8644
-      },
-      {
-       "dist_pct": 14.94,
-       "label": "50.0%",
-       "price": 160.02
-      },
-      {
-       "dist_pct": 26.69,
-       "label": "61.8%",
-       "price": 145.1756
-      },
-      {
-       "dist_pct": 48.28,
-       "label": "78.6%",
-       "price": 124.0412
-      }
-     ],
-     "low": 97.12,
-     "nearest": {
-      "dist_pct": -4.81,
-      "label": "23.6%",
-      "price": 193.2312
-     },
-     "position_pct": 69.0
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "buy",
-     "n_analysts": 9,
-     "price": 183.93,
-     "target_high": 205.0,
-     "target_low": 164.0,
-     "target_mean": 187.22
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 1,
-     "earnings_growth": 1,
-     "fcf_yield": 0,
-     "target_upside": 0,
-     "valuation": 1
-    },
-    "flags": [
-     "high_leverage",
-     "value_trap"
-    ],
-    "metrics": {
-     "earnings_growth_pct": 11.3,
-     "fcf_yield_pct": 3.8,
-     "forward_pe": 14.8,
-     "rec_mean": 1.8,
-     "target_upside_pct": 1.8
-    },
-    "profile": {
-     "current_ratio": 1.26,
-     "debt_to_equity": 2.98,
-     "div_yield": 1.48,
-     "ev_ebitda": 13.9,
-     "fcf_to_net_income": 0.79,
-     "gross_margin": 21.0,
-     "net_debt_to_ebitda": 3.01,
-     "net_margin": 4.5,
-     "op_margin": 7.3,
-     "p_fcf": 26.5,
-     "payout": 29.4,
-     "peg": 5.57,
-     "rev_growth": 17.7,
-     "roe": 42.5
-    },
-    "rating": "strong",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-11-06",
-      "firm": "UBS",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-05",
-      "firm": "JP Morgan",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-05",
-      "firm": "Citigroup",
-      "from_grade": "Neutral",
-      "to_grade": "Neutral"
-     }
-    ],
-    "score": 3,
-    "sector": "Technology",
-    "summary": "thin margins (op margin 7%, ROE 42%) \u00b7 high leverage (D/E 3.0\u00d7) \u00b7 cheap valuation (fwd P/E 15) \u00b7 rev +18% / EPS +11%"
-   },
-   "macd_confirms": true,
-   "market": "us",
-   "rule": "PRICE_SMA200W_BULL",
-   "sector": {
-    "factor": 0,
-    "name": "Technology",
-    "state": "improving",
-    "symbol": "XLK"
-   },
-   "ticker": "CDW",
-   "values": {
-    "sma200": 180.19
-   },
-   "verdict": "buy",
-   "verdict_reason": "Bullish signal, MACD confirms, strong fundamentals",
-   "volume": {
-    "above_avg": false,
-    "avg20": 1405495,
-    "ratio": 0.71,
-    "today": 997200
-   }
-  },
-  {
-   "category": "price_sma200_weekly",
-   "close": 85.83,
-   "date": "2026-12-18",
-   "direction": "bearish",
-   "fib": {
-    "daily": {
-     "high": 131.55,
-     "levels": [
-      {
-       "dist_pct": -26.83,
-       "label": "23.6%",
-       "price": 119.0585
-      },
-      {
-       "dist_pct": -21.75,
-       "label": "38.2%",
-       "price": 111.3307
-      },
-      {
-       "dist_pct": -17.1,
-       "label": "50.0%",
-       "price": 105.085
-      },
-      {
-       "dist_pct": -11.86,
-       "label": "61.8%",
-       "price": 98.8393
-      },
-      {
-       "dist_pct": -3.14,
-       "label": "78.6%",
-       "price": 89.947
-      }
-     ],
-     "low": 78.62,
-     "nearest": {
-      "dist_pct": -3.14,
-      "label": "78.6%",
-      "price": 89.947
-     },
-     "position_pct": 16.1
-    },
-    "weekly": {
-     "high": 131.55,
-     "levels": [
-      {
-       "dist_pct": -26.55,
-       "label": "23.6%",
-       "price": 118.6172
-      },
-      {
-       "dist_pct": -21.24,
-       "label": "38.2%",
-       "price": 110.6164
-      },
-      {
-       "dist_pct": -16.35,
-       "label": "50.0%",
-       "price": 104.15
-      },
-      {
-       "dist_pct": -10.81,
-       "label": "61.8%",
-       "price": 97.6836
-      },
-      {
-       "dist_pct": -1.53,
-       "label": "78.6%",
-       "price": 88.4772
-      }
-     ],
-     "low": 76.75,
-     "nearest": {
-      "dist_pct": -1.53,
-      "label": "78.6%",
-      "price": 88.4772
-     },
-     "position_pct": 18.9
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "strong_buy",
-     "n_analysts": 24,
-     "price": 87.12,
-     "target_high": 160.0,
-     "target_low": 95.0,
-     "target_mean": 120.27
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 1,
-     "earnings_growth": -1,
-     "fcf_yield": 0,
-     "target_upside": 1,
-     "valuation": 0
-    },
-    "flags": [],
-    "metrics": {
-     "earnings_growth_pct": -15.8,
-     "fcf_yield_pct": 3.9,
-     "forward_pe": 15.0,
-     "rec_mean": 1.4,
-     "target_upside_pct": 38.1
-    },
-    "profile": {
-     "current_ratio": 1.46,
-     "debt_to_equity": 0.82,
-     "div_yield": 1.79,
-     "ev_ebitda": 9.8,
-     "fcf_to_net_income": 0.64,
-     "gross_margin": 36.2,
-     "net_debt_to_ebitda": 2.12,
-     "net_margin": 9.2,
-     "op_margin": 14.1,
-     "p_fcf": 25.4,
-     "payout": 29.0,
-     "peg": 0.56,
-     "rev_growth": 3.0,
-     "roe": 13.9
-    },
-    "rating": "neutral",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-11-06",
-      "firm": "Wells Fargo",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-04",
-      "firm": "Morgan Stanley",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-03",
-      "firm": "Truist Securities",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-02",
-      "firm": "Stephens & Co.",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-02",
-      "firm": "Citigroup",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     }
-    ],
-    "score": 1,
-    "sector": "Basic Materials",
-    "summary": "profitable (op margin 14%, ROE 14%) \u00b7 moderate leverage (2.1\u00d7 net debt/EBITDA) \u00b7 cheap valuation (fwd P/E 15) \u00b7 rev +3% / EPS -16%"
-   },
-   "macd_confirms": true,
-   "market": "us",
-   "rule": "PRICE_SMA200W_BEAR",
-   "sector": {
-    "factor": 0,
-    "name": "Basic Materials",
-    "state": "weakening",
-    "symbol": "XLB"
-   },
-   "ticker": "CRH",
-   "values": {
-    "sma200": 87.69
-   },
-   "verdict": "sell",
-   "verdict_reason": "Bearish signal confirmed by MACD",
-   "volume": {
-    "above_avg": false,
-    "avg20": 4925315,
-    "ratio": 0.88,
-    "today": 4357700
-   }
-  },
-  {
-   "category": "price_sma200_weekly",
-   "close": 130.6,
-   "date": "2026-12-18",
-   "direction": "bearish",
-   "fib": {
-    "daily": {
-     "high": 170.79,
-     "levels": [
-      {
-       "dist_pct": -20.18,
-       "label": "23.6%",
-       "price": 160.6396
-      },
-      {
-       "dist_pct": -16.93,
-       "label": "38.2%",
-       "price": 154.3602
-      },
-      {
-       "dist_pct": -14.1,
-       "label": "50.0%",
-       "price": 149.285
-      },
-      {
-       "dist_pct": -11.08,
-       "label": "61.8%",
-       "price": 144.2098
-      },
-      {
-       "dist_pct": -6.39,
-       "label": "78.6%",
-       "price": 136.9841
-      }
-     ],
-     "low": 127.78,
-     "nearest": {
-      "dist_pct": -6.39,
-      "label": "78.6%",
-      "price": 136.9841
-     },
-     "position_pct": 1.0
-    },
-    "weekly": {
-     "high": 184.55,
-     "levels": [
-      {
-       "dist_pct": -23.24,
-       "label": "23.6%",
-       "price": 167.06
-      },
-      {
-       "dist_pct": -17.93,
-       "label": "38.2%",
-       "price": 156.24
-      },
-      {
-       "dist_pct": -13.06,
-       "label": "50.0%",
-       "price": 147.495
-      },
-      {
-       "dist_pct": -7.58,
-       "label": "61.8%",
-       "price": 138.75
-      },
-      {
-       "dist_pct": 1.53,
-       "label": "78.6%",
-       "price": 126.2995
-      }
-     ],
-     "low": 110.44,
-     "nearest": {
-      "dist_pct": 1.53,
-      "label": "78.6%",
-      "price": 126.2995
-     },
-     "position_pct": 24.0
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "hold",
-     "n_analysts": 14,
-     "price": 128.23,
-     "target_high": 186.0,
-     "target_low": 114.0,
-     "target_mean": 146.71
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 0,
-     "earnings_growth": -1,
-     "fcf_yield": 1,
-     "target_upside": 0,
-     "valuation": 1
-    },
-    "flags": [],
-    "metrics": {
-     "earnings_growth_pct": -12.5,
-     "fcf_yield_pct": 6.8,
-     "forward_pe": 12.0,
-     "rec_mean": 2.9,
-     "target_upside_pct": 14.4
-    },
-    "profile": {
-     "current_ratio": 6.24,
-     "debt_to_equity": 0.26,
-     "div_yield": 1.56,
-     "ev_ebitda": 9.7,
-     "fcf_to_net_income": 0.81,
-     "gross_margin": 21.2,
-     "net_debt_to_ebitda": 1.03,
-     "net_margin": 8.7,
-     "op_margin": 11.8,
-     "p_fcf": 14.7,
-     "payout": 17.8,
-     "peg": 12.81,
-     "rev_growth": -3.2,
-     "roe": 12.1
-    },
-    "rating": "neutral",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-11-03",
-      "firm": "Morgan Stanley",
-      "from_grade": "Equal-Weight",
-      "to_grade": "Equal-Weight"
-     },
-     {
-      "action": "down",
-      "date": "2026-11-03",
-      "firm": "Raymond James",
-      "from_grade": "Market Perform",
-      "to_grade": "Underperform"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-02",
-      "firm": "Citigroup",
-      "from_grade": "Neutral",
-      "to_grade": "Neutral"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-30",
-      "firm": "RBC Capital",
-      "from_grade": "Underperform",
-      "to_grade": "Underperform"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-30",
-      "firm": "Barclays",
-      "from_grade": "Equal-Weight",
-      "to_grade": "Equal-Weight"
-     }
-    ],
-    "score": 1,
-    "sector": "Consumer Cyclical",
-    "summary": "profitable (op margin 12%, ROE 12%) \u00b7 moderate leverage (1.0\u00d7 net debt/EBITDA) \u00b7 cheap valuation (fwd P/E 12) \u00b7 shrinking (rev -3%, EPS -12%)"
-   },
-   "macd_confirms": true,
-   "market": "us",
-   "rule": "PRICE_SMA200W_BEAR",
-   "sector": {
-    "factor": 0,
-    "name": "Consumer Cyclical",
-    "state": "weakening",
-    "symbol": "XLY"
-   },
-   "ticker": "DHI",
-   "values": {
-    "sma200": 142.15
-   },
-   "verdict": "sell",
-   "verdict_reason": "Bearish signal confirmed by MACD",
-   "volume": {
-    "above_avg": true,
-    "avg20": 2569865,
-    "ratio": 1.18,
-    "today": 3034300
-   }
-  },
-  {
-   "category": "price_sma200_weekly",
-   "close": 29.85,
-   "date": "2026-12-18",
-   "direction": "bullish",
-   "fib": {
-    "daily": {
-     "high": 36.23,
-     "levels": [
-      {
-       "dist_pct": -2.31,
-       "label": "23.6%",
-       "price": 31.8239
-      },
-      {
-       "dist_pct": 6.85,
-       "label": "38.2%",
-       "price": 29.0981
-      },
-      {
-       "dist_pct": 15.6,
-       "label": "50.0%",
-       "price": 26.895
-      },
-      {
-       "dist_pct": 25.91,
-       "label": "61.8%",
-       "price": 24.6919
-      },
-      {
-       "dist_pct": 44.23,
-       "label": "78.6%",
-       "price": 21.5554
-      }
-     ],
-     "low": 17.56,
-     "nearest": {
-      "dist_pct": -2.31,
-      "label": "23.6%",
-      "price": 31.8239
-     },
-     "position_pct": 72.5
-    },
-    "weekly": {
-     "high": 36.23,
-     "levels": [
-      {
-       "dist_pct": -2.31,
-       "label": "23.6%",
-       "price": 31.8239
-      },
-      {
-       "dist_pct": 6.85,
-       "label": "38.2%",
-       "price": 29.0981
-      },
-      {
-       "dist_pct": 15.6,
-       "label": "50.0%",
-       "price": 26.895
-      },
-      {
-       "dist_pct": 25.91,
-       "label": "61.8%",
-       "price": 24.6919
-      },
-      {
-       "dist_pct": 44.23,
-       "label": "78.6%",
-       "price": 21.5554
-      }
-     ],
-     "low": 17.56,
-     "nearest": {
-      "dist_pct": -2.31,
-      "label": "23.6%",
-      "price": 31.8239
-     },
-     "position_pct": 72.5
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "underperform",
-     "n_analysts": 17,
-     "price": 31.09,
-     "target_high": 33.0,
-     "target_low": 20.0,
-     "target_mean": 27.85
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": -1,
-     "earnings_growth": 0,
-     "fcf_yield": 1,
-     "target_upside": -1,
-     "valuation": 1
-    },
-    "flags": [
-     "high_leverage",
-     "value_trap"
-    ],
-    "metrics": {
-     "earnings_growth_pct": 0.5,
-     "fcf_yield_pct": 10.0,
-     "forward_pe": 8.8,
-     "rec_mean": 3.6,
-     "target_upside_pct": -10.4
-    },
-    "profile": {
-     "current_ratio": 0.81,
-     "debt_to_equity": 19.76,
-     "div_yield": 3.99,
-     "ev_ebitda": 7.6,
-     "fcf_to_net_income": 1.14,
-     "gross_margin": 18.7,
-     "net_debt_to_ebitda": 1.37,
-     "net_margin": 4.0,
-     "op_margin": 5.8,
-     "p_fcf": 10.0,
-     "payout": 45.8,
-     "peg": 4.86,
-     "rev_growth": 9.3,
-     "roe": 2679.6
-    },
-    "rating": "neutral",
     "rating_changes": [],
-    "score": 0,
-    "sector": "Technology",
-    "summary": "thin margins (op margin 6%, ROE 2680%) \u00b7 high leverage (D/E 19.8\u00d7) \u00b7 cheap valuation (fwd P/E 9) \u00b7 rev +9% / EPS +0%"
+    "score": 3,
+    "sector": "Consumer Defensive",
+    "summary": "profitable (op margin 15%, ROE 18%) \u00b7 low leverage (0.4\u00d7 net debt/EBITDA) \u00b7 cheap valuation (fwd P/E 8) \u00b7 rev +1% / EPS -16%"
    },
    "macd_confirms": true,
-   "market": "us",
-   "rule": "PRICE_SMA200W_BULL",
-   "sector": {
-    "factor": 0,
-    "name": "Technology",
-    "state": "improving",
-    "symbol": "XLK"
-   },
-   "ticker": "HPQ",
+   "market": "bist",
+   "rule": "PRICE_SMA200_BEAR",
+   "sector": null,
+   "ticker": "CCOLA.IS",
    "values": {
-    "sma200": 28.76
-   },
-   "verdict": "buy",
-   "verdict_reason": "Bullish signal confirmed by MACD",
-   "volume": {
-    "above_avg": false,
-    "avg20": 15225495,
-    "ratio": 0.66,
-    "today": 9973800
-   }
-  },
-  {
-   "category": "price_sma200_weekly",
-   "close": 79.3,
-   "date": "2026-12-18",
-   "direction": "bearish",
-   "fib": {
-    "daily": {
-     "high": 95.27,
-     "levels": [
-      {
-       "dist_pct": -10.12,
-       "label": "23.6%",
-       "price": 87.9847
-      },
-      {
-       "dist_pct": -5.27,
-       "label": "38.2%",
-       "price": 83.4777
-      },
-      {
-       "dist_pct": -0.95,
-       "label": "50.0%",
-       "price": 79.835
-      },
-      {
-       "dist_pct": 3.79,
-       "label": "61.8%",
-       "price": 76.1923
-      },
-      {
-       "dist_pct": 11.37,
-       "label": "78.6%",
-       "price": 71.0062
-      }
-     ],
-     "low": 64.4,
-     "nearest": {
-      "dist_pct": -0.95,
-      "label": "50.0%",
-      "price": 79.835
-     },
-     "position_pct": 47.6
-    },
-    "weekly": {
-     "high": 95.27,
-     "levels": [
-      {
-       "dist_pct": -8.83,
-       "label": "23.6%",
-       "price": 86.7433
-      },
-      {
-       "dist_pct": -2.93,
-       "label": "38.2%",
-       "price": 81.4683
-      },
-      {
-       "dist_pct": 2.43,
-       "label": "50.0%",
-       "price": 77.205
-      },
-      {
-       "dist_pct": 8.42,
-       "label": "61.8%",
-       "price": 72.9417
-      },
-      {
-       "dist_pct": 18.26,
-       "label": "78.6%",
-       "price": 66.8718
-      }
-     ],
-     "low": 59.14,
-     "nearest": {
-      "dist_pct": 2.43,
-      "label": "50.0%",
-      "price": 77.205
-     },
-     "position_pct": 55.2
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "buy",
-     "n_analysts": 17,
-     "price": 79.08,
-     "target_high": 110.0,
-     "target_low": 84.0,
-     "target_mean": 98.41
-    },
-    "coverage": {
-     "present": 4,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 1,
-     "fcf_yield": -1,
-     "target_upside": 1,
-     "valuation": 0
-    },
-    "flags": [],
-    "metrics": {
-     "fcf_yield_pct": -11.1,
-     "forward_pe": 20.5,
-     "rec_mean": 1.9,
-     "target_upside_pct": 24.4
-    },
-    "profile": {
-     "current_ratio": 1.87,
-     "debt_to_equity": 0.51,
-     "div_yield": 2.02,
-     "ev_ebitda": 14.1,
-     "gross_margin": 36.3,
-     "net_debt_to_ebitda": 3.51,
-     "net_margin": 1.7,
-     "op_margin": 8.1,
-     "payout": 62.3,
-     "peg": 18.25,
-     "rev_growth": 3.9,
-     "roe": -7.4
-    },
-    "rating": "neutral",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-11-06",
-      "firm": "Barclays",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-06",
-      "firm": "UBS",
-      "from_grade": "Neutral",
-      "to_grade": "Neutral"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-05",
-      "firm": "JP Morgan",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-05",
-      "firm": "Citigroup",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-22",
-      "firm": "Oppenheimer",
-      "from_grade": "Outperform",
-      "to_grade": "Outperform"
-     }
-    ],
-    "score": 1,
-    "sector": "Basic Materials",
-    "summary": "profitable (op margin 8%, ROE -7%) \u00b7 moderate leverage (3.5\u00d7 net debt/EBITDA) \u00b7 fair valuation (fwd P/E 20) \u00b7 flat (rev +4%)"
-   },
-   "macd_confirms": true,
-   "market": "us",
-   "rule": "PRICE_SMA200W_BEAR",
-   "sector": {
-    "factor": 0,
-    "name": "Basic Materials",
-    "state": "weakening",
-    "symbol": "XLB"
-   },
-   "ticker": "IFF",
-   "values": {
-    "sma200": 80.55
-   },
-   "verdict": "sell",
-   "verdict_reason": "Bearish signal confirmed by MACD",
-   "volume": {
-    "above_avg": false,
-    "avg20": 2109775,
-    "ratio": 0.5,
-    "today": 1046000
-   }
-  },
-  {
-   "category": "price_sma200_weekly",
-   "close": 19.51,
-   "date": "2026-12-18",
-   "direction": "bullish",
-   "fib": {
-    "daily": {
-     "high": 25.13,
-     "levels": [
-      {
-       "dist_pct": -14.17,
-       "label": "23.6%",
-       "price": 22.416
-      },
-      {
-       "dist_pct": -7.22,
-       "label": "38.2%",
-       "price": 20.737
-      },
-      {
-       "dist_pct": -0.72,
-       "label": "50.0%",
-       "price": 19.38
-      },
-      {
-       "dist_pct": 6.75,
-       "label": "61.8%",
-       "price": 18.023
-      },
-      {
-       "dist_pct": 19.57,
-       "label": "78.6%",
-       "price": 16.091
-      }
-     ],
-     "low": 13.63,
-     "nearest": {
-      "dist_pct": -0.72,
-      "label": "50.0%",
-      "price": 19.38
-     },
-     "position_pct": 48.8
-    },
-    "weekly": {
-     "high": 29.29,
-     "levels": [
-      {
-       "dist_pct": -24.83,
-       "label": "23.6%",
-       "price": 25.5942
-      },
-      {
-       "dist_pct": -17.45,
-       "label": "38.2%",
-       "price": 23.3079
-      },
-      {
-       "dist_pct": -10.34,
-       "label": "50.0%",
-       "price": 21.46
-      },
-      {
-       "dist_pct": -1.9,
-       "label": "61.8%",
-       "price": 19.6121
-      },
-      {
-       "dist_pct": 13.3,
-       "label": "78.6%",
-       "price": 16.9812
-      }
-     ],
-     "low": 13.63,
-     "nearest": {
-      "dist_pct": -1.9,
-      "label": "61.8%",
-      "price": 19.6121
-     },
-     "position_pct": 35.8
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "buy",
-     "n_analysts": 24,
-     "price": 19.24,
-     "target_high": 26.0,
-     "target_low": 13.0,
-     "target_mean": 19.62
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 0,
-     "earnings_growth": 1,
-     "fcf_yield": -1,
-     "target_upside": 0,
-     "valuation": 1
-    },
-    "flags": [
-     "high_leverage",
-     "value_trap",
-     "earnings_not_cash_backed"
-    ],
-    "metrics": {
-     "earnings_growth_pct": 24.3,
-     "fcf_yield_pct": -11.8,
-     "forward_pe": 13.6,
-     "rec_mean": 2.3,
-     "target_upside_pct": 2.0
-    },
-    "profile": {
-     "current_ratio": 0.23,
-     "debt_to_equity": 5.09,
-     "ev_ebitda": 9.8,
-     "fcf_to_net_income": -1.26,
-     "gross_margin": 41.4,
-     "net_debt_to_ebitda": 6.29,
-     "net_margin": 8.2,
-     "op_margin": 14.1,
-     "payout": 0.0,
-     "peg": 0.33,
-     "rev_growth": 0.3,
-     "roe": 31.2
-    },
-    "rating": "neutral",
-    "rating_changes": [
-     {
-      "action": "up",
-      "date": "2026-10-31",
-      "firm": "Freedom Broker",
-      "from_grade": "Hold",
-      "to_grade": "Buy"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-30",
-      "firm": "Citigroup",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-30",
-      "firm": "Goldman Sachs",
-      "from_grade": "Neutral",
-      "to_grade": "Neutral"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-30",
-      "firm": "BNP Paribas",
-      "from_grade": "Neutral",
-      "to_grade": "Neutral"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-30",
-      "firm": "Wells Fargo",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     }
-    ],
-    "score": 1,
-    "sector": "Consumer Cyclical",
-    "summary": "profitable (op margin 14%, ROE 31%) \u00b7 high leverage (6.3\u00d7 net debt/EBITDA) \u00b7 cheap valuation (fwd P/E 14) \u00b7 rev +0% / EPS +24%"
-   },
-   "macd_confirms": true,
-   "market": "us",
-   "rule": "PRICE_SMA200W_BULL",
-   "sector": {
-    "factor": 0,
-    "name": "Consumer Cyclical",
-    "state": "weakening",
-    "symbol": "XLY"
-   },
-   "ticker": "NCLH",
-   "values": {
-    "sma200": 19.28
-   },
-   "verdict": "buy",
-   "verdict_reason": "Bullish signal confirmed by MACD",
-   "volume": {
-    "above_avg": false,
-    "avg20": 15541315,
-    "ratio": 0.92,
-    "today": 14296100
-   }
-  },
-  {
-   "category": "price_sma200_weekly",
-   "close": 107.15,
-   "date": "2026-12-18",
-   "direction": "bullish",
-   "fib": {
-    "daily": {
-     "high": 189.96,
-     "levels": [
-      {
-       "dist_pct": -33.46,
-       "label": "23.6%",
-       "price": 163.9268
-      },
-      {
-       "dist_pct": -26.21,
-       "label": "38.2%",
-       "price": 147.8216
-      },
-      {
-       "dist_pct": -19.08,
-       "label": "50.0%",
-       "price": 134.805
-      },
-      {
-       "dist_pct": -10.43,
-       "label": "61.8%",
-       "price": 121.7884
-      },
-      {
-       "dist_pct": 5.64,
-       "label": "78.6%",
-       "price": 103.2563
-      }
-     ],
-     "low": 79.65,
-     "nearest": {
-      "dist_pct": 5.64,
-      "label": "78.6%",
-      "price": 103.2563
-     },
-     "position_pct": 26.7
-    },
-    "weekly": {
-     "high": 189.96,
-     "levels": [
-      {
-       "dist_pct": -33.45,
-       "label": "23.6%",
-       "price": 163.908
-      },
-      {
-       "dist_pct": -26.19,
-       "label": "38.2%",
-       "price": 147.791
-      },
-      {
-       "dist_pct": -19.06,
-       "label": "50.0%",
-       "price": 134.765
-      },
-      {
-       "dist_pct": -10.4,
-       "label": "61.8%",
-       "price": 121.739
-      },
-      {
-       "dist_pct": 5.7,
-       "label": "78.6%",
-       "price": 103.1935
-      }
-     ],
-     "low": 79.57,
-     "nearest": {
-      "dist_pct": 5.7,
-      "label": "78.6%",
-      "price": 103.1935
-     },
-     "position_pct": 26.7
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "strong_buy",
-     "n_analysts": 17,
-     "price": 109.08,
-     "target_high": 221.0,
-     "target_low": 104.0,
-     "target_mean": 153.06
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 1,
-     "earnings_growth": 1,
-     "fcf_yield": 1,
-     "target_upside": 1,
-     "valuation": 1
-    },
-    "flags": [
-     "high_leverage",
-     "value_trap"
-    ],
-    "metrics": {
-     "earnings_growth_pct": 275.4,
-     "fcf_yield_pct": 6.0,
-     "forward_pe": 11.4,
-     "rec_mean": 1.5,
-     "target_upside_pct": 40.3
-    },
-    "profile": {
-     "current_ratio": 0.99,
-     "debt_to_equity": 4.39,
-     "div_yield": 1.74,
-     "ev_ebitda": 11.3,
-     "fcf_to_net_income": 1.16,
-     "gross_margin": 20.2,
-     "net_debt_to_ebitda": 5.6,
-     "net_margin": 3.6,
-     "op_margin": 7.9,
-     "p_fcf": 16.5,
-     "payout": 32.6,
-     "peg": 1.31,
-     "rev_growth": 24.0,
-     "roe": 34.7
-    },
-    "rating": "strong",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-10-28",
-      "firm": "CIBC",
-      "from_grade": "Outperformer",
-      "to_grade": "Outperformer"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-28",
-      "firm": "Scotiabank",
-      "from_grade": "Sector Outperform",
-      "to_grade": "Sector Outperform"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-28",
-      "firm": "Wells Fargo",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-27",
-      "firm": "Barclays",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     },
-     {
-      "action": "init",
-      "date": "2026-10-22",
-      "firm": "HSBC",
-      "from_grade": null,
-      "to_grade": "Buy"
-     }
-    ],
-    "score": 5,
-    "sector": "Utilities",
-    "summary": "thin margins (op margin 8%, ROE 35%) \u00b7 high leverage (5.6\u00d7 net debt/EBITDA) \u00b7 cheap valuation (fwd P/E 11) \u00b7 strong growth (rev +24%, EPS +275%)"
-   },
-   "macd_confirms": true,
-   "market": "us",
-   "rule": "PRICE_SMA200W_BULL",
-   "sector": {
-    "factor": 0,
-    "name": "Utilities",
-    "state": "weakening",
-    "symbol": "XLU"
-   },
-   "ticker": "NRG",
-   "values": {
-    "sma200": 98.05
-   },
-   "verdict": "buy",
-   "verdict_reason": "Bullish signal, MACD confirms, strong fundamentals",
-   "volume": {
-    "above_avg": false,
-    "avg20": 3875710,
-    "ratio": 0.91,
-    "today": 3510500
-   }
-  },
-  {
-   "category": "price_sma200_weekly",
-   "close": 71.8,
-   "date": "2026-12-18",
-   "direction": "bullish",
-   "fib": {
-    "daily": {
-     "high": 134.92,
-     "levels": [
-      {
-       "dist_pct": -38.58,
-       "label": "23.6%",
-       "price": 115.7049
-      },
-      {
-       "dist_pct": -31.54,
-       "label": "38.2%",
-       "price": 103.8176
-      },
-      {
-       "dist_pct": -24.56,
-       "label": "50.0%",
-       "price": 94.21
-      },
-      {
-       "dist_pct": -16.0,
-       "label": "61.8%",
-       "price": 84.6024
-      },
-      {
-       "dist_pct": 0.21,
-       "label": "78.6%",
-       "price": 70.9239
-      }
-     ],
-     "low": 53.5,
-     "nearest": {
-      "dist_pct": 0.21,
-      "label": "78.6%",
-      "price": 70.9239
-     },
-     "position_pct": 21.6
-    },
-    "weekly": {
-     "high": 134.92,
-     "levels": [
-      {
-       "dist_pct": -35.63,
-       "label": "23.6%",
-       "price": 110.4043
-      },
-      {
-       "dist_pct": -25.38,
-       "label": "38.2%",
-       "price": 95.2378
-      },
-      {
-       "dist_pct": -14.35,
-       "label": "50.0%",
-       "price": 82.98
-      },
-      {
-       "dist_pct": 0.49,
-       "label": "61.8%",
-       "price": 70.7222
-      },
-      {
-       "dist_pct": 33.41,
-       "label": "78.6%",
-       "price": 53.2703
-      }
-     ],
-     "low": 31.04,
-     "nearest": {
-      "dist_pct": 0.49,
-      "label": "61.8%",
-      "price": 70.7222
-     },
-     "position_pct": 38.5
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "buy",
-     "n_analysts": 25,
-     "price": 71.07,
-     "target_high": 125.0,
-     "target_low": 70.0,
-     "target_mean": 93.48
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 1,
-     "earnings_growth": 1,
-     "fcf_yield": 1,
-     "target_upside": 1,
-     "valuation": 0
-    },
-    "flags": [],
-    "metrics": {
-     "earnings_growth_pct": 26.1,
-     "fcf_yield_pct": 5.8,
-     "forward_pe": 15.0,
-     "rec_mean": 2.1,
-     "target_upside_pct": 31.5
-    },
-    "profile": {
-     "current_ratio": 3.55,
-     "debt_to_equity": 0.62,
-     "ev_ebitda": 14.4,
-     "fcf_to_net_income": 2.34,
-     "gross_margin": 39.9,
-     "net_debt_to_ebitda": 0.18,
-     "net_margin": 10.8,
-     "op_margin": 20.4,
-     "p_fcf": 17.1,
-     "payout": 0.0,
-     "peg": 18.41,
-     "rev_growth": 11.1,
-     "roe": 8.9
-    },
-    "rating": "strong",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-11-04",
-      "firm": "Citigroup",
-      "from_grade": "Neutral",
-      "to_grade": "Neutral"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-03",
-      "firm": "Truist Securities",
-      "from_grade": "Hold",
-      "to_grade": "Hold"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-03",
-      "firm": "B. Riley Securities",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     },
-     {
-      "action": "reit",
-      "date": "2026-11-03",
-      "firm": "TD Cowen",
-      "from_grade": "Hold",
-      "to_grade": "Hold"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-03",
-      "firm": "Evercore ISI Group",
-      "from_grade": "Outperform",
-      "to_grade": "Outperform"
-     }
-    ],
-    "score": 4,
-    "sector": "Technology",
-    "summary": "highly profitable (op margin 20%, ROE 9%) \u00b7 low leverage (0.2\u00d7 net debt/EBITDA) \u00b7 cheap valuation (fwd P/E 15) \u00b7 rev +11% / EPS +26%"
-   },
-   "macd_confirms": true,
-   "market": "us",
-   "rule": "PRICE_SMA200W_BULL",
-   "sector": {
-    "factor": 0,
-    "name": "Technology",
-    "state": "improving",
-    "symbol": "XLK"
-   },
-   "ticker": "ON",
-   "values": {
-    "sma200": 70.72
-   },
-   "verdict": "buy",
-   "verdict_reason": "Bullish signal, MACD confirms, strong fundamentals",
-   "volume": {
-    "above_avg": false,
-    "avg20": 9902195,
-    "ratio": 0.82,
-    "today": 8092800
-   }
-  },
-  {
-   "category": "price_sma200_weekly",
-   "close": 107.65,
-   "date": "2026-12-18",
-   "direction": "bullish",
-   "fib": {
-    "daily": {
-     "high": 128.78,
-     "levels": [
-      {
-       "dist_pct": -9.26,
-       "label": "23.6%",
-       "price": 120.074
-      },
-      {
-       "dist_pct": -4.99,
-       "label": "38.2%",
-       "price": 114.688
-      },
-      {
-       "dist_pct": -1.25,
-       "label": "50.0%",
-       "price": 110.335
-      },
-      {
-       "dist_pct": 2.81,
-       "label": "61.8%",
-       "price": 105.982
-      },
-      {
-       "dist_pct": 9.2,
-       "label": "78.6%",
-       "price": 99.7845
-      }
-     ],
-     "low": 91.89,
-     "nearest": {
-      "dist_pct": -1.25,
-      "label": "50.0%",
-      "price": 110.335
-     },
-     "position_pct": 46.3
-    },
-    "weekly": {
-     "high": 128.78,
-     "levels": [
-      {
-       "dist_pct": -8.99,
-       "label": "23.6%",
-       "price": 119.7176
-      },
-      {
-       "dist_pct": -4.51,
-       "label": "38.2%",
-       "price": 114.1112
-      },
-      {
-       "dist_pct": -0.57,
-       "label": "50.0%",
-       "price": 109.58
-      },
-      {
-       "dist_pct": 3.72,
-       "label": "61.8%",
-       "price": 105.0488
-      },
-      {
-       "dist_pct": 10.51,
-       "label": "78.6%",
-       "price": 98.5976
-      }
-     ],
-     "low": 90.38,
-     "nearest": {
-      "dist_pct": -0.57,
-      "label": "50.0%",
-      "price": 109.58
-     },
-     "position_pct": 48.4
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "hold",
-     "n_analysts": 16,
-     "price": 108.96,
-     "target_high": 133.0,
-     "target_low": 97.0,
-     "target_mean": 114.69
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 0,
-     "earnings_growth": -1,
-     "fcf_yield": 1,
-     "target_upside": 0,
-     "valuation": 1
-    },
-    "flags": [],
-    "metrics": {
-     "earnings_growth_pct": -1.2,
-     "fcf_yield_pct": 19.1,
-     "forward_pe": 7.9,
-     "rec_mean": 3.5,
-     "target_upside_pct": 5.3
-    },
-    "profile": {
-     "current_ratio": 0.8,
-     "debt_to_equity": 1.76,
-     "div_yield": 5.14,
-     "ev_ebitda": 10.7,
-     "fcf_to_net_income": 1.86,
-     "gross_margin": 29.8,
-     "net_debt_to_ebitda": 3.04,
-     "net_margin": 6.3,
-     "op_margin": 8.5,
-     "p_fcf": 5.2,
-     "payout": 50.5,
-     "peg": 1.22,
-     "rev_growth": -19.2,
-     "roe": 11.9
-    },
-    "rating": "neutral",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-11-12",
-      "firm": "Wells Fargo",
-      "from_grade": "Underweight",
-      "to_grade": "Underweight"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-12",
-      "firm": "Mizuho",
-      "from_grade": "Neutral",
-      "to_grade": "Neutral"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-11",
-      "firm": "UBS",
-      "from_grade": "Neutral",
-      "to_grade": "Neutral"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-05",
-      "firm": "Piper Sandler",
-      "from_grade": "Neutral",
-      "to_grade": "Neutral"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-04",
-      "firm": "Barclays",
-      "from_grade": "Underweight",
-      "to_grade": "Underweight"
-     }
-    ],
-    "score": 1,
-    "sector": "Financial Services",
-    "summary": "profitable (op margin 8%, ROE 12%) \u00b7 moderate leverage (3.0\u00d7 net debt/EBITDA) \u00b7 cheap valuation (fwd P/E 8) \u00b7 shrinking (rev -19%, EPS -1%)"
-   },
-   "macd_confirms": false,
-   "market": "us",
-   "rule": "PRICE_SMA200W_BULL",
-   "sector": {
-    "factor": 0,
-    "name": "Financial Services",
-    "state": "weakening",
-    "symbol": "XLF"
-   },
-   "ticker": "PRU",
-   "values": {
-    "sma200": 106.79
+    "sma200": 79.07
    },
    "verdict": "hold",
-   "verdict_reason": "MACD momentum does not confirm \u2014 possible false break",
+   "verdict_reason": "Bearish signal but fundamentals/sector strong \u2014 trim rather than exit",
    "volume": {
-    "above_avg": false,
-    "avg20": 1978240,
-    "ratio": 0.87,
-    "today": 1727800
-   }
-  },
-  {
-   "category": "price_sma200_weekly",
-   "close": 168.85,
-   "date": "2026-12-18",
-   "direction": "bullish",
-   "fib": {
-    "daily": {
-     "high": 259.92,
-     "levels": [
-      {
-       "dist_pct": -27.36,
-       "label": "23.6%",
-       "price": 227.3685
-      },
-      {
-       "dist_pct": -20.31,
-       "label": "38.2%",
-       "price": 207.2307
-      },
-      {
-       "dist_pct": -13.51,
-       "label": "50.0%",
-       "price": 190.955
-      },
-      {
-       "dist_pct": -5.46,
-       "label": "61.8%",
-       "price": 174.6793
-      },
-      {
-       "dist_pct": 9.0,
-       "label": "78.6%",
-       "price": 151.507
-      }
-     ],
-     "low": 121.99,
-     "nearest": {
-      "dist_pct": -5.46,
-      "label": "61.8%",
-      "price": 174.6793
-     },
-     "position_pct": 31.3
-    },
-    "weekly": {
-     "high": 259.92,
-     "levels": [
-      {
-       "dist_pct": -27.27,
-       "label": "23.6%",
-       "price": 227.0877
-      },
-      {
-       "dist_pct": -20.13,
-       "label": "38.2%",
-       "price": 206.7762
-      },
-      {
-       "dist_pct": -13.24,
-       "label": "50.0%",
-       "price": 190.36
-      },
-      {
-       "dist_pct": -5.06,
-       "label": "61.8%",
-       "price": 173.9438
-      },
-      {
-       "dist_pct": 9.68,
-       "label": "78.6%",
-       "price": 150.5717
-      }
-     ],
-     "low": 120.8,
-     "nearest": {
-      "dist_pct": -5.06,
-      "label": "61.8%",
-      "price": 173.9438
-     },
-     "position_pct": 31.9
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "hold",
-     "n_analysts": 28,
-     "price": 165.15,
-     "target_high": 305.0,
-     "target_low": 100.0,
-     "target_mean": 185.43
-    },
-    "coverage": {
-     "present": 4,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 0,
-     "fcf_yield": 1,
-     "target_upside": 0,
-     "valuation": 1
-    },
-    "flags": [],
-    "metrics": {
-     "fcf_yield_pct": 5.2,
-     "forward_pe": 13.6,
-     "rec_mean": 2.6,
-     "target_upside_pct": 12.3
-    },
-    "profile": {
-     "current_ratio": 1.86,
-     "debt_to_equity": 0.53,
-     "div_yield": 2.23,
-     "ev_ebitda": 17.4,
-     "fcf_to_net_income": 0.67,
-     "gross_margin": 53.1,
-     "net_debt_to_ebitda": 0.78,
-     "net_margin": 31.6,
-     "op_margin": 20.8,
-     "p_fcf": 19.4,
-     "payout": 28.5,
-     "peg": 1.32,
-     "rev_growth": -8.4,
-     "roe": 52.8
-    },
-    "rating": "strong",
-    "rating_changes": [
-     {
-      "action": "down",
-      "date": "2026-11-09",
-      "firm": "Freedom Broker",
-      "from_grade": "Buy",
-      "to_grade": "Hold"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-06",
-      "firm": "UBS",
-      "from_grade": "Neutral",
-      "to_grade": "Neutral"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-05",
-      "firm": "JP Morgan",
-      "from_grade": "Neutral",
-      "to_grade": "Neutral"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-05",
-      "firm": "TD Cowen",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-05",
-      "firm": "Rosenblatt",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     }
-    ],
-    "score": 2,
-    "sector": "Technology",
-    "summary": "highly profitable (op margin 21%, ROE 53%) \u00b7 low leverage (0.8\u00d7 net debt/EBITDA) \u00b7 cheap valuation (fwd P/E 14) \u00b7 shrinking (rev -8%)"
-   },
-   "macd_confirms": true,
-   "market": "us",
-   "rule": "PRICE_SMA200W_BULL",
-   "sector": {
-    "factor": 0,
-    "name": "Technology",
-    "state": "improving",
-    "symbol": "XLK"
-   },
-   "ticker": "QCOM",
-   "values": {
-    "sma200": 155.93
-   },
-   "verdict": "buy",
-   "verdict_reason": "Bullish signal, MACD confirms, strong fundamentals",
-   "volume": {
-    "above_avg": false,
-    "avg20": 11972590,
-    "ratio": 0.75,
-    "today": 9020700
+    "above_avg": true,
+    "avg20": 3617011,
+    "ratio": 1.39,
+    "today": 5041052
    }
   },
   {
@@ -6208,82 +454,82 @@
      "high": 219.65,
      "levels": [
       {
-       "dist_pct": -5.41,
+       "dist_pct": -3.91,
        "label": "23.6%",
        "price": 197.9026
       },
       {
-       "dist_pct": 1.49,
+       "dist_pct": 3.1,
        "label": "38.2%",
        "price": 184.4487
       },
       {
-       "dist_pct": 7.85,
+       "dist_pct": 9.55,
        "label": "50.0%",
        "price": 173.575
       },
       {
-       "dist_pct": 15.06,
+       "dist_pct": 16.88,
        "label": "61.8%",
        "price": 162.7013
       },
       {
-       "dist_pct": 27.16,
+       "dist_pct": 29.17,
        "label": "78.6%",
        "price": 147.2201
       }
      ],
      "low": 127.5,
      "nearest": {
-      "dist_pct": 1.49,
+      "dist_pct": 3.1,
       "label": "38.2%",
       "price": 184.4487
      },
-     "position_pct": 64.8
+     "position_pct": 68.0
     },
     "weekly": {
      "high": 283.5,
      "levels": [
       {
-       "dist_pct": -24.11,
+       "dist_pct": -22.91,
        "label": "23.6%",
        "price": 246.684
       },
       {
-       "dist_pct": -16.39,
+       "dist_pct": -15.07,
        "label": "38.2%",
        "price": 223.908
       },
       {
-       "dist_pct": -8.91,
+       "dist_pct": -7.46,
        "label": "50.0%",
        "price": 205.5
       },
       {
-       "dist_pct": 0.06,
+       "dist_pct": 1.64,
        "label": "61.8%",
        "price": 187.092
       },
       {
-       "dist_pct": 16.36,
+       "dist_pct": 18.2,
        "label": "78.6%",
        "price": 160.884
       }
      ],
      "low": 127.5,
      "nearest": {
-      "dist_pct": 0.06,
+      "dist_pct": 1.64,
       "label": "61.8%",
       "price": 187.092
      },
-     "position_pct": 38.3
+     "position_pct": 40.2
     }
    },
    "fundamentals": {
     "analyst": {
      "consensus": "buy",
      "n_analysts": 27,
-     "price": 190.16,
+     "price": 187.48,
      "target_high": 290.0,
      "target_low": 198.84,
      "target_mean": 243.95
@@ -6303,21 +549,21 @@
     "metrics": {
      "earnings_growth_pct": 13.4,
      "fcf_yield_pct": 4.6,
-     "forward_pe": 22.5,
+     "forward_pe": 22.2,
      "rec_mean": 1.6,
-     "target_upside_pct": 28.3
+     "target_upside_pct": 30.1
     },
     "profile": {
      "current_ratio": 1.16,
      "debt_to_equity": 0.23,
-     "div_yield": 1.31,
-     "ev_ebitda": 17.9,
+     "div_yield": 1.33,
+     "ev_ebitda": 17.6,
      "fcf_to_net_income": 1.25,
      "gross_margin": 73.6,
      "net_debt_to_ebitda": -0.03,
      "net_margin": 20.4,
      "op_margin": 29.1,
-     "p_fcf": 21.9,
+     "p_fcf": 21.6,
      "payout": 36.2,
      "peg": 3.57,
      "rev_growth": 13.2,
@@ -6329,7 +575,7 @@
     "sector": "Technology",
     "summary": "highly profitable (op margin 29%, ROE 18%) \u00b7 net cash \u00b7 fair valuation (fwd P/E 22) \u00b7 growing (rev +13%, EPS +13%)"
    },
-   "macd_confirms": false,
+   "macd_confirms": true,
    "market": "de",
    "rule": "PRICE_SMA200W_BULL",
    "sector": null,
@@ -6337,13 +583,13 @@
    "values": {
     "sma200": 184.18
    },
-   "verdict": "hold",
-   "verdict_reason": "MACD momentum does not confirm \u2014 possible false break",
+   "verdict": "buy",
+   "verdict_reason": "Bullish signal, MACD confirms, strong fundamentals",
    "volume": {
-    "above_avg": true,
-    "avg20": 2433685,
-    "ratio": 2.24,
-    "today": 5457432
+    "above_avg": false,
+    "avg20": 2403180,
+    "ratio": 0.64,
+    "today": 1549480
    }
   },
   {
@@ -6356,82 +602,82 @@
      "high": 30.43,
      "levels": [
       {
-       "dist_pct": -5.72,
+       "dist_pct": -5.94,
        "label": "23.6%",
        "price": 27.6405
       },
       {
-       "dist_pct": 0.56,
+       "dist_pct": 0.33,
        "label": "38.2%",
        "price": 25.9148
       },
       {
-       "dist_pct": 6.28,
+       "dist_pct": 6.04,
        "label": "50.0%",
        "price": 24.52
       },
       {
-       "dist_pct": 12.69,
+       "dist_pct": 12.43,
        "label": "61.8%",
        "price": 23.1252
       },
       {
-       "dist_pct": 23.28,
+       "dist_pct": 22.99,
        "label": "78.6%",
        "price": 21.1395
       }
      ],
      "low": 18.61,
      "nearest": {
-      "dist_pct": 0.56,
+      "dist_pct": 0.33,
       "label": "38.2%",
       "price": 25.9148
      },
-     "position_pct": 63.0
+     "position_pct": 62.5
     },
     "weekly": {
      "high": 40.08,
      "levels": [
       {
-       "dist_pct": -25.57,
+       "dist_pct": -25.74,
        "label": "23.6%",
        "price": 35.0131
       },
       {
-       "dist_pct": -18.25,
+       "dist_pct": -18.44,
        "label": "38.2%",
        "price": 31.8785
       },
       {
-       "dist_pct": -11.19,
+       "dist_pct": -11.4,
        "label": "50.0%",
        "price": 29.345
       },
       {
-       "dist_pct": -2.8,
+       "dist_pct": -3.03,
        "label": "61.8%",
        "price": 26.8115
       },
       {
-       "dist_pct": 12.31,
+       "dist_pct": 12.05,
        "label": "78.6%",
        "price": 23.2046
       }
      ],
      "low": 18.61,
      "nearest": {
-      "dist_pct": -2.8,
+      "dist_pct": -3.03,
       "label": "61.8%",
       "price": 26.8115
      },
-     "position_pct": 34.7
+     "position_pct": 34.4
     }
    },
    "fundamentals": {
     "analyst": {
      "consensus": "buy",
      "n_analysts": 23,
-     "price": 26.0,
+     "price": 26.53,
      "target_high": 53.0,
      "target_low": 25.0,
      "target_mean": 35.7
@@ -6448,21 +694,21 @@
     },
     "flags": [],
     "metrics": {
-     "fcf_yield_pct": 13.1,
-     "forward_pe": 13.1,
+     "fcf_yield_pct": 12.9,
+     "forward_pe": 13.4,
      "rec_mean": 1.8,
-     "target_upside_pct": 37.3
+     "target_upside_pct": 34.5
     },
     "profile": {
      "current_ratio": 0.97,
      "debt_to_equity": 0.52,
-     "ev_ebitda": 9.5,
+     "ev_ebitda": 9.7,
      "fcf_to_net_income": 13.48,
      "gross_margin": 39.7,
      "net_debt_to_ebitda": 0.07,
      "net_margin": 0.5,
      "op_margin": 3.2,
-     "p_fcf": 7.6,
+     "p_fcf": 7.8,
      "payout": 0.0,
      "peg": 19.15,
      "rev_growth": 5.1,
@@ -6485,10 +731,10 @@
    "verdict": "hold",
    "verdict_reason": "Bearish signal but fundamentals/sector strong \u2014 trim rather than exit",
    "volume": {
-    "above_avg": true,
-    "avg20": 1059693,
-    "ratio": 2.64,
-    "today": 2792364
+    "above_avg": false,
+    "avg20": 1055697,
+    "ratio": 0.76,
+    "today": 802817
    }
   },
   {
@@ -6501,85 +747,85 @@
      "high": 31.52,
      "levels": [
       {
-       "dist_pct": -27.69,
+       "dist_pct": -26.79,
        "label": "23.6%",
        "price": 28.7659
       },
       {
-       "dist_pct": -23.14,
+       "dist_pct": -22.18,
        "label": "38.2%",
        "price": 27.0621
       },
       {
-       "dist_pct": -19.02,
+       "dist_pct": -18.01,
        "label": "50.0%",
        "price": 25.685
       },
       {
-       "dist_pct": -14.43,
+       "dist_pct": -13.36,
        "label": "61.8%",
        "price": 24.3079
       },
       {
-       "dist_pct": -6.92,
+       "dist_pct": -5.76,
        "label": "78.6%",
        "price": 22.3474
       }
      ],
      "low": 19.85,
      "nearest": {
-      "dist_pct": -6.92,
+      "dist_pct": -5.76,
       "label": "78.6%",
       "price": 22.3474
      },
-     "position_pct": 8.1
+     "position_pct": 10.4
     },
     "weekly": {
      "high": 31.52,
      "levels": [
       {
-       "dist_pct": -27.48,
+       "dist_pct": -26.58,
        "label": "23.6%",
        "price": 28.6833
       },
       {
-       "dist_pct": -22.76,
+       "dist_pct": -21.79,
        "label": "38.2%",
        "price": 26.9284
       },
       {
-       "dist_pct": -18.46,
+       "dist_pct": -17.44,
        "label": "50.0%",
        "price": 25.51
       },
       {
-       "dist_pct": -13.66,
+       "dist_pct": -12.58,
        "label": "61.8%",
        "price": 24.0916
       },
       {
-       "dist_pct": -5.76,
+       "dist_pct": -4.59,
        "label": "78.6%",
        "price": 22.0723
       }
      ],
      "low": 19.5,
      "nearest": {
-      "dist_pct": -5.76,
+      "dist_pct": -4.59,
       "label": "78.6%",
       "price": 22.0723
      },
-     "position_pct": 10.8
+     "position_pct": 13.0
     }
    },
    "fundamentals": {
     "analyst": {
      "consensus": "strong_buy",
      "n_analysts": 5,
-     "price": 21.06,
+     "price": 20.88,
      "target_high": 49.88,
-     "target_low": 34.2,
-     "target_mean": 43.26
+     "target_low": 32.5,
+     "target_mean": 41.06
     },
     "coverage": {
      "present": 5,
@@ -6598,20 +844,20 @@
     "metrics": {
      "earnings_growth_pct": 11.2,
      "fcf_yield_pct": 1.5,
-     "forward_pe": 0.8,
+     "forward_pe": 0.7,
      "rec_mean": 1.2,
-     "target_upside_pct": 105.4
+     "target_upside_pct": 96.6
     },
     "profile": {
      "current_ratio": 1.39,
      "debt_to_equity": 0.0,
-     "div_yield": 6.55,
+     "div_yield": 6.61,
      "fcf_to_net_income": 0.04,
      "gross_margin": 40.8,
      "net_debt_to_ebitda": -5.77,
      "net_margin": 14.6,
      "op_margin": 16.2,
-     "p_fcf": 67.3,
+     "p_fcf": 66.8,
      "payout": 17.3,
      "peg": 0.03,
      "rev_growth": 20.4,
@@ -6634,10 +880,10 @@
    "verdict": "buy",
    "verdict_reason": "Bullish signal, MACD confirms, strong fundamentals",
    "volume": {
-    "above_avg": true,
-    "avg20": 2820461,
-    "ratio": 1.65,
-    "today": 4657010
+    "above_avg": false,
+    "avg20": 2830960,
+    "ratio": 0.85,
+    "today": 2408067
    }
   },
   {
@@ -6650,84 +896,84 @@
      "high": 25.24,
      "levels": [
       {
-       "dist_pct": -21.77,
+       "dist_pct": -20.27,
        "label": "23.6%",
        "price": 22.6251
       },
       {
-       "dist_pct": -15.74,
+       "dist_pct": -14.13,
        "label": "38.2%",
        "price": 21.0074
       },
       {
-       "dist_pct": -10.15,
+       "dist_pct": -8.43,
        "label": "50.0%",
        "price": 19.7
       },
       {
-       "dist_pct": -3.77,
+       "dist_pct": -1.92,
        "label": "61.8%",
        "price": 18.3926
       },
       {
-       "dist_pct": 7.07,
+       "dist_pct": 9.13,
        "label": "78.6%",
        "price": 16.5311
       }
      ],
      "low": 14.16,
      "nearest": {
-      "dist_pct": -3.77,
+      "dist_pct": -1.92,
       "label": "61.8%",
       "price": 18.3926
      },
-     "position_pct": 31.9
+     "position_pct": 35.0
     },
     "weekly": {
      "high": 25.24,
      "levels": [
       {
-       "dist_pct": -20.68,
+       "dist_pct": -19.16,
        "label": "23.6%",
        "price": 22.316
       },
       {
-       "dist_pct": -13.69,
+       "dist_pct": -12.03,
        "label": "38.2%",
        "price": 20.507
       },
       {
-       "dist_pct": -7.06,
+       "dist_pct": -5.28,
        "label": "50.0%",
        "price": 19.045
       },
       {
-       "dist_pct": 0.67,
+       "dist_pct": 2.6,
        "label": "61.8%",
        "price": 17.583
       },
       {
-       "dist_pct": 14.18,
+       "dist_pct": 16.38,
        "label": "78.6%",
        "price": 15.5015
       }
      ],
      "low": 12.85,
      "nearest": {
-      "dist_pct": 0.67,
+      "dist_pct": 2.6,
       "label": "61.8%",
       "price": 17.583
      },
-     "position_pct": 39.1
+     "position_pct": 41.9
     }
    },
    "fundamentals": {
     "analyst": {
      "n_analysts": 4,
-     "price": 18.04,
-     "target_high": 35.56,
+     "price": 17.96,
+     "target_high": 34.5,
      "target_low": 30.2,
-     "target_mean": 33.02
+     "target_mean": 32.76
     },
     "coverage": {
      "present": 4,
@@ -6745,20 +991,20 @@
     "metrics": {
      "earnings_growth_pct": 1088.7,
      "fcf_yield_pct": 3.8,
-     "forward_pe": 257.7,
-     "target_upside_pct": 83.1
+     "forward_pe": 256.6,
+     "target_upside_pct": 82.4
     },
     "profile": {
      "current_ratio": 1.58,
      "debt_to_equity": 0.39,
-     "div_yield": 1.72,
+     "div_yield": 1.73,
      "ev_ebitda": 1.0,
      "fcf_to_net_income": 0.22,
      "gross_margin": 24.5,
      "net_debt_to_ebitda": -3.39,
      "net_margin": 8.8,
      "op_margin": 11.1,
-     "p_fcf": 26.4,
+     "p_fcf": 26.3,
      "payout": 0.0,
      "peg": 0.09,
      "rev_growth": 6.0,
@@ -6768,7 +1014,7 @@
     "rating_changes": [],
     "score": 1,
     "sector": "Industrials",
-    "summary": "profitable (op margin 11%, ROE 9%) \u00b7 net cash \u00b7 expensive valuation (fwd P/E 258) \u00b7 rev +6% / EPS +1089%"
+    "summary": "profitable (op margin 11%, ROE 9%) \u00b7 net cash \u00b7 expensive valuation (fwd P/E 257) \u00b7 rev +6% / EPS +1089%"
    },
    "macd_confirms": true,
    "market": "bist",
@@ -6782,1142 +1028,537 @@
    "verdict_reason": "Bullish signal confirmed by MACD",
    "volume": {
     "above_avg": true,
-    "avg20": 18059395,
-    "ratio": 1.25,
-    "today": 22560822
-   }
-  },
-  {
-   "category": "sma50_sma200",
-   "close": 368.22,
-   "date": "2026-12-21",
-   "direction": "bearish",
-   "fib": {
-    "daily": {
-     "high": 445.91,
-     "levels": [
-      {
-       "dist_pct": -8.97,
-       "label": "23.6%",
-       "price": 404.5038
-      },
-      {
-       "dist_pct": -2.82,
-       "label": "38.2%",
-       "price": 378.8881
-      },
-      {
-       "dist_pct": 2.8,
-       "label": "50.0%",
-       "price": 358.185
-      },
-      {
-       "dist_pct": 9.11,
-       "label": "61.8%",
-       "price": 337.4819
-      },
-      {
-       "dist_pct": 19.55,
-       "label": "78.6%",
-       "price": 308.0063
-      }
-     ],
-     "low": 270.46,
-     "nearest": {
-      "dist_pct": 2.8,
-      "label": "50.0%",
-      "price": 358.185
-     },
-     "position_pct": 55.7
-    },
-    "weekly": {
-     "high": 445.91,
-     "levels": [
-      {
-       "dist_pct": -2.62,
-       "label": "23.6%",
-       "price": 378.1166
-      },
-      {
-       "dist_pct": 9.53,
-       "label": "38.2%",
-       "price": 336.1767
-      },
-      {
-       "dist_pct": 21.81,
-       "label": "50.0%",
-       "price": 302.28
-      },
-      {
-       "dist_pct": 37.2,
-       "label": "61.8%",
-       "price": 268.3833
-      },
-      {
-       "dist_pct": 67.28,
-       "label": "78.6%",
-       "price": 220.1236
-      }
-     ],
-     "low": 158.65,
-     "nearest": {
-      "dist_pct": -2.62,
-      "label": "23.6%",
-      "price": 378.1166
-     },
-     "position_pct": 73.0
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "strong_buy",
-     "n_analysts": 32,
-     "price": 368.22,
-     "target_high": 575.0,
-     "target_low": 323.0,
-     "target_mean": 441.66
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 1,
-     "earnings_growth": 1,
-     "fcf_yield": 0,
-     "target_upside": 1,
-     "valuation": 0
-    },
-    "flags": [],
-    "metrics": {
-     "earnings_growth_pct": 112.5,
-     "fcf_yield_pct": 2.5,
-     "forward_pe": 18.6,
-     "rec_mean": 1.4,
-     "target_upside_pct": 19.9
-    },
-    "profile": {
-     "current_ratio": 1.84,
-     "debt_to_equity": 0.35,
-     "div_yield": 1.19,
-     "ev_ebitda": 23.4,
-     "fcf_to_net_income": 0.89,
-     "gross_margin": 67.4,
-     "net_debt_to_ebitda": 0.84,
-     "net_margin": 32.9,
-     "op_margin": 38.7,
-     "p_fcf": 40.1,
-     "payout": 42.0,
-     "peg": 1.47,
-     "rev_growth": 42.2,
-     "roe": 14.8
-    },
-    "rating": "strong",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-10-19",
-      "firm": "TD Cowen",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     }
-    ],
-    "score": 3,
-    "sector": "Technology",
-    "summary": "highly profitable (op margin 39%, ROE 15%) \u00b7 low leverage (0.8\u00d7 net debt/EBITDA) \u00b7 fair valuation (fwd P/E 19) \u00b7 strong growth (rev +42%, EPS +112%)"
-   },
-   "macd_confirms": false,
-   "market": "us",
-   "rule": "DEATH_CROSS",
-   "sector": {
-    "factor": 0,
-    "name": "Technology",
-    "state": "improving",
-    "symbol": "XLK"
-   },
-   "ticker": "ADI",
-   "values": {
-    "sma200": 378.7,
-    "sma50": 377.71
-   },
-   "verdict": "hold",
-   "verdict_reason": "MACD momentum does not confirm \u2014 possible false breakdown",
-   "volume": {
-    "above_avg": false,
-    "avg20": 5879535,
-    "ratio": 0.52,
-    "today": 3081000
-   }
-  },
-  {
-   "category": "sma50_sma200",
-   "close": 204.14,
-   "date": "2026-12-21",
-   "direction": "bearish",
-   "fib": {
-    "daily": {
-     "high": 300.68,
-     "levels": [
-      {
-       "dist_pct": -19.26,
-       "label": "23.6%",
-       "price": 252.8499
-      },
-      {
-       "dist_pct": -8.56,
-       "label": "38.2%",
-       "price": 223.2601
-      },
-      {
-       "dist_pct": 2.41,
-       "label": "50.0%",
-       "price": 199.345
-      },
-      {
-       "dist_pct": 16.37,
-       "label": "61.8%",
-       "price": 175.4299
-      },
-      {
-       "dist_pct": 44.39,
-       "label": "78.6%",
-       "price": 141.3814
-      }
-     ],
-     "low": 98.01,
-     "nearest": {
-      "dist_pct": 2.41,
-      "label": "50.0%",
-      "price": 199.345
-     },
-     "position_pct": 52.4
-    },
-    "weekly": {
-     "high": 300.68,
-     "levels": [
-      {
-       "dist_pct": -18.01,
-       "label": "23.6%",
-       "price": 248.9842
-      },
-      {
-       "dist_pct": -5.93,
-       "label": "38.2%",
-       "price": 217.0029
-      },
-      {
-       "dist_pct": 6.79,
-       "label": "50.0%",
-       "price": 191.155
-      },
-      {
-       "dist_pct": 23.49,
-       "label": "61.8%",
-       "price": 165.3071
-      },
-      {
-       "dist_pct": 58.86,
-       "label": "78.6%",
-       "price": 128.5067
-      }
-     ],
-     "low": 81.63,
-     "nearest": {
-      "dist_pct": -5.93,
-      "label": "38.2%",
-      "price": 217.0029
-     },
-     "position_pct": 55.9
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "strong_buy",
-     "n_analysts": 48,
-     "price": 204.14,
-     "target_high": 330.0,
-     "target_low": 168.75,
-     "target_mean": 267.51
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 1,
-     "earnings_growth": 1,
-     "fcf_yield": 0,
-     "target_upside": 1,
-     "valuation": -1
-    },
-    "flags": [],
-    "metrics": {
-     "earnings_growth_pct": 231.6,
-     "fcf_yield_pct": 1.4,
-     "forward_pe": 63.8,
-     "rec_mean": 1.4,
-     "target_upside_pct": 31.0
-    },
-    "profile": {
-     "current_ratio": 3.51,
-     "debt_to_equity": 0.28,
-     "ev_ebitda": 409.8,
-     "fcf_to_net_income": 4.07,
-     "gross_margin": 79.6,
-     "net_debt_to_ebitda": -23.06,
-     "net_margin": 6.1,
-     "op_margin": 2.4,
-     "p_fcf": 69.1,
-     "payout": 0.0,
-     "peg": 6.35,
-     "rev_growth": 35.2,
-     "roe": 6.4
-    },
-    "rating": "strong",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-11-05",
-      "firm": "Citigroup",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-05",
-      "firm": "TD Cowen",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-05",
-      "firm": "Scotiabank",
-      "from_grade": "Sector Outperform",
-      "to_grade": "Sector Outperform"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-05",
-      "firm": "Rosenblatt",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-05",
-      "firm": "DA Davidson",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     }
-    ],
-    "score": 2,
-    "sector": "Technology",
-    "summary": "thin margins (op margin 2%, ROE 6%) \u00b7 net cash \u00b7 expensive valuation (fwd P/E 64) \u00b7 strong growth (rev +35%, EPS +232%)"
-   },
-   "macd_confirms": false,
-   "market": "us",
-   "rule": "DEATH_CROSS",
-   "sector": {
-    "factor": 0,
-    "name": "Technology",
-    "state": "improving",
-    "symbol": "XLK"
-   },
-   "ticker": "DDOG",
-   "values": {
-    "sma200": 208.88,
-    "sma50": 207.11
-   },
-   "verdict": "hold",
-   "verdict_reason": "MACD momentum does not confirm \u2014 possible false breakdown",
-   "volume": {
-    "above_avg": false,
-    "avg20": 6097965,
-    "ratio": 0.51,
-    "today": 3134600
-   }
-  },
-  {
-   "category": "sma50_sma200",
-   "close": 215.68,
-   "date": "2026-12-21",
-   "direction": "bullish",
-   "fib": {
-    "daily": {
-     "high": 293.06,
-     "levels": [
-      {
-       "dist_pct": -18.92,
-       "label": "23.6%",
-       "price": 266.012
-      },
-      {
-       "dist_pct": -13.48,
-       "label": "38.2%",
-       "price": 249.279
-      },
-      {
-       "dist_pct": -8.52,
-       "label": "50.0%",
-       "price": 235.755
-      },
-      {
-       "dist_pct": -2.95,
-       "label": "61.8%",
-       "price": 222.231
-      },
-      {
-       "dist_pct": 6.26,
-       "label": "78.6%",
-       "price": 202.9765
-      }
-     ],
-     "low": 178.45,
-     "nearest": {
-      "dist_pct": -2.95,
-      "label": "61.8%",
-      "price": 222.231
-     },
-     "position_pct": 32.5
-    },
-    "weekly": {
-     "high": 293.06,
-     "levels": [
-      {
-       "dist_pct": -18.92,
-       "label": "23.6%",
-       "price": 266.012
-      },
-      {
-       "dist_pct": -13.48,
-       "label": "38.2%",
-       "price": 249.279
-      },
-      {
-       "dist_pct": -8.52,
-       "label": "50.0%",
-       "price": 235.755
-      },
-      {
-       "dist_pct": -2.95,
-       "label": "61.8%",
-       "price": 222.231
-      },
-      {
-       "dist_pct": 6.26,
-       "label": "78.6%",
-       "price": 202.9765
-      }
-     ],
-     "low": 178.45,
-     "nearest": {
-      "dist_pct": -2.95,
-      "label": "61.8%",
-      "price": 222.231
-     },
-     "position_pct": 32.5
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "buy",
-     "n_analysts": 33,
-     "price": 215.68,
-     "target_high": 290.0,
-     "target_low": 190.0,
-     "target_mean": 249.76
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 1,
-     "earnings_growth": 0,
-     "fcf_yield": 1,
-     "target_upside": 1,
-     "valuation": 0
-    },
-    "flags": [],
-    "metrics": {
-     "earnings_growth_pct": 3.4,
-     "fcf_yield_pct": 5.1,
-     "forward_pe": 17.1,
-     "rec_mean": 1.9,
-     "target_upside_pct": 15.8
-    },
-    "profile": {
-     "current_ratio": 1.12,
-     "div_yield": 2.32,
-     "ev_ebitda": 12.5,
-     "fcf_to_net_income": 0.92,
-     "gross_margin": 32.4,
-     "net_debt_to_ebitda": 3.01,
-     "net_margin": 7.3,
-     "op_margin": 10.9,
-     "p_fcf": 19.7,
-     "payout": 41.1,
-     "peg": 28.6,
-     "rev_growth": 9.3
-    },
-    "rating": "strong",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-11-10",
-      "firm": "Bernstein",
-      "from_grade": "Outperform",
-      "to_grade": "Outperform"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-09",
-      "firm": "JP Morgan",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-26",
-      "firm": "Stifel",
-      "from_grade": "Hold",
-      "to_grade": "Hold"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-20",
-      "firm": "Evercore ISI Group",
-      "from_grade": "In-Line",
-      "to_grade": "In-Line"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-06",
-      "firm": "Evercore ISI Group",
-      "from_grade": "In-Line",
-      "to_grade": "In-Line"
-     }
-    ],
-    "score": 3,
-    "sector": "Consumer Cyclical",
-    "summary": "profitable (op margin 11%) \u00b7 moderate leverage (3.0\u00d7 net debt/EBITDA) \u00b7 fair valuation (fwd P/E 17) \u00b7 rev +9% / EPS +3%"
-   },
-   "macd_confirms": false,
-   "market": "us",
-   "rule": "GOLDEN_CROSS",
-   "sector": {
-    "factor": 0,
-    "name": "Consumer Cyclical",
-    "state": "weakening",
-    "symbol": "XLY"
-   },
-   "ticker": "LOW",
-   "values": {
-    "sma200": 217.97,
-    "sma50": 218.24
-   },
-   "verdict": "hold",
-   "verdict_reason": "MACD momentum does not confirm \u2014 possible false break",
-   "volume": {
-    "above_avg": false,
-    "avg20": 2966605,
-    "ratio": 0.85,
-    "today": 2514700
-   }
-  },
-  {
-   "category": "sma50_sma200",
-   "close": 215.5,
-   "date": "2026-12-21",
-   "direction": "bearish",
-   "fib": {
-    "daily": {
-     "high": 288.74,
-     "levels": [
-      {
-       "dist_pct": -16.75,
-       "label": "23.6%",
-       "price": 258.8671
-      },
-      {
-       "dist_pct": -10.35,
-       "label": "38.2%",
-       "price": 240.3864
-      },
-      {
-       "dist_pct": -4.41,
-       "label": "50.0%",
-       "price": 225.45
-      },
-      {
-       "dist_pct": 2.37,
-       "label": "61.8%",
-       "price": 210.5136
-      },
-      {
-       "dist_pct": 13.87,
-       "label": "78.6%",
-       "price": 189.2481
-      }
-     ],
-     "low": 162.16,
-     "nearest": {
-      "dist_pct": 2.37,
-      "label": "61.8%",
-      "price": 210.5136
-     },
-     "position_pct": 42.1
-    },
-    "weekly": {
-     "high": 288.74,
-     "levels": [
-      {
-       "dist_pct": -12.02,
-       "label": "23.6%",
-       "price": 244.9455
-      },
-      {
-       "dist_pct": -1.08,
-       "label": "38.2%",
-       "price": 217.8523
-      },
-      {
-       "dist_pct": 9.97,
-       "label": "50.0%",
-       "price": 195.955
-      },
-      {
-       "dist_pct": 23.81,
-       "label": "61.8%",
-       "price": 174.0577
-      },
-      {
-       "dist_pct": 50.82,
-       "label": "78.6%",
-       "price": 142.882
-      }
-     ],
-     "low": 103.17,
-     "nearest": {
-      "dist_pct": -1.08,
-      "label": "38.2%",
-      "price": 217.8523
-     },
-     "position_pct": 60.5
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "buy",
-     "n_analysts": 14,
-     "price": 215.5,
-     "target_high": 305.0,
-     "target_low": 205.45,
-     "target_mean": 267.68
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 1,
-     "earnings_growth": 1,
-     "fcf_yield": 0,
-     "target_upside": 1,
-     "valuation": 1
-    },
-    "flags": [
-     "earnings_not_cash_backed"
-    ],
-    "metrics": {
-     "earnings_growth_pct": 92.0,
-     "fcf_yield_pct": 1.4,
-     "forward_pe": 8.7,
-     "rec_mean": 2.0,
-     "target_upside_pct": 24.2
-    },
-    "profile": {
-     "current_ratio": 3.15,
-     "debt_to_equity": 0.45,
-     "div_yield": 0.98,
-     "ev_ebitda": 10.6,
-     "fcf_to_net_income": 0.22,
-     "gross_margin": 15.9,
-     "net_debt_to_ebitda": 1.09,
-     "net_margin": 8.8,
-     "op_margin": 11.5,
-     "p_fcf": 71.3,
-     "payout": 15.4,
-     "peg": 3.61,
-     "rev_growth": 34.8,
-     "roe": 20.8
-    },
-    "rating": "strong",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-11-12",
-      "firm": "Barclays",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-23",
-      "firm": "Barclays",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-23",
-      "firm": "Keybanc",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-21",
-      "firm": "Wells Fargo",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-19",
-      "firm": "Barclays",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     }
-    ],
-    "score": 4,
-    "sector": "Basic Materials",
-    "summary": "profitable (op margin 12%, ROE 21%) \u00b7 moderate leverage (1.1\u00d7 net debt/EBITDA) \u00b7 cheap valuation (fwd P/E 9) \u00b7 strong growth (rev +35%, EPS +92%)"
-   },
-   "macd_confirms": true,
-   "market": "us",
-   "rule": "DEATH_CROSS",
-   "sector": {
-    "factor": 0,
-    "name": "Basic Materials",
-    "state": "weakening",
-    "symbol": "XLB"
-   },
-   "ticker": "STLD",
-   "values": {
-    "sma200": 229.77,
-    "sma50": 229.17
-   },
-   "verdict": "hold",
-   "verdict_reason": "Bearish signal but fundamentals/sector strong \u2014 trim rather than exit",
-   "volume": {
-    "above_avg": false,
-    "avg20": 1156755,
-    "ratio": 0.84,
-    "today": 965900
-   }
-  },
-  {
-   "category": "sma50_sma200",
-   "close": 132.95,
-   "date": "2026-12-21",
-   "direction": "bullish",
-   "fib": {
-    "daily": {
-     "high": 168.6,
-     "levels": [
-      {
-       "dist_pct": -14.18,
-       "label": "23.6%",
-       "price": 154.912
-      },
-      {
-       "dist_pct": -9.21,
-       "label": "38.2%",
-       "price": 146.444
-      },
-      {
-       "dist_pct": -4.76,
-       "label": "50.0%",
-       "price": 139.6
-      },
-      {
-       "dist_pct": 0.15,
-       "label": "61.8%",
-       "price": 132.756
-      },
-      {
-       "dist_pct": 8.08,
-       "label": "78.6%",
-       "price": 123.012
-      }
-     ],
-     "low": 110.6,
-     "nearest": {
-      "dist_pct": 0.15,
-      "label": "61.8%",
-      "price": 132.756
-     },
-     "position_pct": 38.5
-    },
-    "weekly": {
-     "high": 228.89,
-     "levels": [
-      {
-       "dist_pct": -33.85,
-       "label": "23.6%",
-       "price": 200.9736
-      },
-      {
-       "dist_pct": -27.63,
-       "label": "38.2%",
-       "price": 183.7032
-      },
-      {
-       "dist_pct": -21.68,
-       "label": "50.0%",
-       "price": 169.745
-      },
-      {
-       "dist_pct": -14.66,
-       "label": "61.8%",
-       "price": 155.7868
-      },
-      {
-       "dist_pct": -2.18,
-       "label": "78.6%",
-       "price": 135.9141
-      }
-     ],
-     "low": 110.6,
-     "nearest": {
-      "dist_pct": -2.18,
-      "label": "78.6%",
-      "price": 135.9141
-     },
-     "position_pct": 18.9
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "buy",
-     "n_analysts": 23,
-     "price": 132.95,
-     "target_high": 209.0,
-     "target_low": 109.0,
-     "target_mean": 155.65
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 1,
-     "earnings_growth": 1,
-     "fcf_yield": 1,
-     "target_upside": 1,
-     "valuation": 1
-    },
-    "flags": [
-     "earnings_not_cash_backed"
-    ],
-    "metrics": {
-     "earnings_growth_pct": 25.3,
-     "fcf_yield_pct": 5.0,
-     "forward_pe": 11.0,
-     "rec_mean": 2.0,
-     "target_upside_pct": 17.1
-    },
-    "profile": {
-     "current_ratio": 1.0,
-     "debt_to_equity": 1.16,
-     "div_yield": 3.1,
-     "ev_ebitda": 9.6,
-     "fcf_to_net_income": 0.58,
-     "gross_margin": 52.8,
-     "net_debt_to_ebitda": 2.98,
-     "net_margin": 20.9,
-     "op_margin": 32.8,
-     "p_fcf": 20.1,
-     "payout": 36.7,
-     "peg": 0.5,
-     "rev_growth": 6.1,
-     "roe": 24.0
-    },
-    "rating": "strong",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-10-08",
-      "firm": "JP Morgan",
-      "from_grade": "Neutral",
-      "to_grade": "Neutral"
-     },
-     {
-      "action": "up",
-      "date": "2026-10-08",
-      "firm": "Freedom Broker",
-      "from_grade": "Hold",
-      "to_grade": "Buy"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-08",
-      "firm": "UBS",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-08",
-      "firm": "Piper Sandler",
-      "from_grade": "Neutral",
-      "to_grade": "Neutral"
-     },
-     {
-      "action": "main",
-      "date": "2026-10-08",
-      "firm": "Deutsche Bank",
-      "from_grade": "Hold",
-      "to_grade": "Hold"
-     }
-    ],
-    "score": 5,
-    "sector": "Consumer Defensive",
-    "summary": "highly profitable (op margin 33%, ROE 24%) \u00b7 moderate leverage (3.0\u00d7 net debt/EBITDA) \u00b7 cheap valuation (fwd P/E 11) \u00b7 rev +6% / EPS +25%"
-   },
-   "macd_confirms": false,
-   "market": "us",
-   "rule": "GOLDEN_CROSS",
-   "sector": {
-    "factor": 0,
-    "name": "Consumer Defensive",
-    "state": "weakening",
-    "symbol": "XLP"
-   },
-   "ticker": "STZ",
-   "values": {
-    "sma200": 139.02,
-    "sma50": 139.07
-   },
-   "verdict": "hold",
-   "verdict_reason": "MACD momentum does not confirm \u2014 possible false break",
-   "volume": {
-    "above_avg": false,
-    "avg20": 2026840,
-    "ratio": 0.99,
-    "today": 2006200
-   }
-  },
-  {
-   "category": "sma50_sma200",
-   "close": 279.1,
-   "date": "2026-12-21",
-   "direction": "bullish",
-   "fib": {
-    "daily": {
-     "high": 331.09,
-     "levels": [
-      {
-       "dist_pct": -9.64,
-       "label": "23.6%",
-       "price": 308.8918
-      },
-      {
-       "dist_pct": -5.44,
-       "label": "38.2%",
-       "price": 295.1591
-      },
-      {
-       "dist_pct": -1.75,
-       "label": "50.0%",
-       "price": 284.06
-      },
-      {
-       "dist_pct": 2.25,
-       "label": "61.8%",
-       "price": 272.9609
-      },
-      {
-       "dist_pct": 8.53,
-       "label": "78.6%",
-       "price": 257.1588
-      }
-     ],
-     "low": 237.03,
-     "nearest": {
-      "dist_pct": -1.75,
-      "label": "50.0%",
-      "price": 284.06
-     },
-     "position_pct": 44.7
-    },
-    "weekly": {
-     "high": 331.09,
-     "levels": [
-      {
-       "dist_pct": -8.1,
-       "label": "23.6%",
-       "price": 303.7116
-      },
-      {
-       "dist_pct": -2.68,
-       "label": "38.2%",
-       "price": 286.7742
-      },
-      {
-       "dist_pct": 2.2,
-       "label": "50.0%",
-       "price": 273.085
-      },
-      {
-       "dist_pct": 7.6,
-       "label": "61.8%",
-       "price": 259.3958
-      },
-      {
-       "dist_pct": 16.34,
-       "label": "78.6%",
-       "price": 239.9061
-      }
-     ],
-     "low": 215.08,
-     "nearest": {
-      "dist_pct": 2.2,
-      "label": "50.0%",
-      "price": 273.085
-     },
-     "position_pct": 55.2
-    }
-   },
-   "fundamentals": {
-    "analyst": {
-     "consensus": "buy",
-     "n_analysts": 23,
-     "price": 279.1,
-     "target_high": 365.0,
-     "target_low": 240.0,
-     "target_mean": 320.57
-    },
-    "coverage": {
-     "present": 5,
-     "total": 5
-    },
-    "factors": {
-     "analyst": 1,
-     "earnings_growth": -1,
-     "fcf_yield": 0,
-     "target_upside": 0,
-     "valuation": 0
-    },
-    "flags": [],
-    "metrics": {
-     "earnings_growth_pct": -0.7,
-     "fcf_yield_pct": 2.0,
-     "forward_pe": 27.7,
-     "rec_mean": 1.8,
-     "target_upside_pct": 14.9
-    },
-    "profile": {
-     "current_ratio": 1.43,
-     "debt_to_equity": 0.63,
-     "div_yield": 0.75,
-     "ev_ebitda": 17.8,
-     "fcf_to_net_income": 0.64,
-     "gross_margin": 27.5,
-     "net_debt_to_ebitda": 2.27,
-     "net_margin": 13.8,
-     "op_margin": 19.8,
-     "p_fcf": 50.4,
-     "payout": 24.3,
-     "peg": 2.83,
-     "rev_growth": -4.7,
-     "roe": 12.9
-    },
-    "rating": "neutral",
-    "rating_changes": [
-     {
-      "action": "main",
-      "date": "2026-11-09",
-      "firm": "Stifel",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-04",
-      "firm": "Morgan Stanley",
-      "from_grade": "Equal-Weight",
-      "to_grade": "Equal-Weight"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-02",
-      "firm": "Citigroup",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-02",
-      "firm": "Stephens & Co.",
-      "from_grade": "Overweight",
-      "to_grade": "Overweight"
-     },
-     {
-      "action": "main",
-      "date": "2026-11-02",
-      "firm": "B. Riley Securities",
-      "from_grade": "Buy",
-      "to_grade": "Buy"
-     }
-    ],
-    "score": 0,
-    "sector": "Basic Materials",
-    "summary": "profitable (op margin 20%, ROE 13%) \u00b7 moderate leverage (2.3\u00d7 net debt/EBITDA) \u00b7 premium valuation (fwd P/E 28) \u00b7 shrinking (rev -5%, EPS -1%)"
-   },
-   "macd_confirms": false,
-   "market": "us",
-   "rule": "GOLDEN_CROSS",
-   "sector": {
-    "factor": 0,
-    "name": "Basic Materials",
-    "state": "weakening",
-    "symbol": "XLB"
-   },
-   "ticker": "VMC",
-   "values": {
-    "sma200": 276.22,
-    "sma50": 276.63
-   },
-   "verdict": "hold",
-   "verdict_reason": "MACD momentum does not confirm \u2014 possible false break",
-   "volume": {
-    "above_avg": false,
-    "avg20": 1326985,
-    "ratio": 0.66,
-    "today": 870200
+    "avg20": 18964224,
+    "ratio": 1.58,
+    "today": 29889967
    }
   }
  ],
- "bar_date": "2026-12-21",
+ "bar_date": "2026-12-22",
  "bar_dates": {
-  "bist": "2026-12-18",
-  "de": "2026-12-18",
-  "us": "2026-12-21"
+  "bist": "2026-12-21",
+  "de": "2026-12-21",
+  "us": "2026-12-22"
  },
  "failures": [
+  "AMGN",
+  "A",
+  "AAPL",
+  "ABBV",
+  "ABNB",
+  "ABT",
+  "ACGL",
+  "ACN",
+  "ADBE",
+  "ADI",
+  "ADM",
+  "ADP",
+  "ADSK",
+  "AEE",
+  "AEP",
   "AES",
+  "AFL",
+  "AIG",
+  "AIZ",
+  "AJG",
+  "AKAM",
+  "ALAB",
+  "ALB",
+  "ALGN",
+  "ALL",
+  "ALLE",
+  "ALNY",
+  "AMAT",
+  "AMCR",
+  "AMD",
+  "AME",
+  "AMP",
+  "AMT",
+  "AMZN",
+  "ANET",
+  "AON",
+  "AOS",
+  "APA",
+  "APD",
+  "APH",
+  "APO",
+  "APP",
+  "APTV",
+  "ARE",
+  "ARES",
+  "ARM",
+  "ASML",
+  "ATO",
   "AVB",
+  "AVGO",
+  "AVY",
+  "AWK",
+  "AXON",
+  "AXP",
+  "AZO",
+  "BA",
+  "BAC",
+  "BALL",
+  "BAX",
+  "BBY",
+  "BDX",
+  "BEN",
+  "BF-B",
+  "BG",
+  "BIIB",
+  "BKNG",
+  "BKR",
+  "BLDR",
+  "BLK",
+  "BMY",
+  "BNY",
+  "BR",
+  "BRK-B",
+  "BRO",
+  "BSX",
+  "BX",
+  "BXP",
+  "C",
+  "CAG",
+  "CAH",
+  "CARR",
+  "CASY",
+  "CAT",
+  "CB",
+  "CBOE",
+  "CBRE",
+  "CCEP",
+  "CCI",
+  "CCL",
+  "CDNS",
+  "CDW",
+  "CEG",
+  "CF",
+  "CFG",
+  "CHD",
+  "CHRW",
+  "CHTR",
+  "CI",
+  "CIEN",
+  "CINF",
+  "CL",
+  "CLX",
+  "CMCSA",
+  "CME",
+  "CMG",
+  "CMI",
+  "CMS",
+  "CNC",
+  "CNP",
+  "COF",
+  "COHR",
+  "COIN",
+  "COO",
+  "COP",
+  "COR",
+  "COST",
+  "CPAY",
+  "CPRT",
+  "CPT",
+  "CRH",
+  "CRL",
+  "CRM",
+  "CRWD",
+  "CRWV",
+  "CSCO",
+  "CSGP",
+  "CSX",
+  "CTAS",
+  "CTSH",
+  "CTVA",
+  "CVNA",
+  "CVS",
+  "CVX",
+  "D",
+  "DAL",
+  "DASH",
+  "DD",
+  "DDOG",
+  "DE",
+  "DECK",
+  "DELL",
+  "DG",
+  "DGX",
+  "DHI",
+  "DHR",
+  "DIS",
+  "DLR",
+  "DLTR",
+  "DOC",
+  "DOV",
+  "DOW",
+  "DPZ",
+  "DRI",
+  "DTE",
+  "DUK",
+  "DVA",
+  "DVN",
+  "DXCM",
   "EA",
+  "EBAY",
+  "ECHO",
+  "ECL",
+  "ED",
+  "EFX",
+  "EG",
+  "EIX",
+  "EL",
+  "ELV",
+  "EME",
+  "EMR",
+  "EOG",
+  "EQIX",
   "EQR",
+  "EQT",
+  "ERIE",
+  "ES",
+  "ESS",
+  "ETN",
+  "ETR",
+  "EVRG",
+  "EW",
+  "EXC",
+  "EXE",
+  "EXPD",
+  "EXPE",
+  "EXR",
+  "F",
+  "FANG",
+  "FAST",
+  "FCX",
+  "FDS",
+  "FDX",
+  "FDXF",
+  "FE",
+  "FER",
+  "FFIV",
+  "FICO",
+  "FIS",
+  "FISV",
+  "FITB",
+  "FIX",
+  "FLEX",
+  "FOX",
+  "FOXA",
+  "FRT",
+  "FSLR",
+  "FTNT",
+  "FTV",
+  "GD",
+  "GDDY",
+  "GE",
+  "GEHC",
+  "GEN",
+  "GEV",
+  "GILD",
+  "GIS",
+  "GL",
+  "GLW",
+  "GM",
+  "GNRC",
+  "GOOG",
+  "GOOGL",
+  "GPC",
+  "GPN",
+  "GRMN",
+  "GS",
+  "GWW",
+  "HAL",
+  "HAS",
+  "HBAN",
+  "HCA",
+  "HD",
+  "HIG",
+  "HII",
+  "HLT",
+  "HON",
+  "HOOD",
+  "HPE",
+  "HPQ",
+  "HRL",
+  "HSIC",
+  "HST",
+  "HSY",
+  "HUM",
+  "HWM",
+  "IBKR",
+  "IBM",
+  "ICE",
+  "IDXX",
+  "IEX",
+  "IFF",
+  "INCY",
+  "INTC",
+  "INTU",
+  "INVH",
+  "IP",
+  "IQV",
+  "IR",
+  "IRM",
+  "ISRG",
+  "IT",
+  "ITW",
+  "IVZ",
+  "J",
+  "JBHT",
+  "JBL",
+  "JCI",
+  "JKHY",
+  "JNJ",
+  "JPM",
+  "KDP",
+  "KEY",
+  "KEYS",
+  "KHC",
+  "KIM",
+  "KKR",
+  "KLAC",
+  "KMB",
+  "KMI",
+  "KO",
+  "KR",
   "KVUE",
+  "L",
+  "LDOS",
+  "LEN",
+  "LH",
+  "LHX",
+  "LII",
+  "LIN",
+  "LITE",
+  "LLY",
+  "LMT",
+  "LNT",
+  "LOW",
+  "LRCX",
+  "LULU",
+  "LUV",
+  "LVS",
+  "LYB",
+  "LYV",
+  "MA",
+  "MAA",
+  "MAR",
+  "MAS",
+  "MCD",
+  "MCHP",
+  "MCK",
+  "MCO",
+  "MDLZ",
+  "MDT",
+  "MELI",
+  "MET",
+  "META",
+  "MGM",
+  "MKC",
+  "MLM",
+  "MMM",
+  "MNST",
+  "MO",
+  "MOS",
+  "MPC",
+  "MPWR",
+  "MRK",
+  "MRNA",
+  "MRSH",
+  "MRVL",
+  "MS",
+  "MSCI",
+  "MSFT",
+  "MSI",
+  "MSTR",
+  "MTB",
+  "MTD",
+  "MU",
+  "NBIS",
+  "NCLH",
+  "NDAQ",
+  "NDSN",
+  "NEE",
+  "NEM",
+  "NFLX",
+  "NI",
+  "NKE",
+  "NOC",
+  "NOW",
+  "NRG",
+  "NSC",
+  "NTAP",
+  "NTRS",
+  "NUE",
+  "NVDA",
+  "NVR",
+  "NWS",
+  "NWSA",
+  "NXPI",
+  "O",
+  "ODFL",
+  "OKE",
+  "OMC",
+  "ON",
+  "ORCL",
+  "ORLY",
+  "OTIS",
+  "OXY",
+  "PANW",
+  "PAYX",
+  "PCAR",
+  "PCG",
+  "PDD",
+  "PEG",
+  "PEP",
+  "PFE",
+  "PFG",
+  "PG",
+  "PGR",
+  "PH",
+  "PHM",
+  "PKG",
+  "PLD",
+  "PLTR",
+  "PM",
+  "PNC",
+  "PNR",
+  "PNW",
+  "PODD",
+  "PPG",
+  "PPL",
+  "PRU",
+  "PSA",
   "PSKY",
+  "PSX",
+  "PTC",
+  "PWR",
+  "PYPL",
+  "Q",
+  "QCOM",
+  "RCL",
+  "REG",
+  "REGN",
+  "RF",
+  "RJF",
+  "RKLB",
+  "RL",
+  "RMD",
+  "ROK",
+  "ROL",
+  "ROP",
+  "ROST",
+  "RSG",
+  "RTX",
+  "RVTY",
+  "SBAC",
+  "SBUX",
+  "SCHW",
+  "SHOP",
+  "SHW",
+  "SJM",
+  "SLB",
+  "SMCI",
+  "SNA",
+  "SNDK",
+  "SNPS",
+  "SO",
+  "SOLV",
+  "SPG",
+  "SPGI",
+  "SRE",
+  "STE",
+  "STLD",
+  "STT",
+  "STX",
+  "STZ",
+  "SW",
+  "SWK",
+  "SWKS",
+  "SYF",
+  "SYK",
+  "SYY",
+  "T",
+  "TAP",
+  "TDG",
+  "TDY",
   "TECH",
-  "WBD"
+  "TEL",
+  "TER",
+  "TFC",
+  "TGT",
+  "TJX",
+  "TKO",
+  "TMO",
+  "TMUS",
+  "TPL",
+  "TPR",
+  "TRGP",
+  "TRI",
+  "TRMB",
+  "TROW",
+  "TRV",
+  "TSCO",
+  "TSLA",
+  "TSN",
+  "TT",
+  "TTD",
+  "TTWO",
+  "TXN",
+  "TXT",
+  "TYL",
+  "UAL",
+  "UBER",
+  "UDR",
+  "UHS",
+  "ULTA",
+  "UNH",
+  "UNP",
+  "UPS",
+  "URI",
+  "USB",
+  "V",
+  "VEEV",
+  "VICI",
+  "VLO",
+  "VLTO",
+  "VMC",
+  "VRSK",
+  "VRSN",
+  "VRT",
+  "VRTX",
+  "VST",
+  "VTR",
+  "VTRS",
+  "VZ",
+  "WAB",
+  "WAT",
+  "WBD",
+  "WDAY",
+  "WDC",
+  "WEC",
+  "WELL",
+  "WFC",
+  "WM",
+  "WMB",
+  "WMT",
+  "WRB",
+  "WSM",
+  "WST",
+  "WTW",
+  "WY",
+  "WYNN",
+  "XEL",
+  "XOM",
+  "XYL",
+  "XYZ",
+  "YUM",
+  "ZBH",
+  "ZBRA",
+  "ZTS"
  ],
- "generated_at": "2026-12-22T03:26:59Z",
+ "generated_at": "2026-12-23T02:42:28Z",
  "insufficient_history": [
   "AES",
   "AVB",
@@ -7929,7 +1570,7 @@
   "TECH",
   "WBD"
  ],
- "scanned": 616,
+ "scanned": 108,
  "schema_version": 1,
  "universe_count": 624
 }
