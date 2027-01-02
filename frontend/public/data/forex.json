@@ -1,5 +1,5 @@
 {
- "bar_date": "2027-01-01",
+ "bar_date": "2027-01-02",
  "currencies": [
   {
    "bank": "Federal Reserve",
@@ -138,8 +138,8 @@
    "suggestion": "Neutral carry, negative trend",
    "vs_usd": {
     "above_sma200": false,
-    "chg_1m_pct": -2.19,
-    "price": 0.64779,
+    "chg_1m_pct": -2.2,
+    "price": 0.64775,
     "sma200": 0.69711
    }
   },
@@ -186,7 +186,7 @@
    }
   }
  ],
- "generated_at": "2027-01-01T03:01:02Z",
+ "generated_at": "2027-01-02T02:49:20Z",
  "outlook_as_of": "2026-07-06",
  "pair_alerts": [],
  "pairs": [
@@ -249,12 +249,12 @@
    "above_sma200": false,
    "alignment": "trend_only",
    "carry_pct": -0.4,
-   "chg_1m_pct": -2.19,
+   "chg_1m_pct": -2.2,
    "comment": "Flat rate balance \u2014 trend is the whole story (down)",
-   "price": 0.64779,
+   "price": 0.64775,
    "sma200": 0.69711,
    "symbol": "AUDUSD",
-   "vs_sma200_pct": -7.07
+   "vs_sma200_pct": -7.08
   },
   {
    "above_sma200": false,
@@ -271,34 +271,34 @@
    "above_sma200": false,
    "alignment": "aligned_bear",
    "carry_pct": -1.75,
-   "chg_1m_pct": -0.33,
+   "chg_1m_pct": -0.01,
    "comment": "Negative carry and downtrend agree \u2014 cleanest bearish setup",
-   "price": 0.83151,
-   "sma200": 0.85362,
+   "price": 0.83435,
+   "sma200": 0.85378,
    "symbol": "EURGBP",
-   "vs_sma200_pct": -2.59
+   "vs_sma200_pct": -2.28
   },
   {
    "above_sma200": false,
    "alignment": "conflict",
    "carry_pct": 1.25,
-   "chg_1m_pct": -1.69,
+   "chg_1m_pct": -0.91,
    "comment": "Positive carry but below SMA200 \u2014 carry is fighting the trend",
-   "price": 171.545,
-   "sma200": 181.37042,
+   "price": 172.123,
+   "sma200": 181.43405,
    "symbol": "EURJPY",
-   "vs_sma200_pct": -5.42
+   "vs_sma200_pct": -5.13
   },
   {
    "above_sma200": false,
    "alignment": "conflict",
    "carry_pct": 3.0,
-   "chg_1m_pct": -1.37,
+   "chg_1m_pct": -0.89,
    "comment": "Positive carry but below SMA200 \u2014 carry is fighting the trend",
-   "price": 206.297,
-   "sma200": 212.4303,
+   "price": 206.291,
+   "sma200": 212.46373,
    "symbol": "GBPJPY",
-   "vs_sma200_pct": -2.89
+   "vs_sma200_pct": -2.91
   },
   {
    "above_sma200": true,
